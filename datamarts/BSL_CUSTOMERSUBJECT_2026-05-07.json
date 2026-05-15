@@ -1,0 +1,1066 @@
+{
+  "run_date": "2026-05-07 17:29:09",
+  "nom": "BSL_CUSTOMERSUBJECT",
+  "statut": "✅ OK",
+  "resume": {
+    "critiques": [],
+    "warnings": [
+      "Trend (2 warnings)"
+    ],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 1,
+    "nb_ok": 6
+  },
+  "snapshot_jour": [
+    {
+      "check": "Complétude",
+      "statut": "ok",
+      "detail": "Aucune valeur nulle le 2026-05-06"
+    },
+    {
+      "check": "Doublons",
+      "statut": "ok",
+      "detail": "Aucun doublon le 2026-05-06"
+    },
+    {
+      "check": "Jours manquants",
+      "statut": "ok",
+      "detail": "Série continue jusqu'au 2026-05-06"
+    },
+    {
+      "check": "Freshness",
+      "statut": "ok",
+      "detail": "À jour — 2026-05-06"
+    },
+    {
+      "check": "Volumétrie",
+      "statut": "ok",
+      "detail": "Volume normal le 2026-05-06"
+    },
+    {
+      "check": "Outliers Z-score",
+      "statut": "ok",
+      "detail": "Aucune valeur aberrante le 2026-05-06"
+    },
+    {
+      "check": "Trend MM7",
+      "statut": "ok",
+      "detail": "Tendance normale le 2026-05-06"
+    }
+  ],
+  "sante_periode": {
+    "nb_anomalies_total": 0,
+    "nb_warnings_total": 2,
+    "score_stabilite": 96,
+    "niveau": "stable"
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "À jour — 2026-05-06",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 2,
+    "nb_jours": 4,
+    "derniere_date": "2026-05-06"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "total_revenue",
+    "total_rev_in",
+    "total_rev_out",
+    "total_data_kb",
+    "total_momo_bal",
+    "total_momo_dep",
+    "total_momo_wit",
+    "total_voi_onnet",
+    "avg_revenue",
+    "active_subs",
+    "churned_subs",
+    "smartphone_users",
+    "data_users",
+    "momo_users"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-05-03",
+      "volume": 72646586.0,
+      "distinct_msisdn": 72646586.0,
+      "total_revenue": 376149753.9631453,
+      "total_rev_in": 683733.2647790001,
+      "total_rev_out": 375359765.1647299,
+      "total_data_kb": 1055313260167.1768,
+      "total_momo_bal": 187260151999.0,
+      "total_momo_dep": 5097191984.0,
+      "total_momo_wit": 5302295226.0,
+      "total_voi_onnet": 283592759.0,
+      "avg_revenue": 5.17780359235526,
+      "active_subs": 6253335.0,
+      "churned_subs": 72646586.0,
+      "smartphone_users": 8248733.0,
+      "data_users": 1839254.0,
+      "momo_users": 7381545.0
+    },
+    {
+      "date": "2026-05-04",
+      "volume": 72663717.0,
+      "distinct_msisdn": 72663717.0,
+      "total_revenue": 423905282.7039491,
+      "total_rev_in": 849141.8780459999,
+      "total_rev_out": 422923719.94681185,
+      "total_data_kb": 1008265719148.5098,
+      "total_momo_bal": 187133359446.0,
+      "total_momo_dep": 11386069162.0,
+      "total_momo_wit": 10514682720.0,
+      "total_voi_onnet": 320224675.0,
+      "avg_revenue": 5.8337957402309755,
+      "active_subs": 6248350.0,
+      "churned_subs": 72663717.0,
+      "smartphone_users": 8255513.0,
+      "data_users": 1841961.0,
+      "momo_users": 7379347.0
+    },
+    {
+      "date": "2026-05-05",
+      "volume": 72679089.0,
+      "distinct_msisdn": 72679089.0,
+      "total_revenue": 407435925.7164019,
+      "total_rev_in": 833602.855833,
+      "total_rev_out": 406464956.05420494,
+      "total_data_kb": 1035384469947.418,
+      "total_momo_bal": 187093455890.0,
+      "total_momo_dep": 11475767725.0,
+      "total_momo_wit": 10262535635.0,
+      "total_voi_onnet": 313621803.0,
+      "avg_revenue": 5.6059580729802745,
+      "active_subs": 6244513.0,
+      "churned_subs": 72679089.0,
+      "smartphone_users": 8262246.0,
+      "data_users": 1836926.0,
+      "momo_users": 7384709.0
+    },
+    {
+      "date": "2026-05-06",
+      "volume": 72695729.0,
+      "distinct_msisdn": 72695729.0,
+      "total_revenue": 414005037.39341694,
+      "total_rev_in": 775797.7449299999,
+      "total_rev_out": 413098056.17848694,
+      "total_data_kb": 1065511559051.9932,
+      "total_momo_bal": 175294340967.0,
+      "total_momo_dep": 10435074062.0,
+      "total_momo_wit": 9221252666.0,
+      "total_voi_onnet": 312342931.0,
+      "avg_revenue": 5.6950393522213245,
+      "active_subs": 6237457.0,
+      "churned_subs": 72695729.0,
+      "smartphone_users": 8267567.0,
+      "data_users": 1843740.0,
+      "momo_users": 7390659.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 72671280.25,
+      "std": 18205.26,
+      "min": 72646586.0,
+      "max": 72695729.0,
+      "upper_band": 72707690.78,
+      "lower_band": 72634869.72,
+      "trend": [
+        null,
+        null,
+        72655151.5,
+        72663130.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 72671280.25,
+      "std": 18205.26,
+      "min": 72646586.0,
+      "max": 72695729.0,
+      "upper_band": 72707690.78,
+      "lower_band": 72634869.72,
+      "trend": [
+        null,
+        null,
+        72655151.5,
+        72663130.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_revenue": {
+      "mean": 405373999.94,
+      "std": 17862050.13,
+      "min": 376149753.96,
+      "max": 423905282.7,
+      "upper_band": 441098100.2,
+      "lower_band": 369649899.69,
+      "trend": [
+        null,
+        null,
+        400027518.33,
+        402496987.46
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_rev_in": {
+      "mean": 785568.94,
+      "std": 64835.86,
+      "min": 683733.26,
+      "max": 849141.88,
+      "upper_band": 915240.66,
+      "lower_band": 655897.21,
+      "trend": [
+        null,
+        null,
+        766437.57,
+        788826.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_rev_out": {
+      "mean": 404461624.34,
+      "std": 17793035.68,
+      "min": 375359765.16,
+      "max": 422923719.95,
+      "upper_band": 440047695.69,
+      "lower_band": 368875552.98,
+      "trend": [
+        null,
+        null,
+        399141742.56,
+        401582813.72
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_data_kb": {
+      "mean": 1041118752078.77,
+      "std": 21844317660.34,
+      "min": 1008265719148.51,
+      "max": 1065511559051.99,
+      "upper_band": 1084807387399.46,
+      "lower_band": 997430116758.09,
+      "trend": [
+        null,
+        null,
+        1031789489657.84,
+        1032987816421.03
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_momo_bal": {
+      "mean": 184195327075.5,
+      "std": 5139355269.66,
+      "min": 175294340967.0,
+      "max": 187260151999.0,
+      "upper_band": 194474037614.81,
+      "lower_band": 173916616536.19,
+      "trend": [
+        null,
+        null,
+        187196755722.5,
+        187162322445.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_momo_dep": {
+      "mean": 9598525733.25,
+      "std": 2630644770.48,
+      "min": 5097191984.0,
+      "max": 11475767725.0,
+      "upper_band": 14859815274.2,
+      "lower_band": 4337236192.3,
+      "trend": [
+        null,
+        null,
+        8241630573.0,
+        9319676290.33
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_momo_wit": {
+      "mean": 8825191561.75,
+      "std": 2090932886.86,
+      "min": 5302295226.0,
+      "max": 10514682720.0,
+      "upper_band": 13007057335.47,
+      "lower_band": 4643325788.03,
+      "trend": [
+        null,
+        null,
+        7908488973.0,
+        8693171193.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_voi_onnet": {
+      "mean": 307445542.0,
+      "std": 14092481.29,
+      "min": 283592759.0,
+      "max": 320224675.0,
+      "upper_band": 335630504.59,
+      "lower_band": 279260579.41,
+      "trend": [
+        null,
+        null,
+        301908717.0,
+        305813079.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_revenue": {
+      "mean": 5.58,
+      "std": 0.24,
+      "min": 5.18,
+      "max": 5.83,
+      "upper_band": 6.07,
+      "lower_band": 5.09,
+      "trend": [
+        null,
+        null,
+        5.51,
+        5.54
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "active_subs": {
+      "mean": 6245913.75,
+      "std": 5798.47,
+      "min": 6237457.0,
+      "max": 6253335.0,
+      "upper_band": 6257510.69,
+      "lower_band": 6234316.81,
+      "trend": [
+        null,
+        null,
+        6250842.5,
+        6248732.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "churned_subs": {
+      "mean": 72671280.25,
+      "std": 18205.26,
+      "min": 72646586.0,
+      "max": 72695729.0,
+      "upper_band": 72707690.78,
+      "lower_band": 72634869.72,
+      "trend": [
+        null,
+        null,
+        72655151.5,
+        72663130.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "smartphone_users": {
+      "mean": 8258514.75,
+      "std": 7080.94,
+      "min": 8248733.0,
+      "max": 8267567.0,
+      "upper_band": 8272676.62,
+      "lower_band": 8244352.88,
+      "trend": [
+        null,
+        null,
+        8252123.0,
+        8255497.33
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "data_users": {
+      "mean": 1840470.25,
+      "std": 2595.89,
+      "min": 1836926.0,
+      "max": 1843740.0,
+      "upper_band": 1845662.03,
+      "lower_band": 1835278.47,
+      "trend": [
+        null,
+        null,
+        1840607.5,
+        1839380.33
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "momo_users": {
+      "mean": 7384065.0,
+      "std": 4257.51,
+      "min": 7379347.0,
+      "max": 7390659.0,
+      "upper_band": 7392580.02,
+      "lower_band": 7375549.98,
+      "trend": [
+        null,
+        null,
+        7380446.0,
+        7381867.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [],
+  "trend_detail": [
+    {
+      "date_key": "2026-05-03",
+      "kpi": "volume",
+      "valeur": 72646586.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "volume",
+      "valeur": 72663717.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "volume",
+      "valeur": 72679089.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "volume",
+      "valeur": 72695729.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "distinct_msisdn",
+      "valeur": 72646586.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "distinct_msisdn",
+      "valeur": 72663717.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "distinct_msisdn",
+      "valeur": 72679089.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "distinct_msisdn",
+      "valeur": 72695729.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "total_revenue",
+      "valeur": 376149753.9631453,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "total_revenue",
+      "valeur": 423905282.7039491,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "total_revenue",
+      "valeur": 407435925.7164019,
+      "ecart_mm7": "+1.9%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "total_revenue",
+      "valeur": 414005037.39341694,
+      "ecart_mm7": "+2.9%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "total_rev_in",
+      "valeur": 683733.2647790001,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "total_rev_in",
+      "valeur": 849141.8780459999,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "total_rev_in",
+      "valeur": 833602.855833,
+      "ecart_mm7": "+8.8%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "total_rev_in",
+      "valeur": 775797.7449299999,
+      "ecart_mm7": "-1.7%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "total_rev_out",
+      "valeur": 375359765.1647299,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "total_rev_out",
+      "valeur": 422923719.94681185,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "total_rev_out",
+      "valeur": 406464956.05420494,
+      "ecart_mm7": "+1.8%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "total_rev_out",
+      "valeur": 413098056.17848694,
+      "ecart_mm7": "+2.9%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "total_data_kb",
+      "valeur": 1055313260167.1768,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "total_data_kb",
+      "valeur": 1008265719148.5098,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "total_data_kb",
+      "valeur": 1035384469947.418,
+      "ecart_mm7": "+0.3%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "total_data_kb",
+      "valeur": 1065511559051.9932,
+      "ecart_mm7": "+3.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "total_momo_bal",
+      "valeur": 187260151999.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "total_momo_bal",
+      "valeur": 187133359446.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "total_momo_bal",
+      "valeur": 187093455890.0,
+      "ecart_mm7": "-0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "total_momo_bal",
+      "valeur": 175294340967.0,
+      "ecart_mm7": "-6.3%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "total_momo_dep",
+      "valeur": 5097191984.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "total_momo_dep",
+      "valeur": 11386069162.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "total_momo_dep",
+      "valeur": 11475767725.0,
+      "ecart_mm7": "+39.2%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "total_momo_dep",
+      "valeur": 10435074062.0,
+      "ecart_mm7": "+12.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "total_momo_wit",
+      "valeur": 5302295226.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "total_momo_wit",
+      "valeur": 10514682720.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "total_momo_wit",
+      "valeur": 10262535635.0,
+      "ecart_mm7": "+29.8%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "total_momo_wit",
+      "valeur": 9221252666.0,
+      "ecart_mm7": "+6.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "total_voi_onnet",
+      "valeur": 283592759.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "total_voi_onnet",
+      "valeur": 320224675.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "total_voi_onnet",
+      "valeur": 313621803.0,
+      "ecart_mm7": "+3.9%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "total_voi_onnet",
+      "valeur": 312342931.0,
+      "ecart_mm7": "+2.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "avg_revenue",
+      "valeur": 5.1778035924,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "avg_revenue",
+      "valeur": 5.8337957402,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "avg_revenue",
+      "valeur": 5.605958073,
+      "ecart_mm7": "+1.8%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "avg_revenue",
+      "valeur": 5.6950393522,
+      "ecart_mm7": "+2.8%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "active_subs",
+      "valeur": 6253335.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "active_subs",
+      "valeur": 6248350.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "active_subs",
+      "valeur": 6244513.0,
+      "ecart_mm7": "-0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "active_subs",
+      "valeur": 6237457.0,
+      "ecart_mm7": "-0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "churned_subs",
+      "valeur": 72646586.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "churned_subs",
+      "valeur": 72663717.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "churned_subs",
+      "valeur": 72679089.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "churned_subs",
+      "valeur": 72695729.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "smartphone_users",
+      "valeur": 8248733.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "smartphone_users",
+      "valeur": 8255513.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "smartphone_users",
+      "valeur": 8262246.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "smartphone_users",
+      "valeur": 8267567.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "data_users",
+      "valeur": 1839254.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "data_users",
+      "valeur": 1841961.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "data_users",
+      "valeur": 1836926.0,
+      "ecart_mm7": "-0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "data_users",
+      "valeur": 1843740.0,
+      "ecart_mm7": "+0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "momo_users",
+      "valeur": 7381545.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "momo_users",
+      "valeur": 7379347.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "momo_users",
+      "valeur": 7384709.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "momo_users",
+      "valeur": 7390659.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-05-03",
+      "semaine": "S-1",
+      "volume": 72646586.0,
+      "distinct_msisdn": 72646586.0,
+      "total_revenue": 376149753.9631453,
+      "total_rev_in": 683733.2647790001,
+      "total_rev_out": 375359765.1647299,
+      "total_data_kb": 1055313260167.1768,
+      "total_momo_bal": 187260151999.0,
+      "total_momo_dep": 5097191984.0,
+      "total_momo_wit": 5302295226.0,
+      "total_voi_onnet": 283592759.0,
+      "avg_revenue": 5.17780359235526,
+      "active_subs": 6253335.0,
+      "churned_subs": 72646586.0,
+      "smartphone_users": 8248733.0,
+      "data_users": 1839254.0,
+      "momo_users": 7381545.0
+    },
+    {
+      "date": "2026-05-04",
+      "semaine": "S-1",
+      "volume": 72663717.0,
+      "distinct_msisdn": 72663717.0,
+      "total_revenue": 423905282.7039491,
+      "total_rev_in": 849141.8780459999,
+      "total_rev_out": 422923719.94681185,
+      "total_data_kb": 1008265719148.5098,
+      "total_momo_bal": 187133359446.0,
+      "total_momo_dep": 11386069162.0,
+      "total_momo_wit": 10514682720.0,
+      "total_voi_onnet": 320224675.0,
+      "avg_revenue": 5.8337957402309755,
+      "active_subs": 6248350.0,
+      "churned_subs": 72663717.0,
+      "smartphone_users": 8255513.0,
+      "data_users": 1841961.0,
+      "momo_users": 7379347.0
+    },
+    {
+      "date": "2026-05-05",
+      "semaine": "S-1",
+      "volume": 72679089.0,
+      "distinct_msisdn": 72679089.0,
+      "total_revenue": 407435925.7164019,
+      "total_rev_in": 833602.855833,
+      "total_rev_out": 406464956.05420494,
+      "total_data_kb": 1035384469947.418,
+      "total_momo_bal": 187093455890.0,
+      "total_momo_dep": 11475767725.0,
+      "total_momo_wit": 10262535635.0,
+      "total_voi_onnet": 313621803.0,
+      "avg_revenue": 5.6059580729802745,
+      "active_subs": 6244513.0,
+      "churned_subs": 72679089.0,
+      "smartphone_users": 8262246.0,
+      "data_users": 1836926.0,
+      "momo_users": 7384709.0
+    },
+    {
+      "date": "2026-05-06",
+      "semaine": "S-1",
+      "volume": 72695729.0,
+      "distinct_msisdn": 72695729.0,
+      "total_revenue": 414005037.39341694,
+      "total_rev_in": 775797.7449299999,
+      "total_rev_out": 413098056.17848694,
+      "total_data_kb": 1065511559051.9932,
+      "total_momo_bal": 175294340967.0,
+      "total_momo_dep": 10435074062.0,
+      "total_momo_wit": 9221252666.0,
+      "total_voi_onnet": 312342931.0,
+      "avg_revenue": 5.6950393522213245,
+      "active_subs": 6237457.0,
+      "churned_subs": 72695729.0,
+      "smartphone_users": 8267567.0,
+      "data_users": 1843740.0,
+      "momo_users": 7390659.0
+    }
+  ],
+  "anomalies": [],
+  "anomalies_detail": []
+}

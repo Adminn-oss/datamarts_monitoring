@@ -1,0 +1,10 @@
+2026-03-19 15:55:20,620 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-19 15:55:20,621 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-19 15:55:20,621 [INFO] ==================================================
+2026-03-19 15:55:20,621 [INFO] Scheduler DQ Platform démarré
+2026-03-19 15:55:20,622 [INFO] Runs prévus : 08h00 et 14h00 (Africa/Porto-Novo)
+2026-03-19 15:55:20,622 [INFO] Appuyez sur Ctrl+C pour arrêter.
+2026-03-19 15:55:20,622 [INFO] ==================================================
+2026-03-19 15:55:20,624 [INFO] Added job "lancer_checking" to job store "default"
+2026-03-19 15:55:20,625 [INFO] Added job "lancer_checking" to job store "default"
+2026-03-19 15:55:20,625 [INFO] Scheduler started

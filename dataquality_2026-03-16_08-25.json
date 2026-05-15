@@ -1,0 +1,114 @@
+{
+  "run_date": "2026-03-16 08:25:06",
+  "nb_datamarts": 6,
+  "global": {
+    "nb_ok": 0,
+    "nb_warn": 2,
+    "nb_fail": 4
+  },
+  "datamarts": [
+    {
+      "nom": "KYC_HIGH_CLTV_SCORING",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (6)",
+        "Trend anomalies (5)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-14",
+      "derniere_date": "2026-03-14",
+      "nb_jours": 6,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_CXO_HOURLY_ANALYSIS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (10)",
+        "Trend anomalies (10)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-14",
+      "derniere_date": "2026-03-14",
+      "nb_jours": 6,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "KYC_PRIMARY_SIM_SCORING",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-14",
+      "derniere_date": "2026-03-14",
+      "nb_jours": 6,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "BENIN_WHO_SEES_WHO_V2",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 2,
+      "nb_ok": 5,
+      "critiques": [],
+      "warnings": [
+        "Volumétrie (11 warnings)",
+        "Trend (8 warnings)"
+      ],
+      "freshness": "2j retard — 2026-03-14",
+      "derniere_date": "2026-03-14",
+      "nb_jours": 6,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_IT_CGI_DATA",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 4,
+      "nb_warnings": 0,
+      "nb_ok": 3,
+      "critiques": [
+        "Doublons (62)",
+        "Volumétrie KO (26)",
+        "Outliers (LOWS:3 HIGHS:0)",
+        "Trend anomalies (51)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-14",
+      "derniere_date": "2026-03-14",
+      "nb_jours": 93,
+      "doublons": 62,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_RGS_COMPETITORS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (1)",
+        "Trend anomalies (3)"
+      ],
+      "warnings": [
+        "Volumétrie (3 warnings)"
+      ],
+      "freshness": "❌ 3j sans mise à jour — 2026-03-13",
+      "derniere_date": "2026-03-13",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 1
+    }
+  ]
+}

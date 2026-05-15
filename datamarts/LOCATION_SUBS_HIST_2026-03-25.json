@@ -1,0 +1,6017 @@
+{
+  "run_date": "2026-03-25 18:28:35",
+  "nom": "LOCATION_SUBS_HIST",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [
+      "Jours manquants (7)"
+    ],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 1,
+    "nb_warn": 0,
+    "nb_ok": 6
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 7,
+    "dates_manquantes": [
+      "2026-02-27",
+      "2026-03-05",
+      "2026-03-07",
+      "2026-03-11",
+      "2026-03-17",
+      "2026-03-20",
+      "2026-03-21"
+    ],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "1j retard — 2026-03-24",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 24,
+    "derniere_date": "2026-03-24"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "distinct_site",
+    "distinct_cgi",
+    "avg_msisdn_per_site",
+    "avg_msisdn_per_cgi",
+    "pct_msisdn_with_site",
+    "pct_msisdn_with_cgi",
+    "null_site",
+    "null_cgi",
+    "null_msisdn",
+    "doublons_msisdn",
+    "ratio_cgi_per_site",
+    "volume_cumul",
+    "sites_actifs",
+    "cgis_actifs"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-02-22",
+      "volume": 95372320.0,
+      "distinct_msisdn": 95372320.0,
+      "distinct_site": 1360.0,
+      "distinct_cgi": 51274.0,
+      "avg_msisdn_per_site": 70126.70588235294,
+      "avg_msisdn_per_cgi": 1860.0522682061085,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.701470588235296,
+      "volume_cumul": 95372320.0,
+      "sites_actifs": 1360.0,
+      "cgis_actifs": 51274.0
+    },
+    {
+      "date": "2026-02-23",
+      "volume": 95461491.0,
+      "distinct_msisdn": 95461491.0,
+      "distinct_site": 1360.0,
+      "distinct_cgi": 51272.0,
+      "avg_msisdn_per_site": 70192.27279411764,
+      "avg_msisdn_per_cgi": 1861.8639998439694,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.7,
+      "volume_cumul": 95461491.0,
+      "sites_actifs": 1360.0,
+      "cgis_actifs": 51272.0
+    },
+    {
+      "date": "2026-02-24",
+      "volume": 95556115.0,
+      "distinct_msisdn": 95556115.0,
+      "distinct_site": 1377.0,
+      "distinct_cgi": 51348.0,
+      "avg_msisdn_per_site": 69394.41902687,
+      "avg_msisdn_per_cgi": 1860.9510594375633,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.289760348583876,
+      "volume_cumul": 95556115.0,
+      "sites_actifs": 1377.0,
+      "cgis_actifs": 51348.0
+    },
+    {
+      "date": "2026-02-25",
+      "volume": 95608034.0,
+      "distinct_msisdn": 95608034.0,
+      "distinct_site": 1377.0,
+      "distinct_cgi": 51357.0,
+      "avg_msisdn_per_site": 69432.12345679013,
+      "avg_msisdn_per_cgi": 1861.6358821582257,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.2962962962963,
+      "volume_cumul": 95608034.0,
+      "sites_actifs": 1377.0,
+      "cgis_actifs": 51357.0
+    },
+    {
+      "date": "2026-02-26",
+      "volume": 95632465.0,
+      "distinct_msisdn": 95632465.0,
+      "distinct_site": 1377.0,
+      "distinct_cgi": 51359.0,
+      "avg_msisdn_per_site": 69449.86564996369,
+      "avg_msisdn_per_cgi": 1862.0390778636656,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.29774872912128,
+      "volume_cumul": 95632465.0,
+      "sites_actifs": 1377.0,
+      "cgis_actifs": 51359.0
+    },
+    {
+      "date": "2026-02-28",
+      "volume": 95670001.0,
+      "distinct_msisdn": 95670001.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 50952.0,
+      "avg_msisdn_per_site": 69527.61700581395,
+      "avg_msisdn_per_cgi": 1877.6495721463339,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.02906976744186,
+      "volume_cumul": 95670001.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 50952.0
+    },
+    {
+      "date": "2026-03-01",
+      "volume": 95737536.0,
+      "distinct_msisdn": 95737536.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51367.0,
+      "avg_msisdn_per_site": 69576.69767441861,
+      "avg_msisdn_per_cgi": 1863.794576284385,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.330668604651166,
+      "volume_cumul": 95737536.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51367.0
+    },
+    {
+      "date": "2026-03-02",
+      "volume": 95808112.0,
+      "distinct_msisdn": 95808112.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51467.0,
+      "avg_msisdn_per_site": 69627.98837209302,
+      "avg_msisdn_per_cgi": 1861.5445236753649,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.403343023255815,
+      "volume_cumul": 95808112.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51467.0
+    },
+    {
+      "date": "2026-03-03",
+      "volume": 95875539.0,
+      "distinct_msisdn": 95875539.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51504.0,
+      "avg_msisdn_per_site": 69676.99055232559,
+      "avg_msisdn_per_cgi": 1861.5163676607642,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.43023255813954,
+      "volume_cumul": 95875539.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51504.0
+    },
+    {
+      "date": "2026-03-04",
+      "volume": 95955236.0,
+      "distinct_msisdn": 95955236.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51547.0,
+      "avg_msisdn_per_site": 69734.90988372093,
+      "avg_msisdn_per_cgi": 1861.5096125865714,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.46148255813954,
+      "volume_cumul": 95955236.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51547.0
+    },
+    {
+      "date": "2026-03-06",
+      "volume": 96003032.0,
+      "distinct_msisdn": 96003032.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51537.0,
+      "avg_msisdn_per_site": 69769.6453488372,
+      "avg_msisdn_per_cgi": 1862.7982226361644,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.45421511627907,
+      "volume_cumul": 96003032.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51537.0
+    },
+    {
+      "date": "2026-03-08",
+      "volume": 96054270.0,
+      "distinct_msisdn": 96054270.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51427.0,
+      "avg_msisdn_per_site": 69857.65090909091,
+      "avg_msisdn_per_cgi": 1867.7789876912905,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.40145454545455,
+      "volume_cumul": 96054270.0,
+      "sites_actifs": 1375.0,
+      "cgis_actifs": 51427.0
+    },
+    {
+      "date": "2026-03-09",
+      "volume": 96080127.0,
+      "distinct_msisdn": 96080127.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51382.0,
+      "avg_msisdn_per_site": 69825.67369186046,
+      "avg_msisdn_per_cgi": 1869.9180063057102,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.34156976744186,
+      "volume_cumul": 96080127.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51382.0
+    },
+    {
+      "date": "2026-03-10",
+      "volume": 96140492.0,
+      "distinct_msisdn": 96140492.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51373.0,
+      "avg_msisdn_per_site": 69869.54360465116,
+      "avg_msisdn_per_cgi": 1871.4206295135577,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.335029069767444,
+      "volume_cumul": 96140492.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51373.0
+    },
+    {
+      "date": "2026-03-12",
+      "volume": 96280382.0,
+      "distinct_msisdn": 96280382.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51400.0,
+      "avg_msisdn_per_site": 69971.2078488372,
+      "avg_msisdn_per_cgi": 1873.1591828793773,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.354651162790695,
+      "volume_cumul": 96280382.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51400.0
+    },
+    {
+      "date": "2026-03-13",
+      "volume": 96307209.0,
+      "distinct_msisdn": 96307209.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51374.0,
+      "avg_msisdn_per_site": 69990.70421511628,
+      "avg_msisdn_per_cgi": 1874.6293650484681,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.33575581395349,
+      "volume_cumul": 96307209.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51374.0
+    },
+    {
+      "date": "2026-03-14",
+      "volume": 96338095.0,
+      "distinct_msisdn": 96338095.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51389.0,
+      "avg_msisdn_per_site": 70013.15043604652,
+      "avg_msisdn_per_cgi": 1874.6832006849716,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.346656976744185,
+      "volume_cumul": 96338095.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51389.0
+    },
+    {
+      "date": "2026-03-15",
+      "volume": 96396179.0,
+      "distinct_msisdn": 96396179.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51464.0,
+      "avg_msisdn_per_site": 70055.36264534884,
+      "avg_msisdn_per_cgi": 1873.0798033576868,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.401162790697676,
+      "volume_cumul": 96396179.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51464.0
+    },
+    {
+      "date": "2026-03-16",
+      "volume": 96460648.0,
+      "distinct_msisdn": 96460648.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51450.0,
+      "avg_msisdn_per_site": 70153.19854545455,
+      "avg_msisdn_per_cgi": 1874.8425267249756,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.41818181818182,
+      "volume_cumul": 96460648.0,
+      "sites_actifs": 1375.0,
+      "cgis_actifs": 51450.0
+    },
+    {
+      "date": "2026-03-18",
+      "volume": 96575332.0,
+      "distinct_msisdn": 96575332.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51507.0,
+      "avg_msisdn_per_site": 70236.60509090908,
+      "avg_msisdn_per_cgi": 1874.9943114528123,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.45963636363636,
+      "volume_cumul": 96575332.0,
+      "sites_actifs": 1375.0,
+      "cgis_actifs": 51507.0
+    },
+    {
+      "date": "2026-03-19",
+      "volume": 96634142.0,
+      "distinct_msisdn": 96634142.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51538.0,
+      "avg_msisdn_per_site": 70228.30087209302,
+      "avg_msisdn_per_cgi": 1875.007606038263,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.45494186046512,
+      "volume_cumul": 96634142.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51538.0
+    },
+    {
+      "date": "2026-03-22",
+      "volume": 96731317.0,
+      "distinct_msisdn": 96731317.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51478.0,
+      "avg_msisdn_per_site": 70298.92223837209,
+      "avg_msisdn_per_cgi": 1879.0807140914565,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.411337209302324,
+      "volume_cumul": 96731317.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51478.0
+    },
+    {
+      "date": "2026-03-23",
+      "volume": 96750415.0,
+      "distinct_msisdn": 96750415.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51439.0,
+      "avg_msisdn_per_site": 70363.93818181819,
+      "avg_msisdn_per_cgi": 1880.8766694531387,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.41018181818182,
+      "volume_cumul": 96750415.0,
+      "sites_actifs": 1375.0,
+      "cgis_actifs": 51439.0
+    },
+    {
+      "date": "2026-03-24",
+      "volume": 96771866.0,
+      "distinct_msisdn": 96771866.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51447.0,
+      "avg_msisdn_per_site": 70328.39098837209,
+      "avg_msisdn_per_cgi": 1881.0011468112816,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.38880813953488,
+      "volume_cumul": 96771866.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51447.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 96091681.46,
+      "std": 423897.19,
+      "min": 95372320.0,
+      "max": 96771866.0,
+      "upper_band": 96939475.83,
+      "lower_band": 95243887.09,
+      "trend": [
+        null,
+        null,
+        95416905.5,
+        95463308.67,
+        95499490.0,
+        95526085.0,
+        95550071.0,
+        95576851.71,
+        95639107.71,
+        95698257.43,
+        95755274.71,
+        95811703.0,
+        95871960.86,
+        95930550.29,
+        95988115.43,
+        96055582.57,
+        96117249.71,
+        96171943.86,
+        96228107.71,
+        96286161.71,
+        96356905.29,
+        96427426.71,
+        96491846.0,
+        96555161.14
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 96091681.46,
+      "std": 423897.19,
+      "min": 95372320.0,
+      "max": 96771866.0,
+      "upper_band": 96939475.83,
+      "lower_band": 95243887.09,
+      "trend": [
+        null,
+        null,
+        95416905.5,
+        95463308.67,
+        95499490.0,
+        95526085.0,
+        95550071.0,
+        95576851.71,
+        95639107.71,
+        95698257.43,
+        95755274.71,
+        95811703.0,
+        95871960.86,
+        95930550.29,
+        95988115.43,
+        96055582.57,
+        96117249.71,
+        96171943.86,
+        96228107.71,
+        96286161.71,
+        96356905.29,
+        96427426.71,
+        96491846.0,
+        96555161.14
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_site": {
+      "mean": 1374.62,
+      "std": 4.44,
+      "min": 1360.0,
+      "max": 1377.0,
+      "upper_band": 1383.51,
+      "lower_band": 1365.74,
+      "trend": [
+        null,
+        null,
+        1360.0,
+        1365.67,
+        1368.5,
+        1370.2,
+        1371.17,
+        1371.86,
+        1374.14,
+        1376.43,
+        1376.29,
+        1376.14,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.71,
+        1375.71,
+        1375.71,
+        1375.57
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_cgi": {
+      "mean": 51402.17,
+      "std": 119.95,
+      "min": 50952.0,
+      "max": 51547.0,
+      "upper_band": 51642.08,
+      "lower_band": 51162.26,
+      "trend": [
+        null,
+        null,
+        51273.0,
+        51298.0,
+        51312.75,
+        51322.0,
+        51260.33,
+        51275.57,
+        51303.14,
+        51336.29,
+        51364.71,
+        51390.43,
+        51400.14,
+        51461.57,
+        51462.43,
+        51452.86,
+        51434.29,
+        51411.71,
+        51401.29,
+        51404.57,
+        51422.43,
+        51446.0,
+        51457.14,
+        51466.43
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_msisdn_per_site": {
+      "mean": 69904.25,
+      "std": 297.65,
+      "min": 69394.42,
+      "max": 70363.94,
+      "upper_band": 70499.54,
+      "lower_band": 69308.95,
+      "trend": [
+        null,
+        null,
+        70159.49,
+        69904.47,
+        69786.38,
+        69719.08,
+        69687.17,
+        69671.39,
+        69600.14,
+        69526.53,
+        69575.17,
+        69623.39,
+        69681.64,
+        69724.22,
+        69766.06,
+        69815.09,
+        69859.91,
+        69899.65,
+        69940.47,
+        69982.69,
+        70041.4,
+        70092.65,
+        70139.46,
+        70192.78
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_msisdn_per_cgi": {
+      "mean": 1869.41,
+      "std": 7.08,
+      "min": 1860.05,
+      "max": 1881.0,
+      "upper_band": 1883.56,
+      "lower_band": 1855.26,
+      "trend": [
+        null,
+        null,
+        1860.96,
+        1860.96,
+        1861.13,
+        1861.31,
+        1864.03,
+        1864.0,
+        1864.21,
+        1864.16,
+        1864.24,
+        1864.41,
+        1865.23,
+        1864.12,
+        1865.21,
+        1866.87,
+        1868.74,
+        1870.63,
+        1872.1,
+        1873.1,
+        1873.83,
+        1874.34,
+        1875.19,
+        1876.08
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_msisdn_with_site": {
+      "mean": 100.0,
+      "std": 0.0,
+      "min": 100.0,
+      "max": 100.0,
+      "upper_band": 100.0,
+      "lower_band": 100.0,
+      "trend": [
+        null,
+        null,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_msisdn_with_cgi": {
+      "mean": 100.0,
+      "std": 0.0,
+      "min": 100.0,
+      "max": 100.0,
+      "upper_band": 100.0,
+      "lower_band": 100.0,
+      "trend": [
+        null,
+        null,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "null_site": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "null_cgi": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "null_msisdn": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "doublons_msisdn": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "ratio_cgi_per_site": {
+      "mean": 37.39,
+      "std": 0.13,
+      "min": 37.03,
+      "max": 37.7,
+      "upper_band": 37.65,
+      "lower_band": 37.14,
+      "trend": [
+        null,
+        null,
+        37.7,
+        37.56,
+        37.5,
+        37.46,
+        37.39,
+        37.38,
+        37.34,
+        37.3,
+        37.32,
+        37.34,
+        37.36,
+        37.4,
+        37.4,
+        37.4,
+        37.38,
+        37.37,
+        37.36,
+        37.36,
+        37.38,
+        37.4,
+        37.4,
+        37.41
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "volume_cumul": {
+      "mean": 96091681.46,
+      "std": 423897.19,
+      "min": 95372320.0,
+      "max": 96771866.0,
+      "upper_band": 96939475.83,
+      "lower_band": 95243887.09,
+      "trend": [
+        null,
+        null,
+        95416905.5,
+        95463308.67,
+        95499490.0,
+        95526085.0,
+        95550071.0,
+        95576851.71,
+        95639107.71,
+        95698257.43,
+        95755274.71,
+        95811703.0,
+        95871960.86,
+        95930550.29,
+        95988115.43,
+        96055582.57,
+        96117249.71,
+        96171943.86,
+        96228107.71,
+        96286161.71,
+        96356905.29,
+        96427426.71,
+        96491846.0,
+        96555161.14
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "sites_actifs": {
+      "mean": 1374.62,
+      "std": 4.44,
+      "min": 1360.0,
+      "max": 1377.0,
+      "upper_band": 1383.51,
+      "lower_band": 1365.74,
+      "trend": [
+        null,
+        null,
+        1360.0,
+        1365.67,
+        1368.5,
+        1370.2,
+        1371.17,
+        1371.86,
+        1374.14,
+        1376.43,
+        1376.29,
+        1376.14,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.86,
+        1375.71,
+        1375.71,
+        1375.71,
+        1375.57
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cgis_actifs": {
+      "mean": 51402.17,
+      "std": 119.95,
+      "min": 50952.0,
+      "max": 51547.0,
+      "upper_band": 51642.08,
+      "lower_band": 51162.26,
+      "trend": [
+        null,
+        null,
+        51273.0,
+        51298.0,
+        51312.75,
+        51322.0,
+        51260.33,
+        51275.57,
+        51303.14,
+        51336.29,
+        51364.71,
+        51390.43,
+        51400.14,
+        51461.57,
+        51462.43,
+        51452.86,
+        51434.29,
+        51411.71,
+        51401.29,
+        51404.57,
+        51422.43,
+        51446.0,
+        51457.14,
+        51466.43
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [
+    {
+      "date_key": "2026-03-01",
+      "kpi": "volume",
+      "valeur": 95737536.0,
+      "variation": "+0.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "volume",
+      "valeur": 95808112.0,
+      "variation": "+0.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "volume",
+      "valeur": 95875539.0,
+      "variation": "+0.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "volume",
+      "valeur": 95955236.0,
+      "variation": "+0.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "volume",
+      "valeur": 96054270.0,
+      "variation": "+0.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "volume",
+      "valeur": 96080127.0,
+      "variation": "+0.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "volume",
+      "valeur": 96140492.0,
+      "variation": "+0.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "volume",
+      "valeur": 96280382.0,
+      "variation": "+0.68%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "volume",
+      "valeur": 96307209.0,
+      "variation": "+0.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "volume",
+      "valeur": 96338095.0,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "volume",
+      "valeur": 96396179.0,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "volume",
+      "valeur": 96460648.0,
+      "variation": "+0.71%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "volume",
+      "valeur": 96575332.0,
+      "variation": "+0.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "volume",
+      "valeur": 96634142.0,
+      "variation": "+0.71%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "volume",
+      "valeur": 96731317.0,
+      "variation": "+0.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "volume",
+      "valeur": 96750415.0,
+      "variation": "+0.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "volume",
+      "valeur": 96771866.0,
+      "variation": "+0.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "distinct_msisdn",
+      "valeur": 95737536.0,
+      "variation": "+0.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "distinct_msisdn",
+      "valeur": 95808112.0,
+      "variation": "+0.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "distinct_msisdn",
+      "valeur": 95875539.0,
+      "variation": "+0.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "distinct_msisdn",
+      "valeur": 95955236.0,
+      "variation": "+0.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "distinct_msisdn",
+      "valeur": 96054270.0,
+      "variation": "+0.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "distinct_msisdn",
+      "valeur": 96080127.0,
+      "variation": "+0.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "distinct_msisdn",
+      "valeur": 96140492.0,
+      "variation": "+0.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "distinct_msisdn",
+      "valeur": 96280382.0,
+      "variation": "+0.68%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "distinct_msisdn",
+      "valeur": 96307209.0,
+      "variation": "+0.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_msisdn",
+      "valeur": 96338095.0,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_msisdn",
+      "valeur": 96396179.0,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_msisdn",
+      "valeur": 96460648.0,
+      "variation": "+0.71%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_msisdn",
+      "valeur": 96575332.0,
+      "variation": "+0.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_msisdn",
+      "valeur": 96634142.0,
+      "variation": "+0.71%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_msisdn",
+      "valeur": 96731317.0,
+      "variation": "+0.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_msisdn",
+      "valeur": 96750415.0,
+      "variation": "+0.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_msisdn",
+      "valeur": 96771866.0,
+      "variation": "+0.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "+1.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "+1.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "-0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "-0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "variation": "+0.51%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "+0.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "-0.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "-0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "+0.41%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "variation": "+0.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "variation": "-0.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "-0.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "+0.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "variation": "+0.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "-0.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "distinct_cgi",
+      "valeur": 51367.0,
+      "variation": "+0.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "distinct_cgi",
+      "valeur": 51467.0,
+      "variation": "+0.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "distinct_cgi",
+      "valeur": 51504.0,
+      "variation": "+0.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "distinct_cgi",
+      "valeur": 51547.0,
+      "variation": "+0.37%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "distinct_cgi",
+      "valeur": 51427.0,
+      "variation": "+0.21%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "distinct_cgi",
+      "valeur": 51382.0,
+      "variation": "+0.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "distinct_cgi",
+      "valeur": 51373.0,
+      "variation": "-0.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "distinct_cgi",
+      "valeur": 51400.0,
+      "variation": "+0.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "distinct_cgi",
+      "valeur": 51374.0,
+      "variation": "-0.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_cgi",
+      "valeur": 51389.0,
+      "variation": "+0.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_cgi",
+      "valeur": 51464.0,
+      "variation": "+0.21%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_cgi",
+      "valeur": 51450.0,
+      "variation": "+0.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_cgi",
+      "valeur": 51507.0,
+      "variation": "+0.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_cgi",
+      "valeur": 51538.0,
+      "variation": "+0.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_cgi",
+      "valeur": 51478.0,
+      "variation": "+0.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_cgi",
+      "valeur": 51439.0,
+      "variation": "+0.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_cgi",
+      "valeur": 51447.0,
+      "variation": "+0.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69576.6976744186,
+      "variation": "-0.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69627.988372093,
+      "variation": "-0.80%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69676.9905523256,
+      "variation": "+0.41%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69734.9098837209,
+      "variation": "+0.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69857.6509090909,
+      "variation": "+0.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69825.6736918605,
+      "variation": "-0.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69869.5436046512,
+      "variation": "+0.48%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69971.2078488372,
+      "variation": "+0.75%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69990.7042151163,
+      "variation": "+0.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70013.1504360465,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70055.3626453488,
+      "variation": "+0.29%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70153.1985454546,
+      "variation": "+0.39%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70236.6050909091,
+      "variation": "+0.94%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70228.300872093,
+      "variation": "+0.74%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70298.9222383721,
+      "variation": "+0.56%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70363.9381818182,
+      "variation": "+0.59%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70328.3909883721,
+      "variation": "+0.98%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1863.7945762844,
+      "variation": "+0.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1861.5445236754,
+      "variation": "-0.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1861.5163676608,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1861.5096125866,
+      "variation": "-0.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1867.7789876913,
+      "variation": "+0.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1869.9180063057,
+      "variation": "+0.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1871.4206295136,
+      "variation": "+0.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1873.1591828794,
+      "variation": "+0.60%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.6293650485,
+      "variation": "+0.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.683200685,
+      "variation": "-0.16%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1873.0798033577,
+      "variation": "+0.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.842526725,
+      "variation": "+0.56%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.9943114528,
+      "variation": "+0.72%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1875.0076060383,
+      "variation": "+0.40%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1879.0807140915,
+      "variation": "+0.69%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1880.8766694531,
+      "variation": "+0.74%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1881.0011468113,
+      "variation": "+0.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3306686047,
+      "variation": "-0.98%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4033430233,
+      "variation": "-0.79%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4302325581,
+      "variation": "+0.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4614825581,
+      "variation": "+0.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4014545455,
+      "variation": "-0.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3415697674,
+      "variation": "-0.56%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3350290698,
+      "variation": "-0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3546511628,
+      "variation": "+0.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.335755814,
+      "variation": "-0.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3466569767,
+      "variation": "+0.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4011627907,
+      "variation": "-0.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4181818182,
+      "variation": "-0.17%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4596363636,
+      "variation": "+0.22%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4549418605,
+      "variation": "+0.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4113372093,
+      "variation": "-0.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4101818182,
+      "variation": "-0.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3888081395,
+      "variation": "+0.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "volume_cumul",
+      "valeur": 95737536.0,
+      "variation": "+0.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "volume_cumul",
+      "valeur": 95808112.0,
+      "variation": "+0.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "volume_cumul",
+      "valeur": 95875539.0,
+      "variation": "+0.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "volume_cumul",
+      "valeur": 95955236.0,
+      "variation": "+0.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "volume_cumul",
+      "valeur": 96054270.0,
+      "variation": "+0.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "volume_cumul",
+      "valeur": 96080127.0,
+      "variation": "+0.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "volume_cumul",
+      "valeur": 96140492.0,
+      "variation": "+0.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "volume_cumul",
+      "valeur": 96280382.0,
+      "variation": "+0.68%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "volume_cumul",
+      "valeur": 96307209.0,
+      "variation": "+0.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "volume_cumul",
+      "valeur": 96338095.0,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "volume_cumul",
+      "valeur": 96396179.0,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "volume_cumul",
+      "valeur": 96460648.0,
+      "variation": "+0.71%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "volume_cumul",
+      "valeur": 96575332.0,
+      "variation": "+0.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "volume_cumul",
+      "valeur": 96634142.0,
+      "variation": "+0.71%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "volume_cumul",
+      "valeur": 96731317.0,
+      "variation": "+0.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "volume_cumul",
+      "valeur": 96750415.0,
+      "variation": "+0.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "volume_cumul",
+      "valeur": 96771866.0,
+      "variation": "+0.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "+1.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "+1.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "-0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "-0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "sites_actifs",
+      "valeur": 1375.0,
+      "variation": "+0.51%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "+0.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "-0.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "-0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "+0.41%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "sites_actifs",
+      "valeur": 1375.0,
+      "variation": "+0.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "sites_actifs",
+      "valeur": 1375.0,
+      "variation": "-0.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "-0.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "+0.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "sites_actifs",
+      "valeur": 1375.0,
+      "variation": "+0.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "-0.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cgis_actifs",
+      "valeur": 51367.0,
+      "variation": "+0.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cgis_actifs",
+      "valeur": 51467.0,
+      "variation": "+0.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cgis_actifs",
+      "valeur": 51504.0,
+      "variation": "+0.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cgis_actifs",
+      "valeur": 51547.0,
+      "variation": "+0.37%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cgis_actifs",
+      "valeur": 51427.0,
+      "variation": "+0.21%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cgis_actifs",
+      "valeur": 51382.0,
+      "variation": "+0.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cgis_actifs",
+      "valeur": 51373.0,
+      "variation": "-0.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cgis_actifs",
+      "valeur": 51400.0,
+      "variation": "+0.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cgis_actifs",
+      "valeur": 51374.0,
+      "variation": "-0.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cgis_actifs",
+      "valeur": 51389.0,
+      "variation": "+0.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "cgis_actifs",
+      "valeur": 51464.0,
+      "variation": "+0.21%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cgis_actifs",
+      "valeur": 51450.0,
+      "variation": "+0.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cgis_actifs",
+      "valeur": 51507.0,
+      "variation": "+0.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cgis_actifs",
+      "valeur": 51538.0,
+      "variation": "+0.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cgis_actifs",
+      "valeur": 51478.0,
+      "variation": "+0.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cgis_actifs",
+      "valeur": 51439.0,
+      "variation": "+0.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "cgis_actifs",
+      "valeur": 51447.0,
+      "variation": "+0.08%",
+      "statut": "✅ OK"
+    }
+  ],
+  "trend_detail": [
+    {
+      "date_key": "2026-02-22",
+      "kpi": "volume",
+      "valeur": 95372320.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "volume",
+      "valeur": 95461491.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "volume",
+      "valeur": 95556115.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "volume",
+      "valeur": 95608034.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "volume",
+      "valeur": 95632465.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "volume",
+      "valeur": 95670001.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "volume",
+      "valeur": 95737536.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "volume",
+      "valeur": 95808112.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "volume",
+      "valeur": 95875539.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "volume",
+      "valeur": 95955236.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "volume",
+      "valeur": 96003032.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "volume",
+      "valeur": 96054270.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "volume",
+      "valeur": 96080127.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "volume",
+      "valeur": 96140492.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "volume",
+      "valeur": 96280382.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "volume",
+      "valeur": 96307209.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "volume",
+      "valeur": 96338095.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "volume",
+      "valeur": 96396179.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "volume",
+      "valeur": 96460648.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "volume",
+      "valeur": 96575332.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "volume",
+      "valeur": 96634142.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "volume",
+      "valeur": 96731317.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "volume",
+      "valeur": 96750415.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "volume",
+      "valeur": 96771866.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "distinct_msisdn",
+      "valeur": 95372320.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "distinct_msisdn",
+      "valeur": 95461491.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "distinct_msisdn",
+      "valeur": 95556115.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "distinct_msisdn",
+      "valeur": 95608034.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "distinct_msisdn",
+      "valeur": 95632465.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "distinct_msisdn",
+      "valeur": 95670001.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "distinct_msisdn",
+      "valeur": 95737536.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "distinct_msisdn",
+      "valeur": 95808112.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "distinct_msisdn",
+      "valeur": 95875539.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "distinct_msisdn",
+      "valeur": 95955236.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "distinct_msisdn",
+      "valeur": 96003032.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "distinct_msisdn",
+      "valeur": 96054270.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "distinct_msisdn",
+      "valeur": 96080127.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "distinct_msisdn",
+      "valeur": 96140492.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "distinct_msisdn",
+      "valeur": 96280382.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "distinct_msisdn",
+      "valeur": 96307209.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_msisdn",
+      "valeur": 96338095.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_msisdn",
+      "valeur": 96396179.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_msisdn",
+      "valeur": 96460648.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_msisdn",
+      "valeur": 96575332.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_msisdn",
+      "valeur": 96634142.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_msisdn",
+      "valeur": 96731317.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_msisdn",
+      "valeur": 96750415.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_msisdn",
+      "valeur": 96771866.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "distinct_site",
+      "valeur": 1360.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "distinct_site",
+      "valeur": 1360.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "distinct_site",
+      "valeur": 1377.0,
+      "ecart_mm7": "+1.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "distinct_site",
+      "valeur": 1377.0,
+      "ecart_mm7": "+0.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "distinct_site",
+      "valeur": 1377.0,
+      "ecart_mm7": "+0.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "distinct_cgi",
+      "valeur": 51274.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "distinct_cgi",
+      "valeur": 51272.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "distinct_cgi",
+      "valeur": 51348.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "distinct_cgi",
+      "valeur": 51357.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "distinct_cgi",
+      "valeur": 51359.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "distinct_cgi",
+      "valeur": 50952.0,
+      "ecart_mm7": "-0.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "distinct_cgi",
+      "valeur": 51367.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "distinct_cgi",
+      "valeur": 51467.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "distinct_cgi",
+      "valeur": 51504.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "distinct_cgi",
+      "valeur": 51547.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "distinct_cgi",
+      "valeur": 51537.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "distinct_cgi",
+      "valeur": 51427.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "distinct_cgi",
+      "valeur": 51382.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "distinct_cgi",
+      "valeur": 51373.0,
+      "ecart_mm7": "-0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "distinct_cgi",
+      "valeur": 51400.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "distinct_cgi",
+      "valeur": 51374.0,
+      "ecart_mm7": "-0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_cgi",
+      "valeur": 51389.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_cgi",
+      "valeur": 51464.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_cgi",
+      "valeur": 51450.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_cgi",
+      "valeur": 51507.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_cgi",
+      "valeur": 51538.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_cgi",
+      "valeur": 51478.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_cgi",
+      "valeur": 51439.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_cgi",
+      "valeur": 51447.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70126.7058823529,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70192.2727941176,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69394.41902687,
+      "ecart_mm7": "-1.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69432.1234567901,
+      "ecart_mm7": "-0.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69449.8656499637,
+      "ecart_mm7": "-0.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69527.617005814,
+      "ecart_mm7": "-0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69576.6976744186,
+      "ecart_mm7": "-0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69627.988372093,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69676.9905523256,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69734.9098837209,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69769.6453488372,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69857.6509090909,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69825.6736918605,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69869.5436046512,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69971.2078488372,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 69990.7042151163,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70013.1504360465,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70055.3626453488,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70153.1985454546,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70236.6050909091,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70228.300872093,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70298.9222383721,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70363.9381818182,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70328.3909883721,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1860.0522682061,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1861.863999844,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1860.9510594376,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1861.6358821582,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1862.0390778637,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1877.6495721463,
+      "ecart_mm7": "+0.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1863.7945762844,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1861.5445236754,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1861.5163676608,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1861.5096125866,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1862.7982226362,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1867.7789876913,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1869.9180063057,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1871.4206295136,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1873.1591828794,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.6293650485,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.683200685,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1873.0798033577,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.842526725,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.9943114528,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1875.0076060383,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1879.0807140915,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1880.8766694531,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1881.0011468113,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "null_site",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "null_cgi",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "null_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "doublons_msisdn",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.7014705882,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.7,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.2897603486,
+      "ecart_mm7": "-1.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.2962962963,
+      "ecart_mm7": "-0.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.2977487291,
+      "ecart_mm7": "-0.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.0290697674,
+      "ecart_mm7": "-1.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3306686047,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4033430233,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4302325581,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4614825581,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4542151163,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4014545455,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3415697674,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3350290698,
+      "ecart_mm7": "-0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3546511628,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.335755814,
+      "ecart_mm7": "-0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3466569767,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4011627907,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4181818182,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4596363636,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4549418605,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4113372093,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4101818182,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3888081395,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "volume_cumul",
+      "valeur": 95372320.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "volume_cumul",
+      "valeur": 95461491.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "volume_cumul",
+      "valeur": 95556115.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "volume_cumul",
+      "valeur": 95608034.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "volume_cumul",
+      "valeur": 95632465.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "volume_cumul",
+      "valeur": 95670001.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "volume_cumul",
+      "valeur": 95737536.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "volume_cumul",
+      "valeur": 95808112.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "volume_cumul",
+      "valeur": 95875539.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "volume_cumul",
+      "valeur": 95955236.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "volume_cumul",
+      "valeur": 96003032.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "volume_cumul",
+      "valeur": 96054270.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "volume_cumul",
+      "valeur": 96080127.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "volume_cumul",
+      "valeur": 96140492.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "volume_cumul",
+      "valeur": 96280382.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "volume_cumul",
+      "valeur": 96307209.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "volume_cumul",
+      "valeur": 96338095.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "volume_cumul",
+      "valeur": 96396179.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "volume_cumul",
+      "valeur": 96460648.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "volume_cumul",
+      "valeur": 96575332.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "volume_cumul",
+      "valeur": 96634142.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "volume_cumul",
+      "valeur": 96731317.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "volume_cumul",
+      "valeur": 96750415.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "volume_cumul",
+      "valeur": 96771866.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "sites_actifs",
+      "valeur": 1360.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "sites_actifs",
+      "valeur": 1360.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "sites_actifs",
+      "valeur": 1377.0,
+      "ecart_mm7": "+1.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "sites_actifs",
+      "valeur": 1377.0,
+      "ecart_mm7": "+0.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "sites_actifs",
+      "valeur": 1377.0,
+      "ecart_mm7": "+0.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "sites_actifs",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "sites_actifs",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "sites_actifs",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "sites_actifs",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "cgis_actifs",
+      "valeur": 51274.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "cgis_actifs",
+      "valeur": 51272.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "cgis_actifs",
+      "valeur": 51348.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "cgis_actifs",
+      "valeur": 51357.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "cgis_actifs",
+      "valeur": 51359.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "cgis_actifs",
+      "valeur": 50952.0,
+      "ecart_mm7": "-0.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cgis_actifs",
+      "valeur": 51367.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cgis_actifs",
+      "valeur": 51467.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cgis_actifs",
+      "valeur": 51504.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cgis_actifs",
+      "valeur": 51547.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "cgis_actifs",
+      "valeur": 51537.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cgis_actifs",
+      "valeur": 51427.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cgis_actifs",
+      "valeur": 51382.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cgis_actifs",
+      "valeur": 51373.0,
+      "ecart_mm7": "-0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cgis_actifs",
+      "valeur": 51400.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cgis_actifs",
+      "valeur": 51374.0,
+      "ecart_mm7": "-0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cgis_actifs",
+      "valeur": 51389.0,
+      "ecart_mm7": "-0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "cgis_actifs",
+      "valeur": 51464.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cgis_actifs",
+      "valeur": 51450.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cgis_actifs",
+      "valeur": 51507.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cgis_actifs",
+      "valeur": 51538.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cgis_actifs",
+      "valeur": 51478.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cgis_actifs",
+      "valeur": 51439.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "cgis_actifs",
+      "valeur": 51447.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-02-25",
+      "semaine": "S-4",
+      "volume": 95608034.0,
+      "xa_volume": 96265284.0,
+      "distinct_msisdn": 95608034.0,
+      "xa_distinct_msisdn": 96265284.0,
+      "distinct_site": 1377.0,
+      "xa_distinct_site": 1375.5,
+      "distinct_cgi": 51357.0,
+      "xa_distinct_cgi": 51527.0,
+      "avg_msisdn_per_site": 69432.12345679013,
+      "xa_avg_msisdn_per_site": 69985.75748731502,
+      "avg_msisdn_per_cgi": 1861.6358821582257,
+      "xa_avg_msisdn_per_cgi": 1868.2519620196917,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.2962962962963,
+      "xa_ratio_cgi_per_site": 37.46055946088795,
+      "volume_cumul": 95608034.0,
+      "xa_volume_cumul": 96265284.0,
+      "sites_actifs": 1377.0,
+      "xa_sites_actifs": 1375.5,
+      "cgis_actifs": 51357.0,
+      "xa_cgis_actifs": 51527.0
+    },
+    {
+      "date": "2026-02-26",
+      "semaine": "S-4",
+      "volume": 95632465.0,
+      "xa_volume": 96457262.0,
+      "distinct_msisdn": 95632465.0,
+      "xa_distinct_msisdn": 96457262.0,
+      "distinct_site": 1377.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51359.0,
+      "xa_distinct_cgi": 51469.0,
+      "avg_msisdn_per_site": 69449.86564996369,
+      "xa_avg_msisdn_per_site": 70099.75436046511,
+      "avg_msisdn_per_cgi": 1862.0390778636656,
+      "xa_avg_msisdn_per_cgi": 1874.0833944588203,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.29774872912128,
+      "xa_ratio_cgi_per_site": 37.40479651162791,
+      "volume_cumul": 95632465.0,
+      "xa_volume_cumul": 96457262.0,
+      "sites_actifs": 1377.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 51359.0,
+      "xa_cgis_actifs": 51469.0
+    },
+    {
+      "date": "2026-02-28",
+      "semaine": "S-4",
+      "volume": 95670001.0,
+      "xa_volume": 96338095.0,
+      "distinct_msisdn": 95670001.0,
+      "xa_distinct_msisdn": 96338095.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 50952.0,
+      "xa_distinct_cgi": 51389.0,
+      "avg_msisdn_per_site": 69527.61700581395,
+      "xa_avg_msisdn_per_site": 70013.15043604652,
+      "avg_msisdn_per_cgi": 1877.6495721463339,
+      "xa_avg_msisdn_per_cgi": 1874.6832006849716,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.02906976744186,
+      "xa_ratio_cgi_per_site": 37.346656976744185,
+      "volume_cumul": 95670001.0,
+      "xa_volume_cumul": 96338095.0,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 50952.0,
+      "xa_cgis_actifs": 51389.0
+    },
+    {
+      "date": "2026-03-01",
+      "semaine": "S-4",
+      "volume": 95737536.0,
+      "xa_volume": 96393922.0,
+      "distinct_msisdn": 95737536.0,
+      "xa_distinct_msisdn": 96393922.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1375.6666666666667,
+      "distinct_cgi": 51367.0,
+      "xa_distinct_cgi": 51456.333333333336,
+      "avg_msisdn_per_site": 69576.69767441861,
+      "xa_avg_msisdn_per_site": 70070.64526427061,
+      "avg_msisdn_per_cgi": 1863.794576284385,
+      "xa_avg_msisdn_per_cgi": 1873.3131683801446,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.330668604651166,
+      "xa_ratio_cgi_per_site": 37.40465151515152,
+      "volume_cumul": 95737536.0,
+      "xa_volume_cumul": 96393922.0,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1375.6666666666667,
+      "cgis_actifs": 51367.0,
+      "xa_cgis_actifs": 51456.333333333336
+    },
+    {
+      "date": "2026-03-02",
+      "semaine": "S-4",
+      "volume": 95808112.0,
+      "xa_volume": 96430396.66666667,
+      "distinct_msisdn": 95808112.0,
+      "xa_distinct_msisdn": 96430396.66666667,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1375.3333333333333,
+      "distinct_cgi": 51467.0,
+      "xa_distinct_cgi": 51423.666666666664,
+      "avg_msisdn_per_site": 69627.98837209302,
+      "xa_avg_msisdn_per_site": 70114.27013971105,
+      "avg_msisdn_per_cgi": 1861.5445236753649,
+      "xa_avg_msisdn_per_cgi": 1875.2124008279416,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.403343023255815,
+      "xa_ratio_cgi_per_site": 37.38997780126851,
+      "volume_cumul": 95808112.0,
+      "xa_volume_cumul": 96430396.66666667,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1375.3333333333333,
+      "cgis_actifs": 51467.0,
+      "xa_cgis_actifs": 51423.666666666664
+    },
+    {
+      "date": "2026-03-03",
+      "semaine": "S-4",
+      "volume": 95875539.0,
+      "xa_volume": 96456179.0,
+      "distinct_msisdn": 95875539.0,
+      "xa_distinct_msisdn": 96456179.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51504.0,
+      "xa_distinct_cgi": 51410.0,
+      "avg_msisdn_per_site": 69676.99055232559,
+      "xa_avg_msisdn_per_site": 70098.96729651163,
+      "avg_msisdn_per_cgi": 1861.5163676607642,
+      "xa_avg_msisdn_per_cgi": 1876.2108881624197,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.43023255813954,
+      "xa_ratio_cgi_per_site": 37.361918604651166,
+      "volume_cumul": 95875539.0,
+      "xa_volume_cumul": 96456179.0,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 51504.0,
+      "xa_cgis_actifs": 51410.0
+    },
+    {
+      "date": "2026-03-04",
+      "semaine": "S-3",
+      "volume": 95955236.0,
+      "xa_volume": 96091683.0,
+      "distinct_msisdn": 95955236.0,
+      "xa_distinct_msisdn": 96091683.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51547.0,
+      "xa_distinct_cgi": 51432.0,
+      "avg_msisdn_per_site": 69734.90988372093,
+      "xa_avg_msisdn_per_site": 69834.36427384961,
+      "avg_msisdn_per_cgi": 1861.5096125865714,
+      "xa_avg_msisdn_per_cgi": 1868.315096805519,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.46148255813954,
+      "xa_ratio_cgi_per_site": 37.37796632996633,
+      "volume_cumul": 95955236.0,
+      "xa_volume_cumul": 96091683.0,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 51547.0,
+      "xa_cgis_actifs": 51432.0
+    },
+    {
+      "date": "2026-03-06",
+      "semaine": "S-3",
+      "volume": 96003032.0,
+      "xa_volume": 96307209.0,
+      "distinct_msisdn": 96003032.0,
+      "xa_distinct_msisdn": 96307209.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51537.0,
+      "xa_distinct_cgi": 51374.0,
+      "avg_msisdn_per_site": 69769.6453488372,
+      "xa_avg_msisdn_per_site": 69990.70421511628,
+      "avg_msisdn_per_cgi": 1862.7982226361644,
+      "xa_avg_msisdn_per_cgi": 1874.6293650484681,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.45421511627907,
+      "xa_ratio_cgi_per_site": 37.33575581395349,
+      "volume_cumul": 96003032.0,
+      "xa_volume_cumul": 96307209.0,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 51537.0,
+      "xa_cgis_actifs": 51374.0
+    },
+    {
+      "date": "2026-03-08",
+      "semaine": "S-3",
+      "volume": 96054270.0,
+      "xa_volume": 96288344.0,
+      "distinct_msisdn": 96054270.0,
+      "xa_distinct_msisdn": 96288344.0,
+      "distinct_site": 1375.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51427.0,
+      "xa_distinct_cgi": 51436.333333333336,
+      "avg_msisdn_per_site": 69857.65090909091,
+      "xa_avg_msisdn_per_site": 69976.99418604652,
+      "avg_msisdn_per_cgi": 1867.7789876912905,
+      "xa_avg_msisdn_per_cgi": 1871.9850312445094,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.40145454545455,
+      "xa_ratio_cgi_per_site": 37.38105620155039,
+      "volume_cumul": 96054270.0,
+      "xa_volume_cumul": 96288344.0,
+      "sites_actifs": 1375.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 51427.0,
+      "xa_cgis_actifs": 51436.333333333336
+    },
+    {
+      "date": "2026-03-09",
+      "semaine": "S-3",
+      "volume": 96080127.0,
+      "xa_volume": 96339725.0,
+      "distinct_msisdn": 96080127.0,
+      "xa_distinct_msisdn": 96339725.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1375.3333333333333,
+      "distinct_cgi": 51382.0,
+      "xa_distinct_cgi": 51452.0,
+      "avg_msisdn_per_site": 69825.67369186046,
+      "xa_avg_msisdn_per_site": 70048.37503312192,
+      "avg_msisdn_per_cgi": 1869.9180063057102,
+      "xa_avg_msisdn_per_cgi": 1872.4212399511598,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.34156976744186,
+      "xa_ratio_cgi_per_site": 37.410568886539814,
+      "volume_cumul": 96080127.0,
+      "xa_volume_cumul": 96339725.0,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1375.3333333333333,
+      "cgis_actifs": 51382.0,
+      "xa_cgis_actifs": 51452.0
+    },
+    {
+      "date": "2026-03-10",
+      "semaine": "S-3",
+      "volume": 96140492.0,
+      "xa_volume": 96323702.5,
+      "distinct_msisdn": 96140492.0,
+      "xa_distinct_msisdn": 96323702.5,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51373.0,
+      "xa_distinct_cgi": 51475.5,
+      "avg_msisdn_per_site": 69869.54360465116,
+      "xa_avg_msisdn_per_site": 70002.69077034884,
+      "avg_msisdn_per_cgi": 1871.4206295135577,
+      "xa_avg_msisdn_per_cgi": 1871.258757236023,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.335029069767444,
+      "xa_ratio_cgi_per_site": 37.409520348837205,
+      "volume_cumul": 96140492.0,
+      "xa_volume_cumul": 96323702.5,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 51373.0,
+      "xa_cgis_actifs": 51475.5
+    },
+    {
+      "date": "2026-03-12",
+      "semaine": "S-2",
+      "volume": 96280382.0,
+      "xa_volume": 96133303.5,
+      "distinct_msisdn": 96280382.0,
+      "xa_distinct_msisdn": 96133303.5,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.5,
+      "distinct_cgi": 51400.0,
+      "xa_distinct_cgi": 51448.5,
+      "avg_msisdn_per_site": 69971.2078488372,
+      "xa_avg_msisdn_per_site": 69839.08326102835,
+      "avg_msisdn_per_cgi": 1873.1591828793773,
+      "xa_avg_msisdn_per_cgi": 1868.5233419509643,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.354651162790695,
+      "xa_ratio_cgi_per_site": 37.3763452947932,
+      "volume_cumul": 96280382.0,
+      "xa_volume_cumul": 96133303.5,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.5,
+      "cgis_actifs": 51400.0,
+      "xa_cgis_actifs": 51448.5
+    },
+    {
+      "date": "2026-03-13",
+      "semaine": "S-2",
+      "volume": 96307209.0,
+      "xa_volume": 96003032.0,
+      "distinct_msisdn": 96307209.0,
+      "xa_distinct_msisdn": 96003032.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51374.0,
+      "xa_distinct_cgi": 51537.0,
+      "avg_msisdn_per_site": 69990.70421511628,
+      "xa_avg_msisdn_per_site": 69769.6453488372,
+      "avg_msisdn_per_cgi": 1874.6293650484681,
+      "xa_avg_msisdn_per_cgi": 1862.7982226361644,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.33575581395349,
+      "xa_ratio_cgi_per_site": 37.45421511627907,
+      "volume_cumul": 96307209.0,
+      "xa_volume_cumul": 96003032.0,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 51374.0,
+      "xa_cgis_actifs": 51537.0
+    },
+    {
+      "date": "2026-03-14",
+      "semaine": "S-2",
+      "volume": 96338095.0,
+      "xa_volume": 95670001.0,
+      "distinct_msisdn": 96338095.0,
+      "xa_distinct_msisdn": 95670001.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51389.0,
+      "xa_distinct_cgi": 50952.0,
+      "avg_msisdn_per_site": 70013.15043604652,
+      "xa_avg_msisdn_per_site": 69527.61700581395,
+      "avg_msisdn_per_cgi": 1874.6832006849716,
+      "xa_avg_msisdn_per_cgi": 1877.6495721463339,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.346656976744185,
+      "xa_ratio_cgi_per_site": 37.02906976744186,
+      "volume_cumul": 96338095.0,
+      "xa_volume_cumul": 95670001.0,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 51389.0,
+      "xa_cgis_actifs": 50952.0
+    },
+    {
+      "date": "2026-03-15",
+      "semaine": "S-2",
+      "volume": 96396179.0,
+      "xa_volume": 96174374.33333333,
+      "distinct_msisdn": 96396179.0,
+      "xa_distinct_msisdn": 96174374.33333333,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1375.6666666666667,
+      "distinct_cgi": 51464.0,
+      "xa_distinct_cgi": 51424.0,
+      "avg_msisdn_per_site": 70055.36264534884,
+      "xa_avg_msisdn_per_site": 69911.09027396054,
+      "avg_msisdn_per_cgi": 1873.0798033576868,
+      "xa_avg_msisdn_per_cgi": 1870.218092689044,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.401162790697676,
+      "xa_ratio_cgi_per_site": 37.381153453136015,
+      "volume_cumul": 96396179.0,
+      "xa_volume_cumul": 96174374.33333333,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1375.6666666666667,
+      "cgis_actifs": 51464.0,
+      "xa_cgis_actifs": 51424.0
+    },
+    {
+      "date": "2026-03-16",
+      "semaine": "S-2",
+      "volume": 96460648.0,
+      "xa_volume": 96212884.66666667,
+      "distinct_msisdn": 96460648.0,
+      "xa_distinct_msisdn": 96212884.66666667,
+      "distinct_site": 1375.0,
+      "xa_distinct_site": 1375.6666666666667,
+      "distinct_cgi": 51450.0,
+      "xa_distinct_cgi": 51429.333333333336,
+      "avg_msisdn_per_site": 70153.19854545455,
+      "xa_avg_msisdn_per_site": 69939.20008192387,
+      "avg_msisdn_per_cgi": 1874.8425267249756,
+      "xa_avg_msisdn_per_cgi": 1870.779733144738,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.41818181818182,
+      "xa_ratio_cgi_per_site": 37.38503153629316,
+      "volume_cumul": 96460648.0,
+      "xa_volume_cumul": 96212884.66666667,
+      "sites_actifs": 1375.0,
+      "xa_sites_actifs": 1375.6666666666667,
+      "cgis_actifs": 51450.0,
+      "xa_cgis_actifs": 51429.333333333336
+    },
+    {
+      "date": "2026-03-18",
+      "semaine": "S-1",
+      "volume": 96575332.0,
+      "xa_volume": 95781635.0,
+      "distinct_msisdn": 96575332.0,
+      "xa_distinct_msisdn": 95781635.0,
+      "distinct_site": 1375.0,
+      "xa_distinct_site": 1376.5,
+      "distinct_cgi": 51507.0,
+      "xa_distinct_cgi": 51452.0,
+      "avg_msisdn_per_site": 70236.60509090908,
+      "xa_avg_msisdn_per_site": 69583.51667025553,
+      "avg_msisdn_per_cgi": 1874.9943114528123,
+      "xa_avg_msisdn_per_cgi": 1861.5727473723987,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.45963636363636,
+      "xa_ratio_cgi_per_site": 37.37888942721791,
+      "volume_cumul": 96575332.0,
+      "xa_volume_cumul": 95781635.0,
+      "sites_actifs": 1375.0,
+      "xa_sites_actifs": 1376.5,
+      "cgis_actifs": 51507.0,
+      "xa_cgis_actifs": 51452.0
+    },
+    {
+      "date": "2026-03-19",
+      "semaine": "S-1",
+      "volume": 96634142.0,
+      "xa_volume": 95956423.5,
+      "distinct_msisdn": 96634142.0,
+      "xa_distinct_msisdn": 95956423.5,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.5,
+      "distinct_cgi": 51538.0,
+      "xa_distinct_cgi": 51379.5,
+      "avg_msisdn_per_site": 70228.30087209302,
+      "xa_avg_msisdn_per_site": 69710.53674940045,
+      "avg_msisdn_per_cgi": 1875.007606038263,
+      "xa_avg_msisdn_per_cgi": 1867.5991303715214,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.45494186046512,
+      "xa_ratio_cgi_per_site": 37.32619994595599,
+      "volume_cumul": 96634142.0,
+      "xa_volume_cumul": 95956423.5,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.5,
+      "cgis_actifs": 51538.0,
+      "xa_cgis_actifs": 51379.5
+    },
+    {
+      "date": "2026-03-22",
+      "semaine": "S-1",
+      "volume": 96731317.0,
+      "xa_volume": 96062661.66666667,
+      "distinct_msisdn": 96731317.0,
+      "xa_distinct_msisdn": 96062661.66666667,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1375.6666666666667,
+      "distinct_cgi": 51478.0,
+      "xa_distinct_cgi": 51419.333333333336,
+      "avg_msisdn_per_site": 70298.92223837209,
+      "xa_avg_msisdn_per_site": 69829.90374295278,
+      "avg_msisdn_per_cgi": 1879.0807140914565,
+      "xa_avg_msisdn_per_cgi": 1868.2177891111207,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.411337209302324,
+      "xa_ratio_cgi_per_site": 37.37776198026779,
+      "volume_cumul": 96731317.0,
+      "xa_volume_cumul": 96062661.66666667,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1375.6666666666667,
+      "cgis_actifs": 51478.0,
+      "xa_cgis_actifs": 51419.333333333336
+    },
+    {
+      "date": "2026-03-23",
+      "semaine": "S-1",
+      "volume": 96750415.0,
+      "xa_volume": 96116295.66666667,
+      "distinct_msisdn": 96750415.0,
+      "xa_distinct_msisdn": 96116295.66666667,
+      "distinct_site": 1375.0,
+      "xa_distinct_site": 1375.6666666666667,
+      "distinct_cgi": 51439.0,
+      "xa_distinct_cgi": 51433.0,
+      "avg_msisdn_per_site": 70363.93818181819,
+      "xa_avg_msisdn_per_site": 69868.95353646933,
+      "avg_msisdn_per_cgi": 1880.8766694531387,
+      "xa_avg_msisdn_per_cgi": 1868.7683522353502,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.41018181818182,
+      "xa_ratio_cgi_per_site": 37.38769820295983,
+      "volume_cumul": 96750415.0,
+      "xa_volume_cumul": 96116295.66666667,
+      "sites_actifs": 1375.0,
+      "xa_sites_actifs": 1375.6666666666667,
+      "cgis_actifs": 51439.0,
+      "xa_cgis_actifs": 51433.0
+    },
+    {
+      "date": "2026-03-24",
+      "semaine": "S-1",
+      "volume": 96771866.0,
+      "xa_volume": 96008015.5,
+      "distinct_msisdn": 96771866.0,
+      "xa_distinct_msisdn": 96008015.5,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51447.0,
+      "xa_distinct_cgi": 51438.5,
+      "avg_msisdn_per_site": 70328.39098837209,
+      "xa_avg_msisdn_per_site": 69773.26707848837,
+      "avg_msisdn_per_cgi": 1881.0011468112816,
+      "xa_avg_msisdn_per_cgi": 1866.4684985871609,
+      "pct_msisdn_with_site": 100.0,
+      "xa_pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "xa_pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "xa_null_site": 0.0,
+      "null_cgi": 0.0,
+      "xa_null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "xa_null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "xa_doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.38880813953488,
+      "xa_ratio_cgi_per_site": 37.38263081395349,
+      "volume_cumul": 96771866.0,
+      "xa_volume_cumul": 96008015.5,
+      "sites_actifs": 1376.0,
+      "xa_sites_actifs": 1376.0,
+      "cgis_actifs": 51447.0,
+      "xa_cgis_actifs": 51438.5
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "CRITIQUE",
+      "check": "Jours manquants",
+      "message": "7 jour(s) manquant(s)"
+    }
+  ]
+}

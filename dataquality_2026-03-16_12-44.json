@@ -1,0 +1,311 @@
+{
+  "run_date": "2026-03-16 12:44:53",
+  "nb_datamarts": 18,
+  "global": {
+    "nb_ok": 0,
+    "nb_warn": 7,
+    "nb_fail": 11
+  },
+  "datamarts": [
+    {
+      "nom": "FACT_MOMO_ALL_POWER_BI",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Doublons (9)",
+        "Trend anomalies (8)"
+      ],
+      "warnings": [
+        "Volumétrie (8 warnings)"
+      ],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 9,
+      "doublons": 9,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_MSISDN_RGS_SNAP",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (4)",
+        "Trend anomalies (7)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "FACT_MOMO_NON_FINAN_VALUE",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 1,
+      "nb_warnings": 0,
+      "nb_ok": 6,
+      "critiques": [
+        "Doublons (6)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 6,
+      "doublons": 6,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_RGS_COMPETITORS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (1)",
+        "Trend anomalies (3)"
+      ],
+      "warnings": [
+        "Volumétrie (3 warnings)"
+      ],
+      "freshness": "2j retard — 2026-03-14",
+      "derniere_date": "2026-03-14",
+      "nb_jours": 4,
+      "doublons": 0,
+      "jours_manquants": 1
+    },
+    {
+      "nom": "KYC_PRIMARY_SIM_SCORING",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 7,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "BENIN_WHO_SEES_WHO_V2",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (1)",
+        "Trend anomalies (8)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 7,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_EBU_CUG_TRAFFIC",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 2,
+      "nb_ok": 5,
+      "critiques": [],
+      "warnings": [
+        "Volumétrie (1 warnings)",
+        "Trend (4 warnings)"
+      ],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "LOCATION_SUBS_HIST",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "FACT_MOMO_NON_FINAN",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 2,
+      "nb_ok": 5,
+      "critiques": [],
+      "warnings": [
+        "Volumétrie (1 warnings)",
+        "Trend (1 warnings)"
+      ],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_HD_MOMO_REFILL_TRX",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 1,
+      "nb_warnings": 1,
+      "nb_ok": 5,
+      "critiques": [
+        "Trend anomalies (1)"
+      ],
+      "warnings": [
+        "Volumétrie (3 warnings)"
+      ],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "FACT_MOMO_PARTNE",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (1)",
+        "Trend anomalies (5)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "LOCATION_SUBS",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 1,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_CXO_HOURLY_ANALYSIS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (12)",
+        "Trend anomalies (18)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 7,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_CXO_BI",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (3)",
+        "Trend anomalies (5)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "KYC_HIGH_CLTV_SCORING",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (6)",
+        "Trend anomalies (5)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 7,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_CUSTOMER_DATA_KPIS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (8)",
+        "Trend anomalies (8)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_BANDEVALUE_CELL",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_IT_CGI_DATA",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 4,
+      "nb_warnings": 0,
+      "nb_ok": 3,
+      "critiques": [
+        "Doublons (62)",
+        "Volumétrie KO (26)",
+        "Outliers (LOWS:3 HIGHS:0)",
+        "Trend anomalies (51)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 94,
+      "doublons": 62,
+      "jours_manquants": 0
+    }
+  ]
+}

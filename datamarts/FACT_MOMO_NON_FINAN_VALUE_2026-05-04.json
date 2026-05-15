@@ -1,0 +1,295 @@
+{
+  "run_date": "2026-05-04 16:56:51",
+  "nom": "FACT_MOMO_NON_FINAN_VALUE",
+  "statut": "✅ OK",
+  "resume": {
+    "critiques": [],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 0,
+    "nb_ok": 7
+  },
+  "snapshot_jour": [
+    {
+      "check": "Complétude",
+      "statut": "ok",
+      "detail": "Aucune valeur nulle le 2026-05-03"
+    },
+    {
+      "check": "Doublons",
+      "statut": "ok",
+      "detail": "Aucun doublon le 2026-05-03"
+    },
+    {
+      "check": "Jours manquants",
+      "statut": "ok",
+      "detail": "Série continue jusqu'au 2026-05-03"
+    },
+    {
+      "check": "Freshness",
+      "statut": "ok",
+      "detail": "À jour — 2026-05-03"
+    },
+    {
+      "check": "Volumétrie",
+      "statut": "ok",
+      "detail": "Volume normal le 2026-05-03"
+    },
+    {
+      "check": "Outliers Z-score",
+      "statut": "ok",
+      "detail": "Aucune valeur aberrante le 2026-05-03"
+    },
+    {
+      "check": "Trend MM7",
+      "statut": "ok",
+      "detail": "Tendance normale le 2026-05-03"
+    }
+  ],
+  "sante_periode": {
+    "nb_anomalies_total": 0,
+    "nb_warnings_total": 0,
+    "score_stabilite": 100,
+    "niveau": "stable"
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "À jour — 2026-05-03",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 31,
+    "derniere_date": "2026-05-03"
+  },
+  "kpis_disponibles": [],
+  "kpi_data": [
+    {
+      "date": "2026-04-03"
+    },
+    {
+      "date": "2026-04-04"
+    },
+    {
+      "date": "2026-04-05"
+    },
+    {
+      "date": "2026-04-06"
+    },
+    {
+      "date": "2026-04-07"
+    },
+    {
+      "date": "2026-04-08"
+    },
+    {
+      "date": "2026-04-09"
+    },
+    {
+      "date": "2026-04-10"
+    },
+    {
+      "date": "2026-04-11"
+    },
+    {
+      "date": "2026-04-12"
+    },
+    {
+      "date": "2026-04-13"
+    },
+    {
+      "date": "2026-04-14"
+    },
+    {
+      "date": "2026-04-15"
+    },
+    {
+      "date": "2026-04-16"
+    },
+    {
+      "date": "2026-04-17"
+    },
+    {
+      "date": "2026-04-18"
+    },
+    {
+      "date": "2026-04-19"
+    },
+    {
+      "date": "2026-04-20"
+    },
+    {
+      "date": "2026-04-21"
+    },
+    {
+      "date": "2026-04-22"
+    },
+    {
+      "date": "2026-04-23"
+    },
+    {
+      "date": "2026-04-24"
+    },
+    {
+      "date": "2026-04-25"
+    },
+    {
+      "date": "2026-04-26"
+    },
+    {
+      "date": "2026-04-27"
+    },
+    {
+      "date": "2026-04-28"
+    },
+    {
+      "date": "2026-04-29"
+    },
+    {
+      "date": "2026-04-30"
+    },
+    {
+      "date": "2026-05-01"
+    },
+    {
+      "date": "2026-05-02"
+    },
+    {
+      "date": "2026-05-03"
+    }
+  ],
+  "kpi_stats": {},
+  "volumetrie": [],
+  "trend_detail": [],
+  "comparaison_4sem": [
+    {
+      "date": "2026-04-06",
+      "semaine": "S-4"
+    },
+    {
+      "date": "2026-04-07",
+      "semaine": "S-4"
+    },
+    {
+      "date": "2026-04-08",
+      "semaine": "S-4"
+    },
+    {
+      "date": "2026-04-09",
+      "semaine": "S-4"
+    },
+    {
+      "date": "2026-04-10",
+      "semaine": "S-4"
+    },
+    {
+      "date": "2026-04-11",
+      "semaine": "S-4"
+    },
+    {
+      "date": "2026-04-12",
+      "semaine": "S-4"
+    },
+    {
+      "date": "2026-04-13",
+      "semaine": "S-3"
+    },
+    {
+      "date": "2026-04-14",
+      "semaine": "S-3"
+    },
+    {
+      "date": "2026-04-15",
+      "semaine": "S-3"
+    },
+    {
+      "date": "2026-04-16",
+      "semaine": "S-3"
+    },
+    {
+      "date": "2026-04-17",
+      "semaine": "S-3"
+    },
+    {
+      "date": "2026-04-18",
+      "semaine": "S-3"
+    },
+    {
+      "date": "2026-04-19",
+      "semaine": "S-3"
+    },
+    {
+      "date": "2026-04-20",
+      "semaine": "S-2"
+    },
+    {
+      "date": "2026-04-21",
+      "semaine": "S-2"
+    },
+    {
+      "date": "2026-04-22",
+      "semaine": "S-2"
+    },
+    {
+      "date": "2026-04-23",
+      "semaine": "S-2"
+    },
+    {
+      "date": "2026-04-24",
+      "semaine": "S-2"
+    },
+    {
+      "date": "2026-04-25",
+      "semaine": "S-2"
+    },
+    {
+      "date": "2026-04-26",
+      "semaine": "S-2"
+    },
+    {
+      "date": "2026-04-27",
+      "semaine": "S-1"
+    },
+    {
+      "date": "2026-04-28",
+      "semaine": "S-1"
+    },
+    {
+      "date": "2026-04-29",
+      "semaine": "S-1"
+    },
+    {
+      "date": "2026-04-30",
+      "semaine": "S-1"
+    },
+    {
+      "date": "2026-05-01",
+      "semaine": "S-1"
+    },
+    {
+      "date": "2026-05-02",
+      "semaine": "S-1"
+    },
+    {
+      "date": "2026-05-03",
+      "semaine": "S-1"
+    }
+  ],
+  "anomalies": [],
+  "anomalies_detail": []
+}

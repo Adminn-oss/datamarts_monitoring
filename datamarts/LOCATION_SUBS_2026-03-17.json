@@ -1,0 +1,341 @@
+{
+  "run_date": "2026-03-17 11:30:54",
+  "nom": "LOCATION_SUBS",
+  "statut": "⚠️ WARNING",
+  "resume": {
+    "critiques": [],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 0,
+    "nb_ok": 7
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "1j retard — 2026-03-16",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 1,
+    "derniere_date": "2026-03-16"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "distinct_site",
+    "distinct_cgi",
+    "distinct_commune",
+    "distinct_departement",
+    "distinct_region",
+    "distinct_dealer",
+    "tech_2g",
+    "tech_3g",
+    "tech_4g",
+    "tech_5g",
+    "pct_4g",
+    "pct_5g",
+    "distinct_locality",
+    "distinct_cellname"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-16",
+      "volume": 96460648.0,
+      "distinct_msisdn": 96460648.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51450.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40479193.0,
+      "tech_3g": 53597583.0,
+      "tech_4g": 2383872.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.471341473882697,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34839.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 96460648.0,
+      "std": 0.0,
+      "min": 96460648.0,
+      "max": 96460648.0,
+      "upper_band": 96460648.0,
+      "lower_band": 96460648.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 96460648.0,
+      "std": 0.0,
+      "min": 96460648.0,
+      "max": 96460648.0,
+      "upper_band": 96460648.0,
+      "lower_band": 96460648.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_site": {
+      "mean": 1375.0,
+      "std": 0.0,
+      "min": 1375.0,
+      "max": 1375.0,
+      "upper_band": 1375.0,
+      "lower_band": 1375.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_cgi": {
+      "mean": 51450.0,
+      "std": 0.0,
+      "min": 51450.0,
+      "max": 51450.0,
+      "upper_band": 51450.0,
+      "lower_band": 51450.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_commune": {
+      "mean": 79.0,
+      "std": 0.0,
+      "min": 79.0,
+      "max": 79.0,
+      "upper_band": 79.0,
+      "lower_band": 79.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_departement": {
+      "mean": 14.0,
+      "std": 0.0,
+      "min": 14.0,
+      "max": 14.0,
+      "upper_band": 14.0,
+      "lower_band": 14.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_region": {
+      "mean": 7.0,
+      "std": 0.0,
+      "min": 7.0,
+      "max": 7.0,
+      "upper_band": 7.0,
+      "lower_band": 7.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_dealer": {
+      "mean": 8.0,
+      "std": 0.0,
+      "min": 8.0,
+      "max": 8.0,
+      "upper_band": 8.0,
+      "lower_band": 8.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "tech_2g": {
+      "mean": 40479193.0,
+      "std": 0.0,
+      "min": 40479193.0,
+      "max": 40479193.0,
+      "upper_band": 40479193.0,
+      "lower_band": 40479193.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "tech_3g": {
+      "mean": 53597583.0,
+      "std": 0.0,
+      "min": 53597583.0,
+      "max": 53597583.0,
+      "upper_band": 53597583.0,
+      "lower_band": 53597583.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "tech_4g": {
+      "mean": 2383872.0,
+      "std": 0.0,
+      "min": 2383872.0,
+      "max": 2383872.0,
+      "upper_band": 2383872.0,
+      "lower_band": 2383872.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "tech_5g": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_4g": {
+      "mean": 2.47,
+      "std": 0.0,
+      "min": 2.47,
+      "max": 2.47,
+      "upper_band": 2.47,
+      "lower_band": 2.47,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_5g": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_locality": {
+      "mean": 1152.0,
+      "std": 0.0,
+      "min": 1152.0,
+      "max": 1152.0,
+      "upper_band": 1152.0,
+      "lower_band": 1152.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_cellname": {
+      "mean": 34839.0,
+      "std": 0.0,
+      "min": 34839.0,
+      "max": 34839.0,
+      "upper_band": 34839.0,
+      "lower_band": 34839.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-16",
+      "volume": 96460648.0,
+      "distinct_msisdn": 96460648.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51450.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40479193.0,
+      "tech_3g": 53597583.0,
+      "tech_4g": 2383872.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.471341473882697,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34839.0
+    }
+  ],
+  "anomalies": []
+}

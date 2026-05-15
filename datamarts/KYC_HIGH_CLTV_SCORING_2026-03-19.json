@@ -1,0 +1,3986 @@
+{
+  "run_date": "2026-03-19 12:00:23",
+  "nom": "KYC_HIGH_CLTV_SCORING",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [
+      "Volumétrie KO (40)",
+      "Trend anomalies (51)"
+    ],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Outliers"
+    ],
+    "nb_crit": 2,
+    "nb_warn": 0,
+    "nb_ok": 5
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "1j retard — 2026-03-18",
+    "volumetrie_ko": 40,
+    "volumetrie_warn": 26,
+    "trend_anomalies": 51,
+    "trend_warnings": 58,
+    "nb_jours": 31,
+    "derniere_date": "2026-03-18"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "distinct_site",
+    "avg_final_score",
+    "High_segment",
+    "Medium_segment",
+    "Low_segment",
+    "quality_acquisition",
+    "flag_multi_imei",
+    "flag_first_time_new",
+    "avg_recharge_depth",
+    "avg_usage_breadth",
+    "avg_bundle_adoption",
+    "avg_days_active",
+    "pct_high_segment",
+    "pct_quality_acquisition"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-02-16",
+      "volume": 2677.0,
+      "distinct_msisdn": 2677.0,
+      "distinct_site": 593.0,
+      "avg_final_score": 53.64101606275682,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 1812.0,
+      "flag_multi_imei": 16120.0,
+      "flag_first_time_new": 51500.0,
+      "avg_recharge_depth": 3.4546133731789315,
+      "avg_usage_breadth": 14.30855435188644,
+      "avg_bundle_adoption": 5.065371684721703,
+      "avg_days_active": 5.552857676503549,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 67.68771012327231
+    },
+    {
+      "date": "2026-02-17",
+      "volume": 7230.0,
+      "distinct_msisdn": 7230.0,
+      "distinct_site": 943.0,
+      "avg_final_score": 56.20525587828492,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 5185.0,
+      "flag_multi_imei": 43730.0,
+      "flag_first_time_new": 139140.0,
+      "avg_recharge_depth": 3.9431535269709546,
+      "avg_usage_breadth": 15.136929460580912,
+      "avg_bundle_adoption": 5.443983402489627,
+      "avg_days_active": 6.3879668049792535,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 71.71507607192254
+    },
+    {
+      "date": "2026-02-18",
+      "volume": 7317.0,
+      "distinct_msisdn": 7317.0,
+      "distinct_site": 976.0,
+      "avg_final_score": 55.7173705070384,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 5258.0,
+      "flag_multi_imei": 43850.0,
+      "flag_first_time_new": 140420.0,
+      "avg_recharge_depth": 3.86606532731994,
+      "avg_usage_breadth": 15.207872078720786,
+      "avg_bundle_adoption": 5.31570315703157,
+      "avg_days_active": 6.143911439114391,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 71.86005193385267
+    },
+    {
+      "date": "2026-02-19",
+      "volume": 7447.0,
+      "distinct_msisdn": 7447.0,
+      "distinct_site": 936.0,
+      "avg_final_score": 54.18651806096415,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 5066.0,
+      "flag_multi_imei": 43110.0,
+      "flag_first_time_new": 143260.0,
+      "avg_recharge_depth": 3.5155096011816838,
+      "avg_usage_breadth": 14.645091983349,
+      "avg_bundle_adoption": 5.140324963072378,
+      "avg_days_active": 5.859406472404995,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 68.0273935813079
+    },
+    {
+      "date": "2026-02-20",
+      "volume": 6967.0,
+      "distinct_msisdn": 6967.0,
+      "distinct_site": 907.0,
+      "avg_final_score": 55.901105210277024,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 5083.0,
+      "flag_multi_imei": 42010.0,
+      "flag_first_time_new": 133640.0,
+      "avg_recharge_depth": 3.7625950911439645,
+      "avg_usage_breadth": 15.354384957657528,
+      "avg_bundle_adoption": 5.397588632122865,
+      "avg_days_active": 6.174824171092292,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 72.95823166355677
+    },
+    {
+      "date": "2026-02-21",
+      "volume": 7011.0,
+      "distinct_msisdn": 7011.0,
+      "distinct_site": 939.0,
+      "avg_final_score": 57.0998431036942,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 5220.0,
+      "flag_multi_imei": 42010.0,
+      "flag_first_time_new": 134660.0,
+      "avg_recharge_depth": 4.100271002710027,
+      "avg_usage_breadth": 15.468549422336329,
+      "avg_bundle_adoption": 5.875053487376979,
+      "avg_days_active": 6.456996148908858,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 74.45442875481386
+    },
+    {
+      "date": "2026-02-22",
+      "volume": 5101.0,
+      "distinct_msisdn": 5101.0,
+      "distinct_site": 890.0,
+      "avg_final_score": 61.12507351499706,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 3988.0,
+      "flag_multi_imei": 29920.0,
+      "flag_first_time_new": 97920.0,
+      "avg_recharge_depth": 5.122328955106842,
+      "avg_usage_breadth": 15.914526563418937,
+      "avg_bundle_adoption": 7.2426975102921,
+      "avg_days_active": 7.783767888649284,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 78.18074887277004
+    },
+    {
+      "date": "2026-02-23",
+      "volume": 1928.0,
+      "distinct_msisdn": 1928.0,
+      "distinct_site": 543.0,
+      "avg_final_score": 62.079356846473026,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 1571.0,
+      "flag_multi_imei": 11730.0,
+      "flag_first_time_new": 37300.0,
+      "avg_recharge_depth": 5.369813278008299,
+      "avg_usage_breadth": 16.5902489626556,
+      "avg_bundle_adoption": 7.157676348547718,
+      "avg_days_active": 7.531120331950207,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 81.48340248962656
+    },
+    {
+      "date": "2026-02-24",
+      "volume": 11138.0,
+      "distinct_msisdn": 11138.0,
+      "distinct_site": 1038.0,
+      "avg_final_score": 60.30463278865146,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8493.0,
+      "flag_multi_imei": 68150.0,
+      "flag_first_time_new": 213360.0,
+      "avg_recharge_depth": 5.310019752199676,
+      "avg_usage_breadth": 15.328604776441013,
+      "avg_bundle_adoption": 6.854911115101454,
+      "avg_days_active": 7.5363620039504395,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 76.2524690249596
+    },
+    {
+      "date": "2026-02-25",
+      "volume": 11110.0,
+      "distinct_msisdn": 11110.0,
+      "distinct_site": 1046.0,
+      "avg_final_score": 59.500900090009004,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8425.0,
+      "flag_multi_imei": 68990.0,
+      "flag_first_time_new": 213120.0,
+      "avg_recharge_depth": 4.943924392439244,
+      "avg_usage_breadth": 15.287848784878488,
+      "avg_bundle_adoption": 6.650765076507651,
+      "avg_days_active": 7.225922592259226,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 75.83258325832584
+    },
+    {
+      "date": "2026-02-26",
+      "volume": 11054.0,
+      "distinct_msisdn": 11054.0,
+      "distinct_site": 1051.0,
+      "avg_final_score": 58.37705807852361,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8217.0,
+      "flag_multi_imei": 69090.0,
+      "flag_first_time_new": 212720.0,
+      "avg_recharge_depth": 4.681382305047946,
+      "avg_usage_breadth": 15.05265062420843,
+      "avg_bundle_adoption": 6.252940112176588,
+      "avg_days_active": 6.896146191423919,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 74.33508232314094
+    },
+    {
+      "date": "2026-02-27",
+      "volume": 10076.0,
+      "distinct_msisdn": 10076.0,
+      "distinct_site": 1028.0,
+      "avg_final_score": 57.60232235013894,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 7350.0,
+      "flag_multi_imei": 59360.0,
+      "flag_first_time_new": 193420.0,
+      "avg_recharge_depth": 4.347856292179436,
+      "avg_usage_breadth": 15.030964668519253,
+      "avg_bundle_adoption": 6.328404128622469,
+      "avg_days_active": 6.8077610162763005,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 72.94561333862643
+    },
+    {
+      "date": "2026-02-28",
+      "volume": 8037.0,
+      "distinct_msisdn": 8037.0,
+      "distinct_site": 1006.0,
+      "avg_final_score": 59.46721413462735,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 5999.0,
+      "flag_multi_imei": 48000.0,
+      "flag_first_time_new": 154320.0,
+      "avg_recharge_depth": 4.932686325743437,
+      "avg_usage_breadth": 15.135498320268757,
+      "avg_bundle_adoption": 6.834639790966778,
+      "avg_days_active": 7.3908174692049275,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 74.64227945750902
+    },
+    {
+      "date": "2026-03-01",
+      "volume": 6831.0,
+      "distinct_msisdn": 6831.0,
+      "distinct_site": 946.0,
+      "avg_final_score": 58.254135558483384,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 4997.0,
+      "flag_multi_imei": 40790.0,
+      "flag_first_time_new": 131520.0,
+      "avg_recharge_depth": 4.628897672375933,
+      "avg_usage_breadth": 14.909090909090908,
+      "avg_bundle_adoption": 6.394378568291612,
+      "avg_days_active": 7.09705753184014,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 73.15180793441664
+    },
+    {
+      "date": "2026-03-02",
+      "volume": 3736.0,
+      "distinct_msisdn": 3736.0,
+      "distinct_site": 695.0,
+      "avg_final_score": 58.95476445396146,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 2866.0,
+      "flag_multi_imei": 23220.0,
+      "flag_first_time_new": 71780.0,
+      "avg_recharge_depth": 4.57762312633833,
+      "avg_usage_breadth": 15.374197002141328,
+      "avg_bundle_adoption": 6.432012847965739,
+      "avg_days_active": 7.142665952890792,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 76.71306209850107
+    },
+    {
+      "date": "2026-03-03",
+      "volume": 11233.0,
+      "distinct_msisdn": 11233.0,
+      "distinct_site": 1051.0,
+      "avg_final_score": 57.33018783940176,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8414.0,
+      "flag_multi_imei": 72180.0,
+      "flag_first_time_new": 215260.0,
+      "avg_recharge_depth": 4.213300097925755,
+      "avg_usage_breadth": 15.301522300364995,
+      "avg_bundle_adoption": 5.73399804148491,
+      "avg_days_active": 6.492477521588178,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 74.9042998308555
+    },
+    {
+      "date": "2026-03-04",
+      "volume": 11052.0,
+      "distinct_msisdn": 11052.0,
+      "distinct_site": 1021.0,
+      "avg_final_score": 57.19254433586681,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8275.0,
+      "flag_multi_imei": 68220.0,
+      "flag_first_time_new": 211780.0,
+      "avg_recharge_depth": 4.111563517915309,
+      "avg_usage_breadth": 15.42671009771987,
+      "avg_bundle_adoption": 5.846905537459284,
+      "avg_days_active": 6.4725841476655805,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 74.87332609482446
+    },
+    {
+      "date": "2026-03-05",
+      "volume": 11741.0,
+      "distinct_msisdn": 11741.0,
+      "distinct_site": 1043.0,
+      "avg_final_score": 55.854782386508816,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8416.0,
+      "flag_multi_imei": 71110.0,
+      "flag_first_time_new": 224920.0,
+      "avg_recharge_depth": 3.9470232518524826,
+      "avg_usage_breadth": 14.921556937228516,
+      "avg_bundle_adoption": 5.6123839536666384,
+      "avg_days_active": 6.160463333617239,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 71.68043607869858
+    },
+    {
+      "date": "2026-03-06",
+      "volume": 10863.0,
+      "distinct_msisdn": 10863.0,
+      "distinct_site": 1051.0,
+      "avg_final_score": 57.191383595691796,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8186.0,
+      "flag_multi_imei": 67880.0,
+      "flag_first_time_new": 208140.0,
+      "avg_recharge_depth": 3.998435054773083,
+      "avg_usage_breadth": 15.501242750621376,
+      "avg_bundle_adoption": 5.834023750345208,
+      "avg_days_active": 6.448494890914112,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 75.3567154561355
+    },
+    {
+      "date": "2026-03-07",
+      "volume": 10753.0,
+      "distinct_msisdn": 10753.0,
+      "distinct_site": 993.0,
+      "avg_final_score": 56.33646424253697,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 7837.0,
+      "flag_multi_imei": 65760.0,
+      "flag_first_time_new": 205820.0,
+      "avg_recharge_depth": 3.8701757649028177,
+      "avg_usage_breadth": 15.140890914163489,
+      "avg_bundle_adoption": 5.678880312470938,
+      "avg_days_active": 6.39030968101925,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 72.88198642239375
+    },
+    {
+      "date": "2026-03-08",
+      "volume": 9422.0,
+      "distinct_msisdn": 9422.0,
+      "distinct_site": 941.0,
+      "avg_final_score": 55.59806835066865,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 6729.0,
+      "flag_multi_imei": 56870.0,
+      "flag_first_time_new": 180900.0,
+      "avg_recharge_depth": 3.6897686266185525,
+      "avg_usage_breadth": 15.120993419656124,
+      "avg_bundle_adoption": 5.545001061345786,
+      "avg_days_active": 6.0066864784546805,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 71.41795797070685
+    },
+    {
+      "date": "2026-03-09",
+      "volume": 3746.0,
+      "distinct_msisdn": 3746.0,
+      "distinct_site": 627.0,
+      "avg_final_score": 55.965563267485315,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 2679.0,
+      "flag_multi_imei": 23080.0,
+      "flag_first_time_new": 71680.0,
+      "avg_recharge_depth": 4.007207688200747,
+      "avg_usage_breadth": 14.689268553123332,
+      "avg_bundle_adoption": 5.738120662039509,
+      "avg_days_active": 6.234650293646556,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 71.5162840363054
+    },
+    {
+      "date": "2026-03-10",
+      "volume": 10900.0,
+      "distinct_msisdn": 10900.0,
+      "distinct_site": 998.0,
+      "avg_final_score": 57.03504587155963,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8118.0,
+      "flag_multi_imei": 67770.0,
+      "flag_first_time_new": 209140.0,
+      "avg_recharge_depth": 3.930275229357798,
+      "avg_usage_breadth": 15.39743119266055,
+      "avg_bundle_adoption": 5.7357798165137615,
+      "avg_days_active": 6.56697247706422,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 74.4770642201835
+    },
+    {
+      "date": "2026-03-11",
+      "volume": 10660.0,
+      "distinct_msisdn": 10660.0,
+      "distinct_site": 954.0,
+      "avg_final_score": 56.206754221388366,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 7797.0,
+      "flag_multi_imei": 65910.0,
+      "flag_first_time_new": 204580.0,
+      "avg_recharge_depth": 3.7125703564727957,
+      "avg_usage_breadth": 15.409756097560976,
+      "avg_bundle_adoption": 5.470919324577861,
+      "avg_days_active": 6.23921200750469,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 73.14258911819887
+    },
+    {
+      "date": "2026-03-12",
+      "volume": 9872.0,
+      "distinct_msisdn": 9872.0,
+      "distinct_site": 895.0,
+      "avg_final_score": 55.0094205834684,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 7101.0,
+      "flag_multi_imei": 61150.0,
+      "flag_first_time_new": 188220.0,
+      "avg_recharge_depth": 3.4337520259319287,
+      "avg_usage_breadth": 15.243111831442464,
+      "avg_bundle_adoption": 5.103829011345219,
+      "avg_days_active": 5.96839546191248,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 71.9307131280389
+    },
+    {
+      "date": "2026-03-13",
+      "volume": 10095.0,
+      "distinct_msisdn": 10095.0,
+      "distinct_site": 978.0,
+      "avg_final_score": 55.506488360574544,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 7341.0,
+      "flag_multi_imei": 61690.0,
+      "flag_first_time_new": 193140.0,
+      "avg_recharge_depth": 3.3949479940564635,
+      "avg_usage_breadth": 15.400297176820208,
+      "avg_bundle_adoption": 5.312035661218425,
+      "avg_days_active": 6.156017830609213,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 72.71916790490341
+    },
+    {
+      "date": "2026-03-14",
+      "volume": 8260.0,
+      "distinct_msisdn": 8260.0,
+      "distinct_site": 994.0,
+      "avg_final_score": 56.37929782082325,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 5915.0,
+      "flag_multi_imei": 49380.0,
+      "flag_first_time_new": 158700.0,
+      "avg_recharge_depth": 3.976271186440678,
+      "avg_usage_breadth": 14.890314769975786,
+      "avg_bundle_adoption": 5.5441888619854724,
+      "avg_days_active": 6.7772397094431,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 71.61016949152543
+    },
+    {
+      "date": "2026-03-15",
+      "volume": 7108.0,
+      "distinct_msisdn": 7108.0,
+      "distinct_site": 1080.0,
+      "avg_final_score": 56.3038829487901,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 5298.0,
+      "flag_multi_imei": 44290.0,
+      "flag_first_time_new": 136760.0,
+      "avg_recharge_depth": 3.7764490714687677,
+      "avg_usage_breadth": 15.282779966235228,
+      "avg_bundle_adoption": 5.168120427687113,
+      "avg_days_active": 6.605233539673607,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 74.53573438379291
+    },
+    {
+      "date": "2026-03-16",
+      "volume": 3693.0,
+      "distinct_msisdn": 3693.0,
+      "distinct_site": 603.0,
+      "avg_final_score": 56.0536149471974,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 2820.0,
+      "flag_multi_imei": 25060.0,
+      "flag_first_time_new": 70980.0,
+      "avg_recharge_depth": 3.4985106959111834,
+      "avg_usage_breadth": 15.509341998375305,
+      "avg_bundle_adoption": 4.825345247766044,
+      "avg_days_active": 6.214459788789602,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 76.36068237205524
+    },
+    {
+      "date": "2026-03-17",
+      "volume": 10323.0,
+      "distinct_msisdn": 10323.0,
+      "distinct_site": 1021.0,
+      "avg_final_score": 52.77913397268236,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 7080.0,
+      "flag_multi_imei": 65350.0,
+      "flag_first_time_new": 198520.0,
+      "avg_recharge_depth": 3.639445897510414,
+      "avg_usage_breadth": 12.280732345248474,
+      "avg_bundle_adoption": 4.95350188898576,
+      "avg_days_active": 6.344086021505376,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 68.58471374600407
+    },
+    {
+      "date": "2026-03-18",
+      "volume": 10645.0,
+      "distinct_msisdn": 10645.0,
+      "distinct_site": 1000.0,
+      "avg_final_score": 51.10643494598403,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 7200.0,
+      "flag_multi_imei": 68680.0,
+      "flag_first_time_new": 204220.0,
+      "avg_recharge_depth": 3.166838891498356,
+      "avg_usage_breadth": 12.198403006106153,
+      "avg_bundle_adoption": 4.4189760450915925,
+      "avg_days_active": 5.685767966181306,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 67.63738844527948
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 8323.42,
+      "std": 2847.31,
+      "min": 1928.0,
+      "max": 11741.0,
+      "upper_band": 14018.04,
+      "lower_band": 2628.8,
+      "trend": [
+        null,
+        null,
+        4953.5,
+        5741.33,
+        6167.75,
+        6327.6,
+        6441.5,
+        6250.0,
+        6143.0,
+        6701.29,
+        7243.14,
+        7758.43,
+        8202.57,
+        8349.14,
+        8596.29,
+        8854.57,
+        8868.14,
+        8859.86,
+        8958.0,
+        9070.43,
+        9458.43,
+        9828.57,
+        9830.0,
+        9782.43,
+        9726.43,
+        9459.43,
+        9349.71,
+        8993.57,
+        8663.0,
+        8655.43,
+        8573.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 8323.42,
+      "std": 2847.31,
+      "min": 1928.0,
+      "max": 11741.0,
+      "upper_band": 14018.04,
+      "lower_band": 2628.8,
+      "trend": [
+        null,
+        null,
+        4953.5,
+        5741.33,
+        6167.75,
+        6327.6,
+        6441.5,
+        6250.0,
+        6143.0,
+        6701.29,
+        7243.14,
+        7758.43,
+        8202.57,
+        8349.14,
+        8596.29,
+        8854.57,
+        8868.14,
+        8859.86,
+        8958.0,
+        9070.43,
+        9458.43,
+        9828.57,
+        9830.0,
+        9782.43,
+        9726.43,
+        9459.43,
+        9349.71,
+        8993.57,
+        8663.0,
+        8655.43,
+        8573.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_site": {
+      "mean": 928.61,
+      "std": 148.12,
+      "min": 543.0,
+      "max": 1080.0,
+      "upper_band": 1224.85,
+      "lower_band": 632.38,
+      "trend": [
+        null,
+        null,
+        768.0,
+        837.33,
+        862.0,
+        871.0,
+        882.33,
+        883.43,
+        876.29,
+        889.86,
+        899.86,
+        916.29,
+        933.57,
+        943.14,
+        951.14,
+        972.86,
+        974.71,
+        971.14,
+        970.0,
+        973.29,
+        971.43,
+        970.71,
+        961.0,
+        953.43,
+        943.86,
+        922.71,
+        912.29,
+        912.43,
+        932.29,
+        928.86,
+        932.14
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_final_score": {
+      "mean": 56.78,
+      "std": 2.28,
+      "min": 51.11,
+      "max": 62.08,
+      "upper_band": 61.34,
+      "lower_band": 52.22,
+      "trend": [
+        null,
+        null,
+        54.92,
+        55.19,
+        54.94,
+        55.13,
+        55.46,
+        56.27,
+        57.47,
+        58.06,
+        58.6,
+        59.2,
+        59.44,
+        59.78,
+        59.37,
+        58.92,
+        58.5,
+        58.17,
+        57.81,
+        57.75,
+        57.3,
+        56.92,
+        56.5,
+        56.45,
+        56.31,
+        56.19,
+        55.95,
+        55.96,
+        56.06,
+        56.07,
+        55.46
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "High_segment": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "Medium_segment": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "Low_segment": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "quality_acquisition": {
+      "mean": 6088.26,
+      "std": 2084.18,
+      "min": 1571.0,
+      "max": 8493.0,
+      "upper_band": 10256.62,
+      "lower_band": 1919.9,
+      "trend": [
+        null,
+        null,
+        3498.5,
+        4085.0,
+        4330.25,
+        4480.8,
+        4604.0,
+        4516.0,
+        4481.57,
+        4954.14,
+        5406.57,
+        5856.71,
+        6180.57,
+        6291.86,
+        6436.0,
+        6621.0,
+        6609.71,
+        6588.29,
+        6616.71,
+        6736.14,
+        6998.71,
+        7246.14,
+        7219.43,
+        7177.14,
+        7108.86,
+        6921.0,
+        6800.29,
+        6525.71,
+        6321.29,
+        6341.43,
+        6193.14
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "flag_multi_imei": {
+      "mean": 51111.61,
+      "std": 17831.34,
+      "min": 11730.0,
+      "max": 72180.0,
+      "upper_band": 86774.28,
+      "lower_band": 15448.94,
+      "trend": [
+        null,
+        null,
+        29925.0,
+        34566.67,
+        36702.5,
+        37764.0,
+        38471.67,
+        37250.0,
+        36622.86,
+        40111.43,
+        43702.86,
+        47414.29,
+        49892.86,
+        50748.57,
+        52301.43,
+        53942.86,
+        54518.57,
+        54408.57,
+        54697.14,
+        55914.29,
+        58451.43,
+        60748.57,
+        60728.57,
+        60098.57,
+        59768.57,
+        58345.71,
+        57461.43,
+        55121.43,
+        53324.29,
+        53607.14,
+        53261.43
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "flag_first_time_new": {
+      "mean": 159704.52,
+      "std": 54510.08,
+      "min": 37300.0,
+      "max": 224920.0,
+      "upper_band": 268724.68,
+      "lower_band": 50684.35,
+      "trend": [
+        null,
+        null,
+        95320.0,
+        110353.33,
+        118580.0,
+        121592.0,
+        123770.0,
+        120077.14,
+        118048.57,
+        128651.43,
+        139037.14,
+        148960.0,
+        157500.0,
+        160308.57,
+        165108.57,
+        170034.29,
+        170305.71,
+        170114.29,
+        171857.14,
+        173960.0,
+        181317.14,
+        188371.43,
+        188357.14,
+        187482.86,
+        186454.29,
+        181211.43,
+        179068.57,
+        172337.14,
+        166031.43,
+        165931.43,
+        164414.29
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_recharge_depth": {
+      "mean": 4.09,
+      "std": 0.58,
+      "min": 3.17,
+      "max": 5.37,
+      "upper_band": 5.25,
+      "lower_band": 2.94,
+      "trend": [
+        null,
+        null,
+        3.7,
+        3.75,
+        3.69,
+        3.71,
+        3.77,
+        3.97,
+        4.24,
+        4.44,
+        4.59,
+        4.76,
+        4.84,
+        4.96,
+        4.89,
+        4.77,
+        4.62,
+        4.5,
+        4.39,
+        4.34,
+        4.19,
+        4.06,
+        3.98,
+        3.94,
+        3.88,
+        3.81,
+        3.72,
+        3.73,
+        3.75,
+        3.67,
+        3.63
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_usage_breadth": {
+      "mean": 15.05,
+      "std": 0.83,
+      "min": 12.2,
+      "max": 16.59,
+      "upper_band": 16.71,
+      "lower_band": 13.38,
+      "trend": [
+        null,
+        null,
+        14.72,
+        14.88,
+        14.82,
+        14.93,
+        15.02,
+        15.15,
+        15.47,
+        15.5,
+        15.51,
+        15.57,
+        15.52,
+        15.48,
+        15.33,
+        15.16,
+        15.16,
+        15.18,
+        15.16,
+        15.22,
+        15.23,
+        15.26,
+        15.16,
+        15.17,
+        15.17,
+        15.21,
+        15.2,
+        15.16,
+        15.19,
+        15.3,
+        14.86
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_bundle_adoption": {
+      "mean": 5.77,
+      "std": 0.69,
+      "min": 4.42,
+      "max": 7.24,
+      "upper_band": 7.14,
+      "lower_band": 4.4,
+      "trend": [
+        null,
+        null,
+        5.25,
+        5.28,
+        5.24,
+        5.27,
+        5.37,
+        5.64,
+        5.94,
+        6.14,
+        6.33,
+        6.49,
+        6.62,
+        6.76,
+        6.64,
+        6.54,
+        6.38,
+        6.26,
+        6.17,
+        6.1,
+        5.93,
+        5.81,
+        5.71,
+        5.71,
+        5.66,
+        5.59,
+        5.51,
+        5.49,
+        5.44,
+        5.31,
+        5.2
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_days_active": {
+      "mean": 6.54,
+      "std": 0.55,
+      "min": 5.55,
+      "max": 7.78,
+      "upper_band": 7.64,
+      "lower_band": 5.44,
+      "trend": [
+        null,
+        null,
+        5.97,
+        6.03,
+        5.99,
+        6.02,
+        6.1,
+        6.34,
+        6.62,
+        6.78,
+        6.94,
+        7.09,
+        7.18,
+        7.31,
+        7.21,
+        7.16,
+        7.01,
+        6.9,
+        6.79,
+        6.74,
+        6.6,
+        6.44,
+        6.32,
+        6.33,
+        6.29,
+        6.26,
+        6.22,
+        6.28,
+        6.36,
+        6.36,
+        6.33
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_high_segment": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_quality_acquisition": {
+      "mean": 73.35,
+      "std": 2.99,
+      "min": 67.64,
+      "max": 81.48,
+      "upper_band": 79.32,
+      "lower_band": 67.38,
+      "trend": [
+        null,
+        null,
+        69.7,
+        70.42,
+        69.82,
+        70.45,
+        71.12,
+        72.13,
+        74.1,
+        74.75,
+        75.31,
+        76.21,
+        76.21,
+        76.24,
+        75.52,
+        74.84,
+        74.65,
+        74.51,
+        74.13,
+        74.47,
+        74.22,
+        73.98,
+        73.23,
+        73.17,
+        72.92,
+        72.96,
+        72.58,
+        72.4,
+        72.85,
+        73.54,
+        72.7
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [
+    {
+      "date_key": "2026-02-17",
+      "kpi": "volume",
+      "valeur": 7230.0,
+      "variation": "+170.08%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "volume",
+      "valeur": 7317.0,
+      "variation": "+1.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "volume",
+      "valeur": 7447.0,
+      "variation": "+1.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "volume",
+      "valeur": 6967.0,
+      "variation": "-6.45%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "volume",
+      "valeur": 7011.0,
+      "variation": "+0.63%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "volume",
+      "valeur": 5101.0,
+      "variation": "-27.24%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "volume",
+      "valeur": 1928.0,
+      "variation": "-62.20%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "volume",
+      "valeur": 11138.0,
+      "variation": "+477.70%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "volume",
+      "valeur": 11110.0,
+      "variation": "-0.25%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "volume",
+      "valeur": 11054.0,
+      "variation": "-0.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "volume",
+      "valeur": 10076.0,
+      "variation": "-8.85%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "volume",
+      "valeur": 8037.0,
+      "variation": "-20.24%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "volume",
+      "valeur": 6831.0,
+      "variation": "-15.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "volume",
+      "valeur": 3736.0,
+      "variation": "-45.31%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "volume",
+      "valeur": 11233.0,
+      "variation": "+200.67%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "volume",
+      "valeur": 11052.0,
+      "variation": "-1.61%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "volume",
+      "valeur": 11741.0,
+      "variation": "+6.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "volume",
+      "valeur": 10863.0,
+      "variation": "-7.48%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "volume",
+      "valeur": 10753.0,
+      "variation": "-1.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "volume",
+      "valeur": 9422.0,
+      "variation": "-12.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "volume",
+      "valeur": 3746.0,
+      "variation": "-60.24%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "volume",
+      "valeur": 10900.0,
+      "variation": "+190.98%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "volume",
+      "valeur": 10660.0,
+      "variation": "-2.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "volume",
+      "valeur": 9872.0,
+      "variation": "-7.39%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "volume",
+      "valeur": 10095.0,
+      "variation": "+2.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "volume",
+      "valeur": 8260.0,
+      "variation": "-18.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "volume",
+      "valeur": 7108.0,
+      "variation": "-13.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "volume",
+      "valeur": 3693.0,
+      "variation": "-48.04%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "volume",
+      "valeur": 10323.0,
+      "variation": "+179.53%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "volume",
+      "valeur": 10645.0,
+      "variation": "+3.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "distinct_msisdn",
+      "valeur": 7230.0,
+      "variation": "+170.08%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "distinct_msisdn",
+      "valeur": 7317.0,
+      "variation": "+1.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "distinct_msisdn",
+      "valeur": 7447.0,
+      "variation": "+1.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "distinct_msisdn",
+      "valeur": 6967.0,
+      "variation": "-6.45%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "distinct_msisdn",
+      "valeur": 7011.0,
+      "variation": "+0.63%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "distinct_msisdn",
+      "valeur": 5101.0,
+      "variation": "-27.24%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "distinct_msisdn",
+      "valeur": 1928.0,
+      "variation": "-62.20%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "distinct_msisdn",
+      "valeur": 11138.0,
+      "variation": "+477.70%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "distinct_msisdn",
+      "valeur": 11110.0,
+      "variation": "-0.25%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "distinct_msisdn",
+      "valeur": 11054.0,
+      "variation": "-0.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "distinct_msisdn",
+      "valeur": 10076.0,
+      "variation": "-8.85%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "distinct_msisdn",
+      "valeur": 8037.0,
+      "variation": "-20.24%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "distinct_msisdn",
+      "valeur": 6831.0,
+      "variation": "-15.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "distinct_msisdn",
+      "valeur": 3736.0,
+      "variation": "-45.31%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "distinct_msisdn",
+      "valeur": 11233.0,
+      "variation": "+200.67%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "distinct_msisdn",
+      "valeur": 11052.0,
+      "variation": "-1.61%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "distinct_msisdn",
+      "valeur": 11741.0,
+      "variation": "+6.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "distinct_msisdn",
+      "valeur": 10863.0,
+      "variation": "-7.48%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "distinct_msisdn",
+      "valeur": 10753.0,
+      "variation": "-1.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "distinct_msisdn",
+      "valeur": 9422.0,
+      "variation": "-12.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "distinct_msisdn",
+      "valeur": 3746.0,
+      "variation": "-60.24%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "distinct_msisdn",
+      "valeur": 10900.0,
+      "variation": "+190.98%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "distinct_msisdn",
+      "valeur": 10660.0,
+      "variation": "-2.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "distinct_msisdn",
+      "valeur": 9872.0,
+      "variation": "-7.39%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "distinct_msisdn",
+      "valeur": 10095.0,
+      "variation": "+2.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_msisdn",
+      "valeur": 8260.0,
+      "variation": "-18.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_msisdn",
+      "valeur": 7108.0,
+      "variation": "-13.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_msisdn",
+      "valeur": 3693.0,
+      "variation": "-48.04%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "distinct_msisdn",
+      "valeur": 10323.0,
+      "variation": "+179.53%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_msisdn",
+      "valeur": 10645.0,
+      "variation": "+3.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "distinct_site",
+      "valeur": 943.0,
+      "variation": "+59.02%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "distinct_site",
+      "valeur": 976.0,
+      "variation": "+3.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "distinct_site",
+      "valeur": 936.0,
+      "variation": "-4.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "distinct_site",
+      "valeur": 907.0,
+      "variation": "-3.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "distinct_site",
+      "valeur": 939.0,
+      "variation": "+3.53%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "distinct_site",
+      "valeur": 890.0,
+      "variation": "-5.22%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "distinct_site",
+      "valeur": 543.0,
+      "variation": "-38.99%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "distinct_site",
+      "valeur": 1038.0,
+      "variation": "+91.16%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "distinct_site",
+      "valeur": 1046.0,
+      "variation": "+0.77%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "distinct_site",
+      "valeur": 1051.0,
+      "variation": "+0.48%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "distinct_site",
+      "valeur": 1028.0,
+      "variation": "-2.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "distinct_site",
+      "valeur": 1006.0,
+      "variation": "-2.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "distinct_site",
+      "valeur": 946.0,
+      "variation": "-5.96%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "distinct_site",
+      "valeur": 695.0,
+      "variation": "-26.53%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "distinct_site",
+      "valeur": 1051.0,
+      "variation": "+51.22%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "distinct_site",
+      "valeur": 1021.0,
+      "variation": "-2.85%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "distinct_site",
+      "valeur": 1043.0,
+      "variation": "+2.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "distinct_site",
+      "valeur": 1051.0,
+      "variation": "+0.77%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "distinct_site",
+      "valeur": 993.0,
+      "variation": "-5.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "distinct_site",
+      "valeur": 941.0,
+      "variation": "-5.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "distinct_site",
+      "valeur": 627.0,
+      "variation": "-33.37%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "distinct_site",
+      "valeur": 998.0,
+      "variation": "+59.17%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "distinct_site",
+      "valeur": 954.0,
+      "variation": "-4.41%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "distinct_site",
+      "valeur": 895.0,
+      "variation": "-6.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "distinct_site",
+      "valeur": 978.0,
+      "variation": "+9.27%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_site",
+      "valeur": 994.0,
+      "variation": "+1.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_site",
+      "valeur": 1080.0,
+      "variation": "+8.65%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_site",
+      "valeur": 603.0,
+      "variation": "-44.17%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "distinct_site",
+      "valeur": 1021.0,
+      "variation": "+69.32%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_site",
+      "valeur": 1000.0,
+      "variation": "-2.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "avg_final_score",
+      "valeur": 56.2052558783,
+      "variation": "+4.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "avg_final_score",
+      "valeur": 55.717370507,
+      "variation": "-0.87%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "avg_final_score",
+      "valeur": 54.186518061,
+      "variation": "-2.75%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "avg_final_score",
+      "valeur": 55.9011052103,
+      "variation": "+3.16%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "avg_final_score",
+      "valeur": 57.0998431037,
+      "variation": "+2.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "avg_final_score",
+      "valeur": 61.125073515,
+      "variation": "+7.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "avg_final_score",
+      "valeur": 62.0793568465,
+      "variation": "+1.56%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "avg_final_score",
+      "valeur": 60.3046327887,
+      "variation": "-2.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "avg_final_score",
+      "valeur": 59.50090009,
+      "variation": "-1.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "avg_final_score",
+      "valeur": 58.3770580785,
+      "variation": "-1.89%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "avg_final_score",
+      "valeur": 57.6023223501,
+      "variation": "-1.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "avg_final_score",
+      "valeur": 59.4672141346,
+      "variation": "+3.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "avg_final_score",
+      "valeur": 58.2541355585,
+      "variation": "-2.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "avg_final_score",
+      "valeur": 58.954764454,
+      "variation": "+1.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "avg_final_score",
+      "valeur": 57.3301878394,
+      "variation": "-2.76%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "avg_final_score",
+      "valeur": 57.1925443359,
+      "variation": "-0.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "avg_final_score",
+      "valeur": 55.8547823865,
+      "variation": "-2.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "avg_final_score",
+      "valeur": 57.1913835957,
+      "variation": "+2.39%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "avg_final_score",
+      "valeur": 56.3364642425,
+      "variation": "-1.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "avg_final_score",
+      "valeur": 55.5980683507,
+      "variation": "-1.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "avg_final_score",
+      "valeur": 55.9655632675,
+      "variation": "+0.66%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "avg_final_score",
+      "valeur": 57.0350458716,
+      "variation": "+1.91%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "avg_final_score",
+      "valeur": 56.2067542214,
+      "variation": "-1.45%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "avg_final_score",
+      "valeur": 55.0094205835,
+      "variation": "-2.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "avg_final_score",
+      "valeur": 55.5064883606,
+      "variation": "+0.90%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_final_score",
+      "valeur": 56.3792978208,
+      "variation": "+1.57%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_final_score",
+      "valeur": 56.3038829488,
+      "variation": "-0.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_final_score",
+      "valeur": 56.0536149472,
+      "variation": "-0.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "avg_final_score",
+      "valeur": 52.7791339727,
+      "variation": "-5.84%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "avg_final_score",
+      "valeur": 51.106434946,
+      "variation": "-3.17%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "quality_acquisition",
+      "valeur": 5185.0,
+      "variation": "+186.15%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "quality_acquisition",
+      "valeur": 5258.0,
+      "variation": "+1.41%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "quality_acquisition",
+      "valeur": 5066.0,
+      "variation": "-3.65%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "quality_acquisition",
+      "valeur": 5083.0,
+      "variation": "+0.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "quality_acquisition",
+      "valeur": 5220.0,
+      "variation": "+2.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "quality_acquisition",
+      "valeur": 3988.0,
+      "variation": "-23.60%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "quality_acquisition",
+      "valeur": 1571.0,
+      "variation": "-60.61%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "quality_acquisition",
+      "valeur": 8493.0,
+      "variation": "+440.61%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "quality_acquisition",
+      "valeur": 8425.0,
+      "variation": "-0.80%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "quality_acquisition",
+      "valeur": 8217.0,
+      "variation": "-2.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "quality_acquisition",
+      "valeur": 7350.0,
+      "variation": "-10.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "quality_acquisition",
+      "valeur": 5999.0,
+      "variation": "-18.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "quality_acquisition",
+      "valeur": 4997.0,
+      "variation": "-16.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "quality_acquisition",
+      "valeur": 2866.0,
+      "variation": "-42.65%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "quality_acquisition",
+      "valeur": 8414.0,
+      "variation": "+193.58%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "quality_acquisition",
+      "valeur": 8275.0,
+      "variation": "-1.65%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "quality_acquisition",
+      "valeur": 8416.0,
+      "variation": "+1.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "quality_acquisition",
+      "valeur": 8186.0,
+      "variation": "-2.73%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "quality_acquisition",
+      "valeur": 7837.0,
+      "variation": "-4.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "quality_acquisition",
+      "valeur": 6729.0,
+      "variation": "-14.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "quality_acquisition",
+      "valeur": 2679.0,
+      "variation": "-60.19%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "quality_acquisition",
+      "valeur": 8118.0,
+      "variation": "+203.02%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "quality_acquisition",
+      "valeur": 7797.0,
+      "variation": "-3.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "quality_acquisition",
+      "valeur": 7101.0,
+      "variation": "-8.93%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "quality_acquisition",
+      "valeur": 7341.0,
+      "variation": "+3.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "quality_acquisition",
+      "valeur": 5915.0,
+      "variation": "-19.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "quality_acquisition",
+      "valeur": 5298.0,
+      "variation": "-10.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "quality_acquisition",
+      "valeur": 2820.0,
+      "variation": "-46.77%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "quality_acquisition",
+      "valeur": 7080.0,
+      "variation": "+151.06%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "quality_acquisition",
+      "valeur": 7200.0,
+      "variation": "+1.69%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "flag_multi_imei",
+      "valeur": 43730.0,
+      "variation": "+171.28%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "flag_multi_imei",
+      "valeur": 43850.0,
+      "variation": "+0.27%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "flag_multi_imei",
+      "valeur": 43110.0,
+      "variation": "-1.69%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "flag_multi_imei",
+      "valeur": 42010.0,
+      "variation": "-2.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "flag_multi_imei",
+      "valeur": 42010.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "flag_multi_imei",
+      "valeur": 29920.0,
+      "variation": "-28.78%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "flag_multi_imei",
+      "valeur": 11730.0,
+      "variation": "-60.80%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "flag_multi_imei",
+      "valeur": 68150.0,
+      "variation": "+480.99%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "flag_multi_imei",
+      "valeur": 68990.0,
+      "variation": "+1.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "flag_multi_imei",
+      "valeur": 69090.0,
+      "variation": "+0.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "flag_multi_imei",
+      "valeur": 59360.0,
+      "variation": "-14.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "flag_multi_imei",
+      "valeur": 48000.0,
+      "variation": "-19.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "flag_multi_imei",
+      "valeur": 40790.0,
+      "variation": "-15.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "flag_multi_imei",
+      "valeur": 23220.0,
+      "variation": "-43.07%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "flag_multi_imei",
+      "valeur": 72180.0,
+      "variation": "+210.85%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "flag_multi_imei",
+      "valeur": 68220.0,
+      "variation": "-5.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "flag_multi_imei",
+      "valeur": 71110.0,
+      "variation": "+4.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "flag_multi_imei",
+      "valeur": 67880.0,
+      "variation": "-4.54%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "flag_multi_imei",
+      "valeur": 65760.0,
+      "variation": "-3.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "flag_multi_imei",
+      "valeur": 56870.0,
+      "variation": "-13.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "flag_multi_imei",
+      "valeur": 23080.0,
+      "variation": "-59.42%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "flag_multi_imei",
+      "valeur": 67770.0,
+      "variation": "+193.63%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "flag_multi_imei",
+      "valeur": 65910.0,
+      "variation": "-2.74%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "flag_multi_imei",
+      "valeur": 61150.0,
+      "variation": "-7.22%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "flag_multi_imei",
+      "valeur": 61690.0,
+      "variation": "+0.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "flag_multi_imei",
+      "valeur": 49380.0,
+      "variation": "-19.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "flag_multi_imei",
+      "valeur": 44290.0,
+      "variation": "-10.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "flag_multi_imei",
+      "valeur": 25060.0,
+      "variation": "-43.42%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "flag_multi_imei",
+      "valeur": 65350.0,
+      "variation": "+160.77%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "flag_multi_imei",
+      "valeur": 68680.0,
+      "variation": "+5.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "flag_first_time_new",
+      "valeur": 139140.0,
+      "variation": "+170.17%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "flag_first_time_new",
+      "valeur": 140420.0,
+      "variation": "+0.92%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "flag_first_time_new",
+      "valeur": 143260.0,
+      "variation": "+2.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "flag_first_time_new",
+      "valeur": 133640.0,
+      "variation": "-6.72%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "flag_first_time_new",
+      "valeur": 134660.0,
+      "variation": "+0.76%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "flag_first_time_new",
+      "valeur": 97920.0,
+      "variation": "-27.28%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "flag_first_time_new",
+      "valeur": 37300.0,
+      "variation": "-61.91%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "flag_first_time_new",
+      "valeur": 213360.0,
+      "variation": "+472.01%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "flag_first_time_new",
+      "valeur": 213120.0,
+      "variation": "-0.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "flag_first_time_new",
+      "valeur": 212720.0,
+      "variation": "-0.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "flag_first_time_new",
+      "valeur": 193420.0,
+      "variation": "-9.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "flag_first_time_new",
+      "valeur": 154320.0,
+      "variation": "-20.22%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "flag_first_time_new",
+      "valeur": 131520.0,
+      "variation": "-14.77%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "flag_first_time_new",
+      "valeur": 71780.0,
+      "variation": "-45.42%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "flag_first_time_new",
+      "valeur": 215260.0,
+      "variation": "+199.89%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "flag_first_time_new",
+      "valeur": 211780.0,
+      "variation": "-1.62%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "flag_first_time_new",
+      "valeur": 224920.0,
+      "variation": "+6.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "flag_first_time_new",
+      "valeur": 208140.0,
+      "variation": "-7.46%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "flag_first_time_new",
+      "valeur": 205820.0,
+      "variation": "-1.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "flag_first_time_new",
+      "valeur": 180900.0,
+      "variation": "-12.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "flag_first_time_new",
+      "valeur": 71680.0,
+      "variation": "-60.38%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "flag_first_time_new",
+      "valeur": 209140.0,
+      "variation": "+191.77%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "flag_first_time_new",
+      "valeur": 204580.0,
+      "variation": "-2.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "flag_first_time_new",
+      "valeur": 188220.0,
+      "variation": "-8.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "flag_first_time_new",
+      "valeur": 193140.0,
+      "variation": "+2.61%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "flag_first_time_new",
+      "valeur": 158700.0,
+      "variation": "-17.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "flag_first_time_new",
+      "valeur": 136760.0,
+      "variation": "-13.82%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "flag_first_time_new",
+      "valeur": 70980.0,
+      "variation": "-48.10%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "flag_first_time_new",
+      "valeur": 198520.0,
+      "variation": "+179.68%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "flag_first_time_new",
+      "valeur": 204220.0,
+      "variation": "+2.87%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.943153527,
+      "variation": "+14.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.8660653273,
+      "variation": "-1.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.5155096012,
+      "variation": "-9.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.7625950911,
+      "variation": "+7.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.1002710027,
+      "variation": "+8.97%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "avg_recharge_depth",
+      "valeur": 5.1223289551,
+      "variation": "+24.93%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "avg_recharge_depth",
+      "valeur": 5.369813278,
+      "variation": "+4.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "avg_recharge_depth",
+      "valeur": 5.3100197522,
+      "variation": "-1.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.9439243924,
+      "variation": "-6.89%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.681382305,
+      "variation": "-5.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.3478562922,
+      "variation": "-7.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.9326863257,
+      "variation": "+13.45%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.6288976724,
+      "variation": "-6.16%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.5776231263,
+      "variation": "-1.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.2133000979,
+      "variation": "-7.96%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.1115635179,
+      "variation": "-2.41%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.9470232519,
+      "variation": "-4.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.9984350548,
+      "variation": "+1.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.8701757649,
+      "variation": "-3.21%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.6897686266,
+      "variation": "-4.66%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "avg_recharge_depth",
+      "valeur": 4.0072076882,
+      "variation": "+8.60%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.9302752294,
+      "variation": "-1.92%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.7125703565,
+      "variation": "-5.54%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.4337520259,
+      "variation": "-7.51%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.3949479941,
+      "variation": "-1.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.9762711864,
+      "variation": "+17.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.7764490715,
+      "variation": "-5.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.4985106959,
+      "variation": "-7.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.6394458975,
+      "variation": "+4.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "avg_recharge_depth",
+      "valeur": 3.1668388915,
+      "variation": "-12.99%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.1369294606,
+      "variation": "+5.79%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.2078720787,
+      "variation": "+0.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "avg_usage_breadth",
+      "valeur": 14.6450919833,
+      "variation": "-3.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.3543849577,
+      "variation": "+4.84%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.4685494223,
+      "variation": "+0.74%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.9145265634,
+      "variation": "+2.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "avg_usage_breadth",
+      "valeur": 16.5902489627,
+      "variation": "+4.25%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.3286047764,
+      "variation": "-7.60%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.2878487849,
+      "variation": "-0.27%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.0526506242,
+      "variation": "-1.54%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.0309646685,
+      "variation": "-0.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.1354983203,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "avg_usage_breadth",
+      "valeur": 14.9090909091,
+      "variation": "-1.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.3741970021,
+      "variation": "+3.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.3015223004,
+      "variation": "-0.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.4267100977,
+      "variation": "+0.82%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "avg_usage_breadth",
+      "valeur": 14.9215569372,
+      "variation": "-3.27%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.5012427506,
+      "variation": "+3.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.1408909142,
+      "variation": "-2.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.1209934197,
+      "variation": "-0.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "avg_usage_breadth",
+      "valeur": 14.6892685531,
+      "variation": "-2.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.3974311927,
+      "variation": "+4.82%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.4097560976,
+      "variation": "+0.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.2431118314,
+      "variation": "-1.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.4002971768,
+      "variation": "+1.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_usage_breadth",
+      "valeur": 14.89031477,
+      "variation": "-3.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.2827799662,
+      "variation": "+2.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_usage_breadth",
+      "valeur": 15.5093419984,
+      "variation": "+1.48%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "avg_usage_breadth",
+      "valeur": 12.2807323452,
+      "variation": "-20.82%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "avg_usage_breadth",
+      "valeur": 12.1984030061,
+      "variation": "-0.67%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.4439834025,
+      "variation": "+7.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.315703157,
+      "variation": "-2.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.1403249631,
+      "variation": "-3.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.3975886321,
+      "variation": "+5.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.8750534874,
+      "variation": "+8.85%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 7.2426975103,
+      "variation": "+23.28%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 7.1576763485,
+      "variation": "-1.17%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 6.8549111151,
+      "variation": "-4.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 6.6507650765,
+      "variation": "-2.98%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 6.2529401122,
+      "variation": "-5.98%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 6.3284041286,
+      "variation": "+1.21%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 6.834639791,
+      "variation": "+8.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 6.3943785683,
+      "variation": "-6.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 6.432012848,
+      "variation": "+0.59%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.7339980415,
+      "variation": "-10.85%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.8469055375,
+      "variation": "+1.97%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.6123839537,
+      "variation": "-4.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.8340237503,
+      "variation": "+3.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.6788803125,
+      "variation": "-2.66%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.5450010613,
+      "variation": "-2.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.738120662,
+      "variation": "+3.48%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.7357798165,
+      "variation": "-0.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.4709193246,
+      "variation": "-4.62%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.1038290113,
+      "variation": "-6.71%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.3120356612,
+      "variation": "+4.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.544188862,
+      "variation": "+4.37%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 5.1681204277,
+      "variation": "-6.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 4.8253452478,
+      "variation": "-6.63%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 4.953501889,
+      "variation": "+2.66%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "avg_bundle_adoption",
+      "valeur": 4.4189760451,
+      "variation": "-10.79%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "avg_days_active",
+      "valeur": 6.387966805,
+      "variation": "+15.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "avg_days_active",
+      "valeur": 6.1439114391,
+      "variation": "-3.82%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "avg_days_active",
+      "valeur": 5.8594064724,
+      "variation": "-4.63%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "avg_days_active",
+      "valeur": 6.1748241711,
+      "variation": "+5.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "avg_days_active",
+      "valeur": 6.4569961489,
+      "variation": "+4.57%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "avg_days_active",
+      "valeur": 7.7837678886,
+      "variation": "+20.55%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "avg_days_active",
+      "valeur": 7.531120332,
+      "variation": "-3.25%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "avg_days_active",
+      "valeur": 7.536362004,
+      "variation": "+0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "avg_days_active",
+      "valeur": 7.2259225923,
+      "variation": "-4.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "avg_days_active",
+      "valeur": 6.8961461914,
+      "variation": "-4.56%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "avg_days_active",
+      "valeur": 6.8077610163,
+      "variation": "-1.28%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "avg_days_active",
+      "valeur": 7.3908174692,
+      "variation": "+8.56%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "avg_days_active",
+      "valeur": 7.0970575318,
+      "variation": "-3.97%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "avg_days_active",
+      "valeur": 7.1426659529,
+      "variation": "+0.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "avg_days_active",
+      "valeur": 6.4924775216,
+      "variation": "-9.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "avg_days_active",
+      "valeur": 6.4725841477,
+      "variation": "-0.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "avg_days_active",
+      "valeur": 6.1604633336,
+      "variation": "-4.82%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "avg_days_active",
+      "valeur": 6.4484948909,
+      "variation": "+4.68%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "avg_days_active",
+      "valeur": 6.390309681,
+      "variation": "-0.90%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "avg_days_active",
+      "valeur": 6.0066864785,
+      "variation": "-6.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "avg_days_active",
+      "valeur": 6.2346502936,
+      "variation": "+3.80%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "avg_days_active",
+      "valeur": 6.5669724771,
+      "variation": "+5.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "avg_days_active",
+      "valeur": 6.2392120075,
+      "variation": "-4.99%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "avg_days_active",
+      "valeur": 5.9683954619,
+      "variation": "-4.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "avg_days_active",
+      "valeur": 6.1560178306,
+      "variation": "+3.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_days_active",
+      "valeur": 6.7772397094,
+      "variation": "+10.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_days_active",
+      "valeur": 6.6052335397,
+      "variation": "-2.54%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_days_active",
+      "valeur": 6.2144597888,
+      "variation": "-5.92%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "avg_days_active",
+      "valeur": 6.3440860215,
+      "variation": "+2.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "avg_days_active",
+      "valeur": 5.6857679662,
+      "variation": "-10.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-17",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 71.7150760719,
+      "variation": "+5.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-18",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 71.8600519339,
+      "variation": "+0.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-19",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 68.0273935813,
+      "variation": "-5.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-20",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 72.9582316636,
+      "variation": "+7.25%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 74.4544287548,
+      "variation": "+2.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 78.1807488728,
+      "variation": "+5.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 81.4834024896,
+      "variation": "+4.22%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 76.252469025,
+      "variation": "-6.42%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 75.8325832583,
+      "variation": "-0.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 74.3350823231,
+      "variation": "-1.97%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 72.9456133386,
+      "variation": "-1.87%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 74.6422794575,
+      "variation": "+2.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 73.1518079344,
+      "variation": "-2.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 76.7130620985,
+      "variation": "+4.87%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 74.9042998309,
+      "variation": "-2.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 74.8733260948,
+      "variation": "-0.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 71.6804360787,
+      "variation": "-4.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 75.3567154561,
+      "variation": "+5.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 72.8819864224,
+      "variation": "-3.28%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 71.4179579707,
+      "variation": "-2.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 71.5162840363,
+      "variation": "+0.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 74.4770642202,
+      "variation": "+4.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 73.1425891182,
+      "variation": "-1.79%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 71.930713128,
+      "variation": "-1.66%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 72.7191679049,
+      "variation": "+1.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 71.6101694915,
+      "variation": "-1.53%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 74.5357343838,
+      "variation": "+4.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 76.3606823721,
+      "variation": "+2.45%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 68.584713746,
+      "variation": "-10.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "pct_quality_acquisition",
+      "valeur": 67.6373884453,
+      "variation": "-1.38%",
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-02-25",
+      "volume": 11110.0,
+      "distinct_msisdn": 11110.0,
+      "distinct_site": 1046.0,
+      "avg_final_score": 59.500900090009004,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8425.0,
+      "flag_multi_imei": 68990.0,
+      "flag_first_time_new": 213120.0,
+      "avg_recharge_depth": 4.943924392439244,
+      "avg_usage_breadth": 15.287848784878488,
+      "avg_bundle_adoption": 6.650765076507651,
+      "avg_days_active": 7.225922592259226,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 75.83258325832584
+    },
+    {
+      "date": "2026-03-04",
+      "volume": 11052.0,
+      "distinct_msisdn": 11052.0,
+      "distinct_site": 1021.0,
+      "avg_final_score": 57.19254433586681,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 8275.0,
+      "flag_multi_imei": 68220.0,
+      "flag_first_time_new": 211780.0,
+      "avg_recharge_depth": 4.111563517915309,
+      "avg_usage_breadth": 15.42671009771987,
+      "avg_bundle_adoption": 5.846905537459284,
+      "avg_days_active": 6.4725841476655805,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 74.87332609482446
+    },
+    {
+      "date": "2026-03-11",
+      "volume": 10660.0,
+      "distinct_msisdn": 10660.0,
+      "distinct_site": 954.0,
+      "avg_final_score": 56.206754221388366,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 7797.0,
+      "flag_multi_imei": 65910.0,
+      "flag_first_time_new": 204580.0,
+      "avg_recharge_depth": 3.7125703564727957,
+      "avg_usage_breadth": 15.409756097560976,
+      "avg_bundle_adoption": 5.470919324577861,
+      "avg_days_active": 6.23921200750469,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 73.14258911819887
+    },
+    {
+      "date": "2026-03-18",
+      "volume": 10645.0,
+      "distinct_msisdn": 10645.0,
+      "distinct_site": 1000.0,
+      "avg_final_score": 51.10643494598403,
+      "High_segment": 0.0,
+      "Medium_segment": 0.0,
+      "Low_segment": 0.0,
+      "quality_acquisition": 7200.0,
+      "flag_multi_imei": 68680.0,
+      "flag_first_time_new": 204220.0,
+      "avg_recharge_depth": 3.166838891498356,
+      "avg_usage_breadth": 12.198403006106153,
+      "avg_bundle_adoption": 4.4189760450915925,
+      "avg_days_active": 5.685767966181306,
+      "pct_high_segment": 0.0,
+      "pct_quality_acquisition": 67.63738844527948
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "CRITIQUE",
+      "check": "Volumétrie",
+      "message": "40 variation(s) > 50%"
+    },
+    {
+      "type": "WARNING",
+      "check": "Volumétrie",
+      "message": "26 variation(s) > 20%"
+    },
+    {
+      "type": "WARNING",
+      "check": "Trend",
+      "message": "51 anomalie(s) de tendance"
+    }
+  ]
+}

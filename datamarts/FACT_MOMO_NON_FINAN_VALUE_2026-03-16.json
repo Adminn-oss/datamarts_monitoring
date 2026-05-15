@@ -1,0 +1,80 @@
+{
+  "run_date": "2026-03-16 18:12:03",
+  "nom": "FACT_MOMO_NON_FINAN_VALUE",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [
+      "Doublons (6)"
+    ],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 1,
+    "nb_warn": 0,
+    "nb_ok": 6
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 6,
+    "dates_doublons": [
+      "2026-03-13",
+      "2026-03-14",
+      "2026-03-15"
+    ],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "1j retard — 2026-03-15",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 6,
+    "derniere_date": "2026-03-15"
+  },
+  "kpis_disponibles": [],
+  "kpi_data": [
+    {
+      "date": "2026-03-13"
+    },
+    {
+      "date": "2026-03-13"
+    },
+    {
+      "date": "2026-03-14"
+    },
+    {
+      "date": "2026-03-14"
+    },
+    {
+      "date": "2026-03-15"
+    },
+    {
+      "date": "2026-03-15"
+    }
+  ],
+  "kpi_stats": {},
+  "volumetrie": [],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-15"
+    },
+    {
+      "date": "2026-03-15"
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "CRITIQUE",
+      "check": "Doublons",
+      "message": "6 doublon(s) détecté(s)"
+    }
+  ]
+}

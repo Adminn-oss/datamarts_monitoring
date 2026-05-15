@@ -1,0 +1,1157 @@
+{
+  "run_date": "2026-03-16 18:12:03",
+  "nom": "PROD_CXO_HOURLY_ANALYSIS",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [
+      "Volumétrie KO (12)",
+      "Trend anomalies (18)"
+    ],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Outliers"
+    ],
+    "nb_crit": 2,
+    "nb_warn": 0,
+    "nb_ok": 5
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "1j retard — 2026-03-15",
+    "volumetrie_ko": 12,
+    "volumetrie_warn": 13,
+    "trend_anomalies": 18,
+    "trend_warnings": 8,
+    "nb_jours": 7,
+    "derniere_date": "2026-03-15"
+  },
+  "kpis_disponibles": [
+    "CASH_IN",
+    "CASH_OUT",
+    "P2P",
+    "AIRTIME",
+    "BILL_PAYMENT",
+    "REMITTANCE_IN",
+    "REMITTANCE_OUT",
+    "3GBUNDLE",
+    "MTN_HOME_UNLIMITED",
+    "ROAMING",
+    "ONLINE_PAYMENT",
+    "PRET_XPRESS",
+    "FACE_TO_FACE",
+    "MTNPRO",
+    "WABA",
+    "CORPORATE"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-09",
+      "CASH_IN": 66346.61016949153,
+      "CASH_OUT": 131274427.96610172,
+      "P2P": 38625633.89830509,
+      "AIRTIME": 10151669.491525427,
+      "BILL_PAYMENT": 3275677.9661016953,
+      "REMITTANCE_IN": 6552641.016101696,
+      "REMITTANCE_OUT": 2609623.7288135597,
+      "3GBUNDLE": 126659406.77966103,
+      "MTN_HOME_UNLIMITED": 0.0,
+      "ROAMING": 0.0,
+      "ONLINE_PAYMENT": 8708832.20338983,
+      "PRET_XPRESS": 3028883.1822033897,
+      "FACE_TO_FACE": 5594371.186440678,
+      "MTNPRO": 3109406.7796610175,
+      "WABA": 167966.10169491524,
+      "CORPORATE": 0.0
+    },
+    {
+      "date": "2026-03-10",
+      "CASH_IN": 42422.88135593221,
+      "CASH_OUT": 125020868.6440678,
+      "P2P": 40960806.779661015,
+      "AIRTIME": 9985655.084745763,
+      "BILL_PAYMENT": 3103408.0508474577,
+      "REMITTANCE_IN": 5875209.137796611,
+      "REMITTANCE_OUT": 2427296.610169492,
+      "3GBUNDLE": 125770677.9661017,
+      "MTN_HOME_UNLIMITED": 178821.18644067796,
+      "ROAMING": 0.0,
+      "ONLINE_PAYMENT": 11146008.474576272,
+      "PRET_XPRESS": 3079416.3177966103,
+      "FACE_TO_FACE": 5637000.847457628,
+      "MTNPRO": 2144661.016949152,
+      "WABA": 211144.06779661015,
+      "CORPORATE": 0.0
+    },
+    {
+      "date": "2026-03-11",
+      "CASH_IN": 19911.864406779663,
+      "CASH_OUT": 123666631.35593222,
+      "P2P": 39474435.593220346,
+      "AIRTIME": 10043444.06779661,
+      "BILL_PAYMENT": 2780678.8135593217,
+      "REMITTANCE_IN": 5285894.180508476,
+      "REMITTANCE_OUT": 2275285.593220339,
+      "3GBUNDLE": 126030338.98305087,
+      "MTN_HOME_UNLIMITED": 375430.50847457635,
+      "ROAMING": 0.0,
+      "ONLINE_PAYMENT": 10182930.508474577,
+      "PRET_XPRESS": 2848650.923728814,
+      "FACE_TO_FACE": 4645265.25423729,
+      "MTNPRO": 2273898.305084746,
+      "WABA": 184872.88135593222,
+      "CORPORATE": 0.0
+    },
+    {
+      "date": "2026-03-12",
+      "CASH_IN": 42486.44067796611,
+      "CASH_OUT": 119426525.42372881,
+      "P2P": 38432694.915254235,
+      "AIRTIME": 10128844.067796608,
+      "BILL_PAYMENT": 2542904.6610169495,
+      "REMITTANCE_IN": 5518619.443050848,
+      "REMITTANCE_OUT": 2408583.8983050846,
+      "3GBUNDLE": 127985762.71186441,
+      "MTN_HOME_UNLIMITED": 0.0,
+      "ROAMING": 0.0,
+      "ONLINE_PAYMENT": 8401434.745762711,
+      "PRET_XPRESS": 2785826.5805084747,
+      "FACE_TO_FACE": 4217019.491525424,
+      "MTNPRO": 3434830.5084745768,
+      "WABA": 153093.22033898302,
+      "CORPORATE": 0.0
+    },
+    {
+      "date": "2026-03-13",
+      "CASH_IN": 106472.03389830508,
+      "CASH_OUT": 121842012.71186441,
+      "P2P": 39626188.13559322,
+      "AIRTIME": 9697431.355932204,
+      "BILL_PAYMENT": 2505035.3813559324,
+      "REMITTANCE_IN": 6046715.586610169,
+      "REMITTANCE_OUT": 2465048.3050847463,
+      "3GBUNDLE": 116442627.11864409,
+      "MTN_HOME_UNLIMITED": 217802.54237288132,
+      "ROAMING": 0.0,
+      "ONLINE_PAYMENT": 8301206.779661018,
+      "PRET_XPRESS": 2880802.237288136,
+      "FACE_TO_FACE": 4076700.847457627,
+      "MTNPRO": 4162711.8644067803,
+      "WABA": 165127.1186440678,
+      "CORPORATE": 0.0
+    },
+    {
+      "date": "2026-03-14",
+      "CASH_IN": 25226.27118644068,
+      "CASH_OUT": 118354555.08474578,
+      "P2P": 40126305.084745765,
+      "AIRTIME": 9469963.559322033,
+      "BILL_PAYMENT": 2007621.8220338987,
+      "REMITTANCE_IN": 4923892.703728815,
+      "REMITTANCE_OUT": 1462415.2542372881,
+      "3GBUNDLE": 116019322.0338983,
+      "MTN_HOME_UNLIMITED": 159330.5084745763,
+      "ROAMING": 0.0,
+      "ONLINE_PAYMENT": 9761439.830508476,
+      "PRET_XPRESS": 2707052.3983050855,
+      "FACE_TO_FACE": 3821879.6610169495,
+      "MTNPRO": 2075508.4745762714,
+      "WABA": 156737.28813559323,
+      "CORPORATE": 0.0
+    },
+    {
+      "date": "2026-03-15",
+      "CASH_IN": 6483.8983050847455,
+      "CASH_OUT": 86529110.16949151,
+      "P2P": 34550828.81355932,
+      "AIRTIME": 8866094.915254237,
+      "BILL_PAYMENT": 1808363.7711864407,
+      "REMITTANCE_IN": 3651389.760338983,
+      "REMITTANCE_OUT": 1518456.779661017,
+      "3GBUNDLE": 108765677.9661017,
+      "MTN_HOME_UNLIMITED": 0.0,
+      "ROAMING": 0.0,
+      "ONLINE_PAYMENT": 7480851.694915255,
+      "PRET_XPRESS": 2296993.8093220335,
+      "FACE_TO_FACE": 2546226.2711864407,
+      "MTNPRO": 1081779.6610169492,
+      "WABA": 101186.44067796612,
+      "CORPORATE": 0.0
+    }
+  ],
+  "kpi_stats": {
+    "CASH_IN": {
+      "mean": 44192.86,
+      "std": 31045.57,
+      "min": 6483.9,
+      "max": 106472.03,
+      "upper_band": 106284.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        54384.75,
+        42893.79,
+        42791.95,
+        55527.97,
+        50477.68
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "CASH_OUT": {
+      "mean": 118016304.48,
+      "std": 13442738.54,
+      "min": 86529110.17,
+      "max": 131274427.97,
+      "upper_band": 144901781.57,
+      "lower_band": 91130827.39,
+      "trend": [
+        null,
+        null,
+        128147648.31,
+        126653975.99,
+        124847113.35,
+        124246093.22,
+        123264170.2
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "P2P": {
+      "mean": 38828127.6,
+      "std": 1919109.0,
+      "min": 34550828.81,
+      "max": 40960806.78,
+      "upper_band": 42666345.61,
+      "lower_band": 34989909.6,
+      "trend": [
+        null,
+        null,
+        39793220.34,
+        39686958.76,
+        39373392.8,
+        39423951.86,
+        39541010.73
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "AIRTIME": {
+      "mean": 9763300.36,
+      "std": 432226.42,
+      "min": 8866094.92,
+      "max": 10151669.49,
+      "upper_band": 10627753.19,
+      "lower_band": 8898847.53,
+      "trend": [
+        null,
+        null,
+        10068662.29,
+        10060256.21,
+        10077403.18,
+        10001408.81,
+        9912834.6
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "BILL_PAYMENT": {
+      "mean": 2574812.92,
+      "std": 496853.31,
+      "min": 1808363.77,
+      "max": 3275677.97,
+      "upper_band": 3568519.54,
+      "lower_band": 1581106.31,
+      "trend": [
+        null,
+        null,
+        3189543.01,
+        3053254.94,
+        2925667.37,
+        2841540.97,
+        2702554.45
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "REMITTANCE_IN": {
+      "mean": 5407765.98,
+      "std": 868794.78,
+      "min": 3651389.76,
+      "max": 6552641.02,
+      "upper_band": 7145355.53,
+      "lower_band": 3670176.42,
+      "trend": [
+        null,
+        null,
+        6213925.08,
+        5904581.44,
+        5808090.94,
+        5855815.87,
+        5700495.34
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "REMITTANCE_OUT": {
+      "mean": 2166672.88,
+      "std": 437466.51,
+      "min": 1462415.25,
+      "max": 2609623.73,
+      "upper_band": 3041605.91,
+      "lower_band": 1291739.85,
+      "trend": [
+        null,
+        null,
+        2518460.17,
+        2437401.98,
+        2430197.46,
+        2437167.63,
+        2274708.9
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "3GBUNDLE": {
+      "mean": 121096259.08,
+      "std": 6804242.58,
+      "min": 108765677.97,
+      "max": 127985762.71,
+      "upper_band": 134704744.24,
+      "lower_band": 107487773.92,
+      "trend": [
+        null,
+        null,
+        126215042.37,
+        126153474.58,
+        126611546.61,
+        124577762.71,
+        123151355.93
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MTN_HOME_UNLIMITED": {
+      "mean": 133054.96,
+      "std": 131921.99,
+      "min": 0.0,
+      "max": 375430.51,
+      "upper_band": 396898.94,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        89410.59,
+        184750.56,
+        138562.92,
+        154410.85,
+        155230.79
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "ROAMING": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "ONLINE_PAYMENT": {
+      "mean": 9140386.32,
+      "std": 1176295.15,
+      "min": 7480851.69,
+      "max": 11146008.47,
+      "upper_band": 11492976.62,
+      "lower_band": 6787796.02,
+      "trend": [
+        null,
+        null,
+        9927420.34,
+        10012590.4,
+        9609801.48,
+        9348082.54,
+        9416975.42
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "PRET_XPRESS": {
+      "mean": 2803946.49,
+      "std": 239375.15,
+      "min": 2296993.81,
+      "max": 3079416.32,
+      "upper_band": 3282696.8,
+      "lower_band": 2325196.18,
+      "trend": [
+        null,
+        null,
+        3054149.75,
+        2985650.14,
+        2935694.25,
+        2924715.85,
+        2888438.61
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "FACE_TO_FACE": {
+      "mean": 4362637.65,
+      "std": 993966.18,
+      "min": 2546226.27,
+      "max": 5637000.85,
+      "upper_band": 6350570.02,
+      "lower_band": 2374705.28,
+      "trend": [
+        null,
+        null,
+        5615686.02,
+        5292212.43,
+        5023414.19,
+        4834071.53,
+        4665372.88
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MTNPRO": {
+      "mean": 2611828.09,
+      "std": 948027.02,
+      "min": 1081779.66,
+      "max": 4162711.86,
+      "upper_band": 4507882.12,
+      "lower_band": 715774.06,
+      "trend": [
+        null,
+        null,
+        2627033.9,
+        2509322.03,
+        2740699.15,
+        3025101.69,
+        2866836.16
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "WABA": {
+      "mean": 162875.3,
+      "std": 31130.22,
+      "min": 101186.44,
+      "max": 211144.07,
+      "upper_band": 225135.74,
+      "lower_band": 100614.86,
+      "trend": [
+        null,
+        null,
+        189555.08,
+        187994.35,
+        179269.07,
+        176440.68,
+        173156.78
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "CORPORATE": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [
+    {
+      "date_key": "2026-03-10",
+      "kpi": "CASH_IN",
+      "valeur": 42422.8813559322,
+      "variation": "-36.06%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "CASH_IN",
+      "valeur": 19911.8644067797,
+      "variation": "-53.06%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "CASH_IN",
+      "valeur": 42486.4406779661,
+      "variation": "+113.37%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "CASH_IN",
+      "valeur": 106472.0338983051,
+      "variation": "+150.60%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "CASH_IN",
+      "valeur": 25226.2711864407,
+      "variation": "-76.31%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "CASH_IN",
+      "valeur": 6483.8983050847,
+      "variation": "-74.30%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "CASH_OUT",
+      "valeur": 125020868.6440678,
+      "variation": "-4.76%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "CASH_OUT",
+      "valeur": 123666631.35593222,
+      "variation": "-1.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "CASH_OUT",
+      "valeur": 119426525.42372881,
+      "variation": "-3.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "CASH_OUT",
+      "valeur": 121842012.71186441,
+      "variation": "+2.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "CASH_OUT",
+      "valeur": 118354555.08474578,
+      "variation": "-2.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "CASH_OUT",
+      "valeur": 86529110.16949151,
+      "variation": "-26.89%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "P2P",
+      "valeur": 40960806.779661015,
+      "variation": "+6.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "P2P",
+      "valeur": 39474435.593220346,
+      "variation": "-3.63%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "P2P",
+      "valeur": 38432694.915254235,
+      "variation": "-2.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "P2P",
+      "valeur": 39626188.13559322,
+      "variation": "+3.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "P2P",
+      "valeur": 40126305.084745765,
+      "variation": "+1.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "P2P",
+      "valeur": 34550828.81355932,
+      "variation": "-13.89%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "AIRTIME",
+      "valeur": 9985655.084745763,
+      "variation": "-1.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "AIRTIME",
+      "valeur": 10043444.06779661,
+      "variation": "+0.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "AIRTIME",
+      "valeur": 10128844.067796608,
+      "variation": "+0.85%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "AIRTIME",
+      "valeur": 9697431.355932204,
+      "variation": "-4.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "AIRTIME",
+      "valeur": 9469963.559322033,
+      "variation": "-2.35%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "AIRTIME",
+      "valeur": 8866094.915254237,
+      "variation": "-6.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "BILL_PAYMENT",
+      "valeur": 3103408.0508474577,
+      "variation": "-5.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "BILL_PAYMENT",
+      "valeur": 2780678.8135593217,
+      "variation": "-10.40%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "BILL_PAYMENT",
+      "valeur": 2542904.6610169495,
+      "variation": "-8.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "BILL_PAYMENT",
+      "valeur": 2505035.3813559324,
+      "variation": "-1.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "BILL_PAYMENT",
+      "valeur": 2007621.8220338987,
+      "variation": "-19.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "BILL_PAYMENT",
+      "valeur": 1808363.7711864407,
+      "variation": "-9.93%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "REMITTANCE_IN",
+      "valeur": 5875209.137796611,
+      "variation": "-10.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "REMITTANCE_IN",
+      "valeur": 5285894.180508476,
+      "variation": "-10.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "REMITTANCE_IN",
+      "valeur": 5518619.443050848,
+      "variation": "+4.40%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "REMITTANCE_IN",
+      "valeur": 6046715.586610169,
+      "variation": "+9.57%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "REMITTANCE_IN",
+      "valeur": 4923892.703728815,
+      "variation": "-18.57%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "REMITTANCE_IN",
+      "valeur": 3651389.760338983,
+      "variation": "-25.84%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "REMITTANCE_OUT",
+      "valeur": 2427296.610169492,
+      "variation": "-6.99%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "REMITTANCE_OUT",
+      "valeur": 2275285.593220339,
+      "variation": "-6.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "REMITTANCE_OUT",
+      "valeur": 2408583.8983050846,
+      "variation": "+5.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "REMITTANCE_OUT",
+      "valeur": 2465048.3050847463,
+      "variation": "+2.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "REMITTANCE_OUT",
+      "valeur": 1462415.2542372881,
+      "variation": "-40.67%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "REMITTANCE_OUT",
+      "valeur": 1518456.779661017,
+      "variation": "+3.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "3GBUNDLE",
+      "valeur": 125770677.9661017,
+      "variation": "-0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "3GBUNDLE",
+      "valeur": 126030338.98305087,
+      "variation": "+0.21%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "3GBUNDLE",
+      "valeur": 127985762.71186441,
+      "variation": "+1.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "3GBUNDLE",
+      "valeur": 116442627.11864409,
+      "variation": "-9.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "3GBUNDLE",
+      "valeur": 116019322.0338983,
+      "variation": "-0.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "3GBUNDLE",
+      "valeur": 108765677.9661017,
+      "variation": "-6.25%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "MTN_HOME_UNLIMITED",
+      "valeur": 178821.186440678,
+      "variation": "+inf%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "MTN_HOME_UNLIMITED",
+      "valeur": 375430.5084745763,
+      "variation": "+109.95%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "MTN_HOME_UNLIMITED",
+      "valeur": 0.0,
+      "variation": "-100.00%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "MTN_HOME_UNLIMITED",
+      "valeur": 217802.5423728813,
+      "variation": "+inf%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "MTN_HOME_UNLIMITED",
+      "valeur": 159330.5084745763,
+      "variation": "-26.85%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "MTN_HOME_UNLIMITED",
+      "valeur": 0.0,
+      "variation": "-100.00%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "ONLINE_PAYMENT",
+      "valeur": 11146008.474576272,
+      "variation": "+27.99%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "ONLINE_PAYMENT",
+      "valeur": 10182930.508474577,
+      "variation": "-8.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "ONLINE_PAYMENT",
+      "valeur": 8401434.745762711,
+      "variation": "-17.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "ONLINE_PAYMENT",
+      "valeur": 8301206.779661018,
+      "variation": "-1.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "ONLINE_PAYMENT",
+      "valeur": 9761439.830508476,
+      "variation": "+17.59%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "ONLINE_PAYMENT",
+      "valeur": 7480851.694915255,
+      "variation": "-23.36%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "PRET_XPRESS",
+      "valeur": 3079416.3177966103,
+      "variation": "+1.67%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "PRET_XPRESS",
+      "valeur": 2848650.923728814,
+      "variation": "-7.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "PRET_XPRESS",
+      "valeur": 2785826.5805084747,
+      "variation": "-2.21%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "PRET_XPRESS",
+      "valeur": 2880802.237288136,
+      "variation": "+3.41%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "PRET_XPRESS",
+      "valeur": 2707052.3983050855,
+      "variation": "-6.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "PRET_XPRESS",
+      "valeur": 2296993.8093220335,
+      "variation": "-15.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "FACE_TO_FACE",
+      "valeur": 5637000.847457628,
+      "variation": "+0.76%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "FACE_TO_FACE",
+      "valeur": 4645265.25423729,
+      "variation": "-17.59%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "FACE_TO_FACE",
+      "valeur": 4217019.491525424,
+      "variation": "-9.22%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "FACE_TO_FACE",
+      "valeur": 4076700.847457627,
+      "variation": "-3.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "FACE_TO_FACE",
+      "valeur": 3821879.6610169495,
+      "variation": "-6.25%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "FACE_TO_FACE",
+      "valeur": 2546226.2711864407,
+      "variation": "-33.38%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "MTNPRO",
+      "valeur": 2144661.016949152,
+      "variation": "-31.03%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "MTNPRO",
+      "valeur": 2273898.305084746,
+      "variation": "+6.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "MTNPRO",
+      "valeur": 3434830.5084745768,
+      "variation": "+51.05%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "MTNPRO",
+      "valeur": 4162711.8644067803,
+      "variation": "+21.19%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "MTNPRO",
+      "valeur": 2075508.4745762714,
+      "variation": "-50.14%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "MTNPRO",
+      "valeur": 1081779.6610169492,
+      "variation": "-47.88%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "WABA",
+      "valeur": 211144.0677966102,
+      "variation": "+25.71%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "WABA",
+      "valeur": 184872.8813559322,
+      "variation": "-12.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "WABA",
+      "valeur": 153093.220338983,
+      "variation": "-17.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "WABA",
+      "valeur": 165127.1186440678,
+      "variation": "+7.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "WABA",
+      "valeur": 156737.2881355932,
+      "variation": "-5.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "WABA",
+      "valeur": 101186.4406779661,
+      "variation": "-35.44%",
+      "statut": "⚠️ WARNING"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-15",
+      "CASH_IN": 6483.8983050847455,
+      "CASH_OUT": 86529110.16949151,
+      "P2P": 34550828.81355932,
+      "AIRTIME": 8866094.915254237,
+      "BILL_PAYMENT": 1808363.7711864407,
+      "REMITTANCE_IN": 3651389.760338983,
+      "REMITTANCE_OUT": 1518456.779661017,
+      "3GBUNDLE": 108765677.9661017,
+      "MTN_HOME_UNLIMITED": 0.0,
+      "ROAMING": 0.0,
+      "ONLINE_PAYMENT": 7480851.694915255,
+      "PRET_XPRESS": 2296993.8093220335,
+      "FACE_TO_FACE": 2546226.2711864407,
+      "MTNPRO": 1081779.6610169492,
+      "WABA": 101186.44067796612,
+      "CORPORATE": 0.0
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "CRITIQUE",
+      "check": "Volumétrie",
+      "message": "12 variation(s) > 50%"
+    },
+    {
+      "type": "WARNING",
+      "check": "Volumétrie",
+      "message": "13 variation(s) > 20%"
+    },
+    {
+      "type": "WARNING",
+      "check": "Trend",
+      "message": "18 anomalie(s) de tendance"
+    }
+  ]
+}

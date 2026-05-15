@@ -1,0 +1,341 @@
+{
+  "run_date": "2026-03-17 11:30:54",
+  "nom": "PROD_HD_MOMO_REFILL_TRX",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 0,
+    "nb_ok": 7
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 1,
+    "derniere_date": "2026-03-13"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "total_amount",
+    "total_nb_trx",
+    "airtime_trx",
+    "airtime_amount",
+    "bundle_trx",
+    "bundle_amount",
+    "distinct_from_profil",
+    "distinct_from_msisdn",
+    "distinct_to_msisdn",
+    "avg_amount",
+    "avg_nb_trx",
+    "pct_airtime",
+    "pct_bundle",
+    "max_amount",
+    "distinct_context"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-13",
+      "volume": 1542359.0,
+      "total_amount": 370548046.0,
+      "total_nb_trx": 1758317.0,
+      "airtime_trx": 157952.0,
+      "airtime_amount": 46187826.0,
+      "bundle_trx": 1600365.0,
+      "bundle_amount": 324360220.0,
+      "distinct_from_profil": 30.0,
+      "distinct_from_msisdn": 496548.0,
+      "distinct_to_msisdn": 1342714.0,
+      "avg_amount": 240.24759864597024,
+      "avg_nb_trx": 1.1400179854365942,
+      "pct_airtime": 8.983135577941862,
+      "pct_bundle": 91.01686442205815,
+      "max_amount": 480000.0,
+      "distinct_context": 6.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 1542359.0,
+      "std": 0.0,
+      "min": 1542359.0,
+      "max": 1542359.0,
+      "upper_band": 1542359.0,
+      "lower_band": 1542359.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_amount": {
+      "mean": 370548046.0,
+      "std": 0.0,
+      "min": 370548046.0,
+      "max": 370548046.0,
+      "upper_band": 370548046.0,
+      "lower_band": 370548046.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_nb_trx": {
+      "mean": 1758317.0,
+      "std": 0.0,
+      "min": 1758317.0,
+      "max": 1758317.0,
+      "upper_band": 1758317.0,
+      "lower_band": 1758317.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "airtime_trx": {
+      "mean": 157952.0,
+      "std": 0.0,
+      "min": 157952.0,
+      "max": 157952.0,
+      "upper_band": 157952.0,
+      "lower_band": 157952.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "airtime_amount": {
+      "mean": 46187826.0,
+      "std": 0.0,
+      "min": 46187826.0,
+      "max": 46187826.0,
+      "upper_band": 46187826.0,
+      "lower_band": 46187826.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "bundle_trx": {
+      "mean": 1600365.0,
+      "std": 0.0,
+      "min": 1600365.0,
+      "max": 1600365.0,
+      "upper_band": 1600365.0,
+      "lower_band": 1600365.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "bundle_amount": {
+      "mean": 324360220.0,
+      "std": 0.0,
+      "min": 324360220.0,
+      "max": 324360220.0,
+      "upper_band": 324360220.0,
+      "lower_band": 324360220.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_from_profil": {
+      "mean": 30.0,
+      "std": 0.0,
+      "min": 30.0,
+      "max": 30.0,
+      "upper_band": 30.0,
+      "lower_band": 30.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_from_msisdn": {
+      "mean": 496548.0,
+      "std": 0.0,
+      "min": 496548.0,
+      "max": 496548.0,
+      "upper_band": 496548.0,
+      "lower_band": 496548.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_to_msisdn": {
+      "mean": 1342714.0,
+      "std": 0.0,
+      "min": 1342714.0,
+      "max": 1342714.0,
+      "upper_band": 1342714.0,
+      "lower_band": 1342714.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_amount": {
+      "mean": 240.25,
+      "std": 0.0,
+      "min": 240.25,
+      "max": 240.25,
+      "upper_band": 240.25,
+      "lower_band": 240.25,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_nb_trx": {
+      "mean": 1.14,
+      "std": 0.0,
+      "min": 1.14,
+      "max": 1.14,
+      "upper_band": 1.14,
+      "lower_band": 1.14,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_airtime": {
+      "mean": 8.98,
+      "std": 0.0,
+      "min": 8.98,
+      "max": 8.98,
+      "upper_band": 8.98,
+      "lower_band": 8.98,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_bundle": {
+      "mean": 91.02,
+      "std": 0.0,
+      "min": 91.02,
+      "max": 91.02,
+      "upper_band": 91.02,
+      "lower_band": 91.02,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "max_amount": {
+      "mean": 480000.0,
+      "std": 0.0,
+      "min": 480000.0,
+      "max": 480000.0,
+      "upper_band": 480000.0,
+      "lower_band": 480000.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_context": {
+      "mean": 6.0,
+      "std": 0.0,
+      "min": 6.0,
+      "max": 6.0,
+      "upper_band": 6.0,
+      "lower_band": 6.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-13",
+      "volume": 1542359.0,
+      "total_amount": 370548046.0,
+      "total_nb_trx": 1758317.0,
+      "airtime_trx": 157952.0,
+      "airtime_amount": 46187826.0,
+      "bundle_trx": 1600365.0,
+      "bundle_amount": 324360220.0,
+      "distinct_from_profil": 30.0,
+      "distinct_from_msisdn": 496548.0,
+      "distinct_to_msisdn": 1342714.0,
+      "avg_amount": 240.24759864597024,
+      "avg_nb_trx": 1.1400179854365942,
+      "pct_airtime": 8.983135577941862,
+      "pct_bundle": 91.01686442205815,
+      "max_amount": 480000.0,
+      "distinct_context": 6.0
+    }
+  ],
+  "anomalies": []
+}

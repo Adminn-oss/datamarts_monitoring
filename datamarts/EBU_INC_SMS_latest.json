@@ -1,0 +1,1126 @@
+{
+  "run_date": "2026-05-15 10:45:14",
+  "nom": "EBU_INC_SMS",
+  "statut": "✅ OK",
+  "resume": {
+    "critiques": [
+      "Trend anomalies (4)"
+    ],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers"
+    ],
+    "nb_crit": 1,
+    "nb_warn": 0,
+    "nb_ok": 6
+  },
+  "snapshot_jour": [
+    {
+      "check": "Complétude",
+      "statut": "ok",
+      "detail": "Aucune valeur nulle le 2026-05-14"
+    },
+    {
+      "check": "Doublons",
+      "statut": "ok",
+      "detail": "Aucun doublon le 2026-05-14"
+    },
+    {
+      "check": "Jours manquants",
+      "statut": "ok",
+      "detail": "Série continue jusqu'au 2026-05-14"
+    },
+    {
+      "check": "Freshness",
+      "statut": "ok",
+      "detail": "À jour — 2026-05-14"
+    },
+    {
+      "check": "Volumétrie",
+      "statut": "ok",
+      "detail": "Volume dans les seuils le 2026-05-14"
+    },
+    {
+      "check": "Outliers Z-score",
+      "statut": "ok",
+      "detail": "Aucune valeur aberrante le 2026-05-14"
+    },
+    {
+      "check": "Trend MM7",
+      "statut": "critique",
+      "detail": "4 KPI(s) hors tendance le 2026-05-14"
+    }
+  ],
+  "sante_periode": {
+    "nb_anomalies_total": 4,
+    "nb_warnings_total": 19,
+    "score_stabilite": 42,
+    "niveau": "critique"
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "À jour — 2026-05-14",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 4,
+    "trend_warnings": 19,
+    "nb_jours": 8,
+    "derniere_date": "2026-05-14"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "total_sms",
+    "avg_sms",
+    "max_sms",
+    "min_sms",
+    "distinct_stype",
+    "zero_sms",
+    "positive_sms",
+    "pct_positive"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-05-07",
+      "volume": 2.0,
+      "total_sms": 673810.0,
+      "avg_sms": 336905.0,
+      "max_sms": 666497.0,
+      "min_sms": 7313.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-08",
+      "volume": 2.0,
+      "total_sms": 9919.0,
+      "avg_sms": 4959.5,
+      "max_sms": 7245.0,
+      "min_sms": 2674.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-09",
+      "volume": 2.0,
+      "total_sms": 8035.0,
+      "avg_sms": 4017.5,
+      "max_sms": 6659.0,
+      "min_sms": 1376.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-10",
+      "volume": 2.0,
+      "total_sms": 8745.0,
+      "avg_sms": 4372.5,
+      "max_sms": 7306.0,
+      "min_sms": 1439.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-11",
+      "volume": 2.0,
+      "total_sms": 9799.0,
+      "avg_sms": 4899.5,
+      "max_sms": 7089.0,
+      "min_sms": 2710.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-12",
+      "volume": 2.0,
+      "total_sms": 7785.0,
+      "avg_sms": 3892.5,
+      "max_sms": 6376.0,
+      "min_sms": 1409.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-13",
+      "volume": 2.0,
+      "total_sms": 24012.0,
+      "avg_sms": 12006.0,
+      "max_sms": 17371.0,
+      "min_sms": 6641.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-14",
+      "volume": 2.0,
+      "total_sms": 629695.0,
+      "avg_sms": 314847.5,
+      "max_sms": 622272.0,
+      "min_sms": 7423.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0,
+      "xa_volume": 2.0,
+      "xa_total_sms": 673810.0,
+      "xa_avg_sms": 336905.0,
+      "xa_max_sms": 666497.0,
+      "xa_min_sms": 7313.0,
+      "xa_distinct_stype": 2.0,
+      "xa_positive_sms": 2.0,
+      "xa_pct_positive": 100.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "max": 2.0,
+      "upper_band": 2.0,
+      "lower_band": 2.0,
+      "trend": [
+        null,
+        null,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_sms": {
+      "mean": 171475.0,
+      "std": 277551.56,
+      "min": 7785.0,
+      "max": 673810.0,
+      "upper_band": 726578.11,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        341864.5,
+        230588.0,
+        175127.25,
+        142061.6,
+        119682.17,
+        106015.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_sms": {
+      "mean": 85737.5,
+      "std": 138775.78,
+      "min": 3892.5,
+      "max": 336905.0,
+      "upper_band": 363289.06,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        170932.25,
+        115294.0,
+        87563.62,
+        71030.8,
+        59841.08,
+        53007.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "max_sms": {
+      "mean": 167601.88,
+      "std": 275513.26,
+      "min": 6376.0,
+      "max": 666497.0,
+      "upper_band": 718628.4,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        336871.0,
+        226800.33,
+        171926.75,
+        138959.2,
+        116862.0,
+        102649.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "min_sms": {
+      "mean": 3873.12,
+      "std": 2576.79,
+      "min": 1376.0,
+      "max": 7423.0,
+      "upper_band": 9026.7,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        4993.5,
+        3787.67,
+        3200.5,
+        3102.4,
+        2820.17,
+        3366.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_stype": {
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "max": 2.0,
+      "upper_band": 2.0,
+      "lower_band": 2.0,
+      "trend": [
+        null,
+        null,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "zero_sms": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "positive_sms": {
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "max": 2.0,
+      "upper_band": 2.0,
+      "lower_band": 2.0,
+      "trend": [
+        null,
+        null,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_positive": {
+      "mean": 100.0,
+      "std": 0.0,
+      "min": 100.0,
+      "max": 100.0,
+      "upper_band": 100.0,
+      "lower_band": 100.0,
+      "trend": [
+        null,
+        null,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [
+    {
+      "date_key": "2026-05-14",
+      "kpi": "volume",
+      "kpi_type": "volume",
+      "valeur": 2.0,
+      "xa": 2.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "total_sms",
+      "kpi_type": "volatile",
+      "valeur": 629695.0,
+      "xa": 673810.0,
+      "variation": "-6.55%",
+      "z_score": 1.65,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "avg_sms",
+      "kpi_type": "volatile",
+      "valeur": 314847.5,
+      "xa": 336905.0,
+      "variation": "-6.55%",
+      "z_score": 1.65,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "max_sms",
+      "kpi_type": "volatile",
+      "valeur": 622272.0,
+      "xa": 666497.0,
+      "variation": "-6.64%",
+      "z_score": 1.65,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "min_sms",
+      "kpi_type": "volume",
+      "valeur": 7423.0,
+      "xa": 7313.0,
+      "variation": "+1.50%",
+      "z_score": 1.38,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "distinct_stype",
+      "kpi_type": "volume",
+      "valeur": 2.0,
+      "xa": 2.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "positive_sms",
+      "kpi_type": "volume",
+      "valeur": 2.0,
+      "xa": 2.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "pct_positive",
+      "kpi_type": "volume",
+      "valeur": 100.0,
+      "xa": 100.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    }
+  ],
+  "trend_detail": [
+    {
+      "date_key": "2026-05-07",
+      "kpi": "volume",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-08",
+      "kpi": "volume",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-09",
+      "kpi": "volume",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-10",
+      "kpi": "volume",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-11",
+      "kpi": "volume",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-12",
+      "kpi": "volume",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-13",
+      "kpi": "volume",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "volume",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-07",
+      "kpi": "total_sms",
+      "valeur": 673810.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-08",
+      "kpi": "total_sms",
+      "valeur": 9919.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-09",
+      "kpi": "total_sms",
+      "valeur": 8035.0,
+      "ecart_mm7": "-97.6%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-10",
+      "kpi": "total_sms",
+      "valeur": 8745.0,
+      "ecart_mm7": "-96.2%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-11",
+      "kpi": "total_sms",
+      "valeur": 9799.0,
+      "ecart_mm7": "-94.4%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-12",
+      "kpi": "total_sms",
+      "valeur": 7785.0,
+      "ecart_mm7": "-94.5%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-13",
+      "kpi": "total_sms",
+      "valeur": 24012.0,
+      "ecart_mm7": "-79.9%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "total_sms",
+      "valeur": 629695.0,
+      "ecart_mm7": "+494.0%",
+      "ecart_mm30": "+494.0%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-05-07",
+      "kpi": "avg_sms",
+      "valeur": 336905.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-08",
+      "kpi": "avg_sms",
+      "valeur": 4959.5,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-09",
+      "kpi": "avg_sms",
+      "valeur": 4017.5,
+      "ecart_mm7": "-97.6%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-10",
+      "kpi": "avg_sms",
+      "valeur": 4372.5,
+      "ecart_mm7": "-96.2%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-11",
+      "kpi": "avg_sms",
+      "valeur": 4899.5,
+      "ecart_mm7": "-94.4%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-12",
+      "kpi": "avg_sms",
+      "valeur": 3892.5,
+      "ecart_mm7": "-94.5%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-13",
+      "kpi": "avg_sms",
+      "valeur": 12006.0,
+      "ecart_mm7": "-79.9%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "avg_sms",
+      "valeur": 314847.5,
+      "ecart_mm7": "+494.0%",
+      "ecart_mm30": "+494.0%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-05-07",
+      "kpi": "max_sms",
+      "valeur": 666497.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-08",
+      "kpi": "max_sms",
+      "valeur": 7245.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-09",
+      "kpi": "max_sms",
+      "valeur": 6659.0,
+      "ecart_mm7": "-98.0%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-10",
+      "kpi": "max_sms",
+      "valeur": 7306.0,
+      "ecart_mm7": "-96.8%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-11",
+      "kpi": "max_sms",
+      "valeur": 7089.0,
+      "ecart_mm7": "-95.9%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-12",
+      "kpi": "max_sms",
+      "valeur": 6376.0,
+      "ecart_mm7": "-95.4%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-13",
+      "kpi": "max_sms",
+      "valeur": 17371.0,
+      "ecart_mm7": "-85.1%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "max_sms",
+      "valeur": 622272.0,
+      "ecart_mm7": "+506.2%",
+      "ecart_mm30": "+506.2%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-05-07",
+      "kpi": "min_sms",
+      "valeur": 7313.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-08",
+      "kpi": "min_sms",
+      "valeur": 2674.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-09",
+      "kpi": "min_sms",
+      "valeur": 1376.0,
+      "ecart_mm7": "-72.4%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-10",
+      "kpi": "min_sms",
+      "valeur": 1439.0,
+      "ecart_mm7": "-62.0%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-11",
+      "kpi": "min_sms",
+      "valeur": 2710.0,
+      "ecart_mm7": "-15.3%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-12",
+      "kpi": "min_sms",
+      "valeur": 1409.0,
+      "ecart_mm7": "-54.6%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-13",
+      "kpi": "min_sms",
+      "valeur": 6641.0,
+      "ecart_mm7": "+135.5%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "min_sms",
+      "valeur": 7423.0,
+      "ecart_mm7": "+120.5%",
+      "ecart_mm30": "+120.5%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-05-07",
+      "kpi": "distinct_stype",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-08",
+      "kpi": "distinct_stype",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-09",
+      "kpi": "distinct_stype",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-10",
+      "kpi": "distinct_stype",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-11",
+      "kpi": "distinct_stype",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-12",
+      "kpi": "distinct_stype",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-13",
+      "kpi": "distinct_stype",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "distinct_stype",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-07",
+      "kpi": "positive_sms",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-08",
+      "kpi": "positive_sms",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-09",
+      "kpi": "positive_sms",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-10",
+      "kpi": "positive_sms",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-11",
+      "kpi": "positive_sms",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-12",
+      "kpi": "positive_sms",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-13",
+      "kpi": "positive_sms",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "positive_sms",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-07",
+      "kpi": "pct_positive",
+      "valeur": 100.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-08",
+      "kpi": "pct_positive",
+      "valeur": 100.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-09",
+      "kpi": "pct_positive",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-10",
+      "kpi": "pct_positive",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-11",
+      "kpi": "pct_positive",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-12",
+      "kpi": "pct_positive",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-13",
+      "kpi": "pct_positive",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-14",
+      "kpi": "pct_positive",
+      "valeur": 100.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": "+0.0%",
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-05-07",
+      "semaine": "S-2",
+      "volume": 2.0,
+      "xa_volume": 2.0,
+      "total_sms": 673810.0,
+      "xa_total_sms": 629695.0,
+      "avg_sms": 336905.0,
+      "xa_avg_sms": 314847.5,
+      "max_sms": 666497.0,
+      "xa_max_sms": 622272.0,
+      "min_sms": 7313.0,
+      "xa_min_sms": 7423.0,
+      "distinct_stype": 2.0,
+      "xa_distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "xa_zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "xa_positive_sms": 2.0,
+      "pct_positive": 100.0,
+      "xa_pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-08",
+      "semaine": "S-1",
+      "volume": 2.0,
+      "total_sms": 9919.0,
+      "avg_sms": 4959.5,
+      "max_sms": 7245.0,
+      "min_sms": 2674.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-09",
+      "semaine": "S-1",
+      "volume": 2.0,
+      "total_sms": 8035.0,
+      "avg_sms": 4017.5,
+      "max_sms": 6659.0,
+      "min_sms": 1376.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-10",
+      "semaine": "S-1",
+      "volume": 2.0,
+      "total_sms": 8745.0,
+      "avg_sms": 4372.5,
+      "max_sms": 7306.0,
+      "min_sms": 1439.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-11",
+      "semaine": "S-1",
+      "volume": 2.0,
+      "total_sms": 9799.0,
+      "avg_sms": 4899.5,
+      "max_sms": 7089.0,
+      "min_sms": 2710.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-12",
+      "semaine": "S-1",
+      "volume": 2.0,
+      "total_sms": 7785.0,
+      "avg_sms": 3892.5,
+      "max_sms": 6376.0,
+      "min_sms": 1409.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-13",
+      "semaine": "S-1",
+      "volume": 2.0,
+      "total_sms": 24012.0,
+      "avg_sms": 12006.0,
+      "max_sms": 17371.0,
+      "min_sms": 6641.0,
+      "distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "pct_positive": 100.0
+    },
+    {
+      "date": "2026-05-14",
+      "semaine": "S-1",
+      "volume": 2.0,
+      "xa_volume": 2.0,
+      "total_sms": 629695.0,
+      "xa_total_sms": 673810.0,
+      "avg_sms": 314847.5,
+      "xa_avg_sms": 336905.0,
+      "max_sms": 622272.0,
+      "xa_max_sms": 666497.0,
+      "min_sms": 7423.0,
+      "xa_min_sms": 7313.0,
+      "distinct_stype": 2.0,
+      "xa_distinct_stype": 2.0,
+      "zero_sms": 0.0,
+      "xa_zero_sms": 0.0,
+      "positive_sms": 2.0,
+      "xa_positive_sms": 2.0,
+      "pct_positive": 100.0,
+      "xa_pct_positive": 100.0
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "WARNING",
+      "check": "Trend",
+      "message": "4 anomalie(s) de tendance"
+    }
+  ],
+  "anomalies_detail": []
+}

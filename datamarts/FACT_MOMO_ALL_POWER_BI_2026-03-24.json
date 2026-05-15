@@ -1,0 +1,8396 @@
+{
+  "run_date": "2026-03-24 16:18:25",
+  "nom": "FACT_MOMO_ALL_POWER_BI",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [
+      "Jours manquants (1)",
+      "Trend anomalies (17)"
+    ],
+    "warnings": [
+      "Volumétrie (10 warnings)"
+    ],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Freshness",
+      "Outliers"
+    ],
+    "nb_crit": 2,
+    "nb_warn": 1,
+    "nb_ok": 4
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 1,
+    "dates_manquantes": [
+      "2026-03-15"
+    ],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "À jour — 2026-03-23",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 10,
+    "trend_anomalies": 17,
+    "trend_warnings": 38,
+    "nb_jours": 30,
+    "derniere_date": "2026-03-23"
+  },
+  "kpis_disponibles": [
+    "total_volume",
+    "total_value",
+    "total_fees",
+    "nb_kpis",
+    "cash_in_vol",
+    "cash_out_vol",
+    "p2p_vol",
+    "cash_in_val",
+    "cash_out_val",
+    "p2p_val",
+    "remit_in_vol",
+    "remit_out_vol",
+    "bill_pay_vol",
+    "airtime_vol",
+    "pret_xpress_vol",
+    "float_vol"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-02-21",
+      "total_volume": 2247491.0,
+      "total_value": 31637306697.0,
+      "total_fees": 192106777.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 540517.0,
+      "cash_out_vol": 501966.0,
+      "p2p_vol": 436379.0,
+      "cash_in_val": 8735111769.0,
+      "cash_out_val": 8657109892.0,
+      "p2p_val": 8094355953.0,
+      "remit_in_vol": 28639.0,
+      "remit_out_vol": 4152.0,
+      "bill_pay_vol": 63455.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 78948.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-02-22",
+      "total_volume": 1839266.0,
+      "total_value": 19754494719.0,
+      "total_fees": 138249474.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 413033.0,
+      "cash_out_vol": 402633.0,
+      "p2p_vol": 364141.0,
+      "cash_in_val": 5079242305.0,
+      "cash_out_val": 5242610915.0,
+      "p2p_val": 5395176715.0,
+      "remit_in_vol": 18473.0,
+      "remit_out_vol": 3660.0,
+      "bill_pay_vol": 59749.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 70171.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-02-23",
+      "total_volume": 2090758.0,
+      "total_value": 35630163292.0,
+      "total_fees": 197738104.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 498091.0,
+      "cash_out_vol": 492356.0,
+      "p2p_vol": 408097.0,
+      "cash_in_val": 9943625731.0,
+      "cash_out_val": 9421587521.0,
+      "p2p_val": 8924410965.0,
+      "remit_in_vol": 32270.0,
+      "remit_out_vol": 4276.0,
+      "bill_pay_vol": 69077.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 76075.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-02-24",
+      "total_volume": 2095536.0,
+      "total_value": 33895524126.0,
+      "total_fees": 189179548.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 493395.0,
+      "cash_out_vol": 474947.0,
+      "p2p_vol": 413796.0,
+      "cash_in_val": 9396939135.0,
+      "cash_out_val": 8754893627.0,
+      "p2p_val": 8858457640.0,
+      "remit_in_vol": 24597.0,
+      "remit_out_vol": 4517.0,
+      "bill_pay_vol": 67469.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 74539.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-02-25",
+      "total_volume": 2193328.0,
+      "total_value": 35925533817.0,
+      "total_fees": 196531171.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 512610.0,
+      "cash_out_vol": 495706.0,
+      "p2p_vol": 440043.0,
+      "cash_in_val": 9855681806.0,
+      "cash_out_val": 9080624388.0,
+      "p2p_val": 9538624893.0,
+      "remit_in_vol": 23068.0,
+      "remit_out_vol": 3657.0,
+      "bill_pay_vol": 67960.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 76828.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-02-26",
+      "total_volume": 2069728.0,
+      "total_value": 35400178876.0,
+      "total_fees": 195208466.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 481070.0,
+      "cash_out_vol": 487418.0,
+      "p2p_vol": 426397.0,
+      "cash_in_val": 9303248002.0,
+      "cash_out_val": 9040629440.0,
+      "p2p_val": 9248399403.0,
+      "remit_in_vol": 24771.0,
+      "remit_out_vol": 4748.0,
+      "bill_pay_vol": 62565.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 76031.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-02-27",
+      "total_volume": 2129124.0,
+      "total_value": 40572467785.0,
+      "total_fees": 214616561.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 513645.0,
+      "cash_out_vol": 522113.0,
+      "p2p_vol": 478012.0,
+      "cash_in_val": 10489702112.0,
+      "cash_out_val": 10093546074.0,
+      "p2p_val": 10339099390.0,
+      "remit_in_vol": 24241.0,
+      "remit_out_vol": 4567.0,
+      "bill_pay_vol": 66893.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 81325.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-02-28",
+      "total_volume": 2387918.0,
+      "total_value": 36344146702.0,
+      "total_fees": 210784817.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 560174.0,
+      "cash_out_vol": 527697.0,
+      "p2p_vol": 504934.0,
+      "cash_in_val": 9506725002.0,
+      "cash_out_val": 9375740739.0,
+      "p2p_val": 10007932996.0,
+      "remit_in_vol": 33021.0,
+      "remit_out_vol": 4678.0,
+      "bill_pay_vol": 77833.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 81963.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-01",
+      "total_volume": 1996203.0,
+      "total_value": 24920995429.0,
+      "total_fees": 159488462.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 436580.0,
+      "cash_out_vol": 450673.0,
+      "p2p_vol": 393854.0,
+      "cash_in_val": 5909149662.0,
+      "cash_out_val": 6204806814.0,
+      "p2p_val": 7373872491.0,
+      "remit_in_vol": 32912.0,
+      "remit_out_vol": 4226.0,
+      "bill_pay_vol": 59088.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 74019.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-02",
+      "total_volume": 2278726.0,
+      "total_value": 43363770983.0,
+      "total_fees": 223196274.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 538607.0,
+      "cash_out_vol": 526385.0,
+      "p2p_vol": 435294.0,
+      "cash_in_val": 11684530319.0,
+      "cash_out_val": 10937183584.0,
+      "p2p_val": 11641420626.0,
+      "remit_in_vol": 30596.0,
+      "remit_out_vol": 4922.0,
+      "bill_pay_vol": 70850.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 79904.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-03",
+      "total_volume": 2291049.0,
+      "total_value": 40985691871.0,
+      "total_fees": 214213608.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 532328.0,
+      "cash_out_vol": 512175.0,
+      "p2p_vol": 437043.0,
+      "cash_in_val": 10930711988.0,
+      "cash_out_val": 10200633493.0,
+      "p2p_val": 10766199680.0,
+      "remit_in_vol": 28447.0,
+      "remit_out_vol": 5096.0,
+      "bill_pay_vol": 67980.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 81132.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-04",
+      "total_volume": 2233497.0,
+      "total_value": 39098031697.0,
+      "total_fees": 210216224.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 527440.0,
+      "cash_out_vol": 515118.0,
+      "p2p_vol": 431814.0,
+      "cash_in_val": 10622478983.0,
+      "cash_out_val": 9932736513.0,
+      "p2p_val": 10652786225.0,
+      "remit_in_vol": 28990.0,
+      "remit_out_vol": 5014.0,
+      "bill_pay_vol": 69602.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75632.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-05",
+      "total_volume": 2289621.0,
+      "total_value": 42345219170.0,
+      "total_fees": 219022132.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 534378.0,
+      "cash_out_vol": 524554.0,
+      "p2p_vol": 463137.0,
+      "cash_in_val": 11178434467.0,
+      "cash_out_val": 10250951491.0,
+      "p2p_val": 11681087193.0,
+      "remit_in_vol": 33129.0,
+      "remit_out_vol": 5164.0,
+      "bill_pay_vol": 69923.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 78799.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-06",
+      "total_volume": 2371293.0,
+      "total_value": 41084713764.0,
+      "total_fees": 220762171.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 541721.0,
+      "cash_out_vol": 533107.0,
+      "p2p_vol": 467693.0,
+      "cash_in_val": 10817968477.0,
+      "cash_out_val": 10360671204.0,
+      "p2p_val": 11052059895.0,
+      "remit_in_vol": 30883.0,
+      "remit_out_vol": 5053.0,
+      "bill_pay_vol": 69191.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 82141.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-07",
+      "total_volume": 2363840.0,
+      "total_value": 35206183999.0,
+      "total_fees": 209753089.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 547356.0,
+      "cash_out_vol": 539117.0,
+      "p2p_vol": 459787.0,
+      "cash_in_val": 9217601537.0,
+      "cash_out_val": 9404996195.0,
+      "p2p_val": 9428761371.0,
+      "remit_in_vol": 35289.0,
+      "remit_out_vol": 4612.0,
+      "bill_pay_vol": 65491.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 77923.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-08",
+      "total_volume": 2008142.0,
+      "total_value": 22361512458.0,
+      "total_fees": 154471797.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 430437.0,
+      "cash_out_vol": 451023.0,
+      "p2p_vol": 389506.0,
+      "cash_in_val": 5515032160.0,
+      "cash_out_val": 5899261254.0,
+      "p2p_val": 6237558773.0,
+      "remit_in_vol": 24121.0,
+      "remit_out_vol": 3966.0,
+      "bill_pay_vol": 63478.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 69524.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-09",
+      "total_volume": 2235542.0,
+      "total_value": 40528571387.0,
+      "total_fees": 215985751.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 524147.0,
+      "cash_out_vol": 525053.0,
+      "p2p_vol": 424011.0,
+      "cash_in_val": 11098284487.0,
+      "cash_out_val": 10590914020.0,
+      "p2p_val": 10456199605.0,
+      "remit_in_vol": 36665.0,
+      "remit_out_vol": 4994.0,
+      "bill_pay_vol": 73033.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 76449.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-10",
+      "total_volume": 2316359.0,
+      "total_value": 42529252132.0,
+      "total_fees": 211154975.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 549920.0,
+      "cash_out_vol": 506858.0,
+      "p2p_vol": 448961.0,
+      "cash_in_val": 11075537399.0,
+      "cash_out_val": 9852906718.0,
+      "p2p_val": 11420917032.0,
+      "remit_in_vol": 25308.0,
+      "remit_out_vol": 5095.0,
+      "bill_pay_vol": 70719.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 76412.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-11",
+      "total_volume": 2277073.0,
+      "total_value": 37722219040.0,
+      "total_fees": 206255751.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 533304.0,
+      "cash_out_vol": 521564.0,
+      "p2p_vol": 435376.0,
+      "cash_in_val": 10172717561.0,
+      "cash_out_val": 9552815856.0,
+      "p2p_val": 10390784841.0,
+      "remit_in_vol": 26979.0,
+      "remit_out_vol": 4598.0,
+      "bill_pay_vol": 67934.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 74001.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-12",
+      "total_volume": 2152249.0,
+      "total_value": 35893747480.0,
+      "total_fees": 198784090.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 498185.0,
+      "cash_out_vol": 503875.0,
+      "p2p_vol": 425101.0,
+      "cash_in_val": 9630617066.0,
+      "cash_out_val": 9297693546.0,
+      "p2p_val": 9760829290.0,
+      "remit_in_vol": 21990.0,
+      "remit_out_vol": 4929.0,
+      "bill_pay_vol": 63796.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 71721.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-13",
+      "total_volume": 2216931.0,
+      "total_value": 37209853915.0,
+      "total_fees": 204170196.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 505259.0,
+      "cash_out_vol": 513345.0,
+      "p2p_vol": 436670.0,
+      "cash_in_val": 10001110330.0,
+      "cash_out_val": 9523866604.0,
+      "p2p_val": 9789274684.0,
+      "remit_in_vol": 30010.0,
+      "remit_out_vol": 4614.0,
+      "bill_pay_vol": 64460.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75203.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-14",
+      "total_volume": 2300923.0,
+      "total_value": 32459289994.0,
+      "total_fees": 197137714.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 543474.0,
+      "cash_out_vol": 525098.0,
+      "p2p_vol": 441100.0,
+      "cash_in_val": 8720504378.0,
+      "cash_out_val": 8766123934.0,
+      "p2p_val": 8777053201.0,
+      "remit_in_vol": 31185.0,
+      "remit_out_vol": 3376.0,
+      "bill_pay_vol": 62147.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 74933.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-16",
+      "total_volume": 2164561.0,
+      "total_value": 37750433418.0,
+      "total_fees": 206498295.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 508608.0,
+      "cash_out_vol": 520811.0,
+      "p2p_vol": 415479.0,
+      "cash_in_val": 10328070057.0,
+      "cash_out_val": 9941701127.0,
+      "p2p_val": 9886316941.0,
+      "remit_in_vol": 31762.0,
+      "remit_out_vol": 5232.0,
+      "bill_pay_vol": 69622.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75143.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-17",
+      "total_volume": 2245000.0,
+      "total_value": 36016796246.0,
+      "total_fees": 201370606.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 523871.0,
+      "cash_out_vol": 505300.0,
+      "p2p_vol": 425970.0,
+      "cash_in_val": 9586934271.0,
+      "cash_out_val": 9282490066.0,
+      "p2p_val": 9251675837.0,
+      "remit_in_vol": 29869.0,
+      "remit_out_vol": 5315.0,
+      "bill_pay_vol": 60755.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75530.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-18",
+      "total_volume": 2257278.0,
+      "total_value": 35429186329.0,
+      "total_fees": 201181209.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 514475.0,
+      "cash_out_vol": 527448.0,
+      "p2p_vol": 442023.0,
+      "cash_in_val": 9462184326.0,
+      "cash_out_val": 9010925023.0,
+      "p2p_val": 9306477405.0,
+      "remit_in_vol": 28906.0,
+      "remit_out_vol": 5367.0,
+      "bill_pay_vol": 62660.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 74689.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-19",
+      "total_volume": 2239194.0,
+      "total_value": 38607373239.0,
+      "total_fees": 214764052.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 526911.0,
+      "cash_out_vol": 563260.0,
+      "p2p_vol": 479820.0,
+      "cash_in_val": 9921588498.0,
+      "cash_out_val": 9664786727.0,
+      "p2p_val": 9775909733.0,
+      "remit_in_vol": 29762.0,
+      "remit_out_vol": 5561.0,
+      "bill_pay_vol": 67272.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 81143.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-20",
+      "total_volume": 2241097.0,
+      "total_value": 29114072039.0,
+      "total_fees": 181964174.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 463046.0,
+      "cash_out_vol": 499870.0,
+      "p2p_vol": 438102.0,
+      "cash_in_val": 6563141988.0,
+      "cash_out_val": 6930306380.0,
+      "p2p_val": 7751301659.0,
+      "remit_in_vol": 22004.0,
+      "remit_out_vol": 4973.0,
+      "bill_pay_vol": 66964.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75694.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-21",
+      "total_volume": 2225366.0,
+      "total_value": 28278516761.0,
+      "total_fees": 184882048.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 504763.0,
+      "cash_out_vol": 519467.0,
+      "p2p_vol": 436051.0,
+      "cash_in_val": 7190425848.0,
+      "cash_out_val": 7756490044.0,
+      "p2p_val": 7512037291.0,
+      "remit_in_vol": 26650.0,
+      "remit_out_vol": 3126.0,
+      "bill_pay_vol": 63896.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75336.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-22",
+      "total_volume": 1948439.0,
+      "total_value": 19175630524.0,
+      "total_fees": 140809765.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 414979.0,
+      "cash_out_vol": 429027.0,
+      "p2p_vol": 375860.0,
+      "cash_in_val": 4608264168.0,
+      "cash_out_val": 5136881755.0,
+      "p2p_val": 5172459295.0,
+      "remit_in_vol": 22897.0,
+      "remit_out_vol": 3873.0,
+      "bill_pay_vol": 59346.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 70070.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-23",
+      "total_volume": 2107202.0,
+      "total_value": 37309683381.0,
+      "total_fees": 204508245.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 484898.0,
+      "cash_out_vol": 521453.0,
+      "p2p_vol": 419288.0,
+      "cash_in_val": 10312682793.0,
+      "cash_out_val": 9940398546.0,
+      "p2p_val": 9117850721.0,
+      "remit_in_vol": 26540.0,
+      "remit_out_vol": 5355.0,
+      "bill_pay_vol": 68609.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 76098.0,
+      "float_vol": 1.0
+    }
+  ],
+  "kpi_stats": {
+    "total_volume": {
+      "mean": 2193757.8,
+      "std": 127201.02,
+      "min": 1839266.0,
+      "max": 2387918.0,
+      "upper_band": 2448159.83,
+      "lower_band": 1939355.77,
+      "trend": [
+        null,
+        null,
+        2043378.5,
+        2059171.67,
+        2068262.75,
+        2093275.8,
+        2089351.17,
+        2095033.0,
+        2115094.0,
+        2137513.57,
+        2164366.14,
+        2192296.57,
+        2198035.0,
+        2229448.29,
+        2264043.86,
+        2260604.14,
+        2262309.71,
+        2256140.57,
+        2259756.29,
+        2265981.43,
+        2246356.86,
+        2224305.14,
+        2215317.0,
+        2237662.57,
+        2239013.71,
+        2230573.57,
+        2225162.29,
+        2237854.86,
+        2239059.86,
+        2188705.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_value": {
+      "mean": 34885018709.0,
+      "std": 6371570089.5,
+      "min": 19175630524.0,
+      "max": 43363770983.0,
+      "upper_band": 47628158888.01,
+      "lower_band": 22141878529.99,
+      "trend": [
+        null,
+        null,
+        25695900708.0,
+        29007321569.33,
+        30229372208.5,
+        31368604530.2,
+        32040533587.83,
+        33259381330.29,
+        33931787045.29,
+        34669858575.29,
+        35774659674.0,
+        36787540780.43,
+        37240754763.29,
+        38232903376.71,
+        38306081373.71,
+        38143515273.29,
+        37777874848.86,
+        37372846335.14,
+        37593354943.86,
+        37396810278.57,
+        36475171465.71,
+        35921620058.71,
+        35529206629.43,
+        37727623909.43,
+        37083084603.57,
+        36068789488.86,
+        36195240088.71,
+        35226715025.71,
+        33950809718.0,
+        32053144079.43
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_fees": {
+      "mean": 197166851.53,
+      "std": 21875083.17,
+      "min": 138249474.0,
+      "max": 223196274.0,
+      "upper_band": 240917017.88,
+      "lower_band": 153416685.18,
+      "trend": [
+        null,
+        null,
+        165178125.5,
+        176031451.67,
+        179318475.75,
+        182761014.8,
+        184835590.0,
+        189090014.43,
+        191758305.86,
+        194792447.0,
+        198429328.43,
+        202005622.71,
+        203960630.29,
+        207362582.57,
+        208240526.86,
+        208093137.14,
+        207376470.71,
+        206346396.0,
+        205909448.43,
+        205343666.57,
+        202452517.71,
+        200082235.57,
+        198280039.14,
+        205712396.0,
+        203624518.14,
+        202199694.43,
+        203415166.0,
+        201012320.86,
+        198256871.14,
+        190210021.29
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "nb_kpis": {
+      "mean": 13.0,
+      "std": 0.0,
+      "min": 13.0,
+      "max": 13.0,
+      "upper_band": 13.0,
+      "lower_band": 13.0,
+      "trend": [
+        null,
+        null,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cash_in_vol": {
+      "mean": 506574.07,
+      "std": 39209.93,
+      "min": 413033.0,
+      "max": 560174.0,
+      "upper_band": 584993.92,
+      "lower_band": 428154.21,
+      "trend": [
+        null,
+        null,
+        476775.0,
+        483880.33,
+        486259.0,
+        491529.2,
+        489786.0,
+        493194.43,
+        496002.57,
+        499366.43,
+        505154.43,
+        510716.29,
+        512834.86,
+        520450.29,
+        524461.14,
+        522630.0,
+        521752.43,
+        519686.71,
+        522199.86,
+        523037.57,
+        517867.14,
+        512658.29,
+        512103.71,
+        523271.0,
+        523231.57,
+        518168.0,
+        517254.71,
+        512234.86,
+        512164.0,
+        493807.57
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cash_out_vol": {
+      "mean": 504647.23,
+      "std": 33238.88,
+      "min": 402633.0,
+      "max": 563260.0,
+      "upper_band": 571124.99,
+      "lower_band": 438169.48,
+      "trend": [
+        null,
+        null,
+        452299.5,
+        465651.67,
+        467975.5,
+        473521.6,
+        475837.67,
+        482448.43,
+        486124.29,
+        492987.14,
+        497848.43,
+        503166.71,
+        505939.86,
+        511245.0,
+        512815.57,
+        514447.0,
+        514497.0,
+        514306.71,
+        513547.14,
+        514468.0,
+        511513.86,
+        508690.71,
+        506688.0,
+        516657.71,
+        513835.86,
+        516777.29,
+        522733.86,
+        522161.71,
+        523036.29,
+        509311.86
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "p2p_vol": {
+      "mean": 433124.63,
+      "std": 29389.76,
+      "min": 364141.0,
+      "max": 504934.0,
+      "upper_band": 491904.15,
+      "lower_band": 374345.12,
+      "trend": [
+        null,
+        null,
+        400260.0,
+        402872.33,
+        405603.25,
+        412491.2,
+        414808.83,
+        423837.86,
+        433631.43,
+        437876.14,
+        441761.43,
+        445082.43,
+        443906.86,
+        449155.43,
+        447681.29,
+        441231.71,
+        440610.57,
+        438998.71,
+        440701.29,
+        441210.14,
+        435776.43,
+        431344.57,
+        428675.0,
+        432385.43,
+        432665.29,
+        431674.14,
+        438023.29,
+        439880.57,
+        439792.14,
+        430472.14
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cash_in_val": {
+      "mean": 9228608220.83,
+      "std": 1884536335.31,
+      "min": 4608264168.0,
+      "max": 11684530319.0,
+      "upper_band": 12997680891.45,
+      "lower_band": 5459535550.22,
+      "trend": [
+        null,
+        null,
+        6907177037.0,
+        7919326601.67,
+        8288729735.0,
+        8602120149.2,
+        8718974791.33,
+        8971935837.14,
+        9082166299.0,
+        9200724492.86,
+        9449425148.29,
+        9668535555.86,
+        9778078009.71,
+        10045961790.43,
+        10092856985.43,
+        10051553633.29,
+        9995251133.0,
+        9911501728.43,
+        9932191072.86,
+        9867939441.14,
+        9646822669.57,
+        9530128648.57,
+        9459114768.71,
+        10146691611.14,
+        9930784437.43,
+        9700305427.0,
+        9664429846.57,
+        9226219121.14,
+        8824692766.57,
+        8237229879.43
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cash_out_val": {
+      "mean": 8936876116.33,
+      "std": 1525337877.38,
+      "min": 5136881755.0,
+      "max": 10937183584.0,
+      "upper_band": 11987551871.09,
+      "lower_band": 5886200361.58,
+      "trend": [
+        null,
+        null,
+        6949860403.5,
+        7773769442.67,
+        8019050488.75,
+        8231365268.6,
+        8366242630.5,
+        8613000265.29,
+        8715661814.86,
+        8853118371.86,
+        9069632095.14,
+        9276166361.71,
+        9397896665.29,
+        9570799815.43,
+        9608960548.29,
+        9613139899.14,
+        9569490533.43,
+        9520023452.86,
+        9470348199.29,
+        9416073819.71,
+        9279894113.29,
+        9160350599.0,
+        9069083133.14,
+        9646574543.57,
+        9459656835.86,
+        9339373736.57,
+        9355369575.29,
+        9017171408.71,
+        8764689043.0,
+        8246225874.57
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "p2p_val": {
+      "mean": 9253643058.13,
+      "std": 1642229120.63,
+      "min": 5172459295.0,
+      "max": 11681087193.0,
+      "upper_band": 12538101299.4,
+      "lower_band": 5969184816.87,
+      "trend": [
+        null,
+        null,
+        6744766334.0,
+        7471314544.33,
+        7818100318.25,
+        8162205233.2,
+        8343237594.83,
+        8628360708.43,
+        8901728857.43,
+        9184399682.57,
+        9572543919.86,
+        9845078497.0,
+        10004244401.57,
+        10351771228.71,
+        10453622729.43,
+        10370883925.86,
+        10208553394.71,
+        10039236106.0,
+        10132767156.29,
+        10095338387.14,
+        9821015829.57,
+        9640617942.29,
+        9547516775.14,
+        10068767942.0,
+        9896693118.0,
+        9594630314.14,
+        9506791013.0,
+        9219715637.14,
+        8894396009.57,
+        8379454023.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "remit_in_vol": {
+      "mean": 28132.47,
+      "std": 4284.02,
+      "min": 18473.0,
+      "max": 36665.0,
+      "upper_band": 36700.51,
+      "lower_band": 19564.42,
+      "trend": [
+        null,
+        null,
+        23556.0,
+        26460.67,
+        25994.75,
+        25409.4,
+        25303.0,
+        25151.29,
+        25777.29,
+        27840.0,
+        27600.86,
+        28150.86,
+        28996.86,
+        30190.86,
+        31139.71,
+        31463.71,
+        30207.86,
+        31074.86,
+        30626.43,
+        30339.14,
+        28747.86,
+        28623.14,
+        28036.86,
+        29128.43,
+        28157.57,
+        28671.57,
+        29069.14,
+        29071.14,
+        28591.14,
+        27407.14
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "remit_out_vol": {
+      "mean": 4623.87,
+      "std": 619.77,
+      "min": 3126.0,
+      "max": 5561.0,
+      "upper_band": 5863.41,
+      "lower_band": 3384.32,
+      "trend": [
+        null,
+        null,
+        3906.0,
+        4029.33,
+        4151.25,
+        4052.4,
+        4168.33,
+        4225.29,
+        4300.43,
+        4381.29,
+        4473.57,
+        4556.29,
+        4750.14,
+        4809.57,
+        4879.0,
+        4869.57,
+        4832.43,
+        4842.71,
+        4842.57,
+        4783.14,
+        4749.57,
+        4686.86,
+        4510.29,
+        4691.14,
+        4737.0,
+        4775.86,
+        4913.43,
+        4919.71,
+        4707.14,
+        4778.14
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "bill_pay_vol": {
+      "mean": 66393.9,
+      "std": 4229.87,
+      "min": 59088.0,
+      "max": 77833.0,
+      "upper_band": 74853.65,
+      "lower_band": 57934.15,
+      "trend": [
+        null,
+        null,
+        61602.0,
+        64093.67,
+        64937.5,
+        65542.0,
+        65045.83,
+        65309.71,
+        67363.71,
+        67269.29,
+        67522.57,
+        67595.57,
+        67830.14,
+        68881.29,
+        69209.57,
+        67446.43,
+        68073.57,
+        68385.43,
+        68776.71,
+        68538.43,
+        67663.14,
+        66987.29,
+        66509.57,
+        67387.29,
+        65633.29,
+        64482.0,
+        64387.43,
+        64840.0,
+        64759.43,
+        64359.29
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "airtime_vol": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pret_xpress_vol": {
+      "mean": 76245.87,
+      "std": 3335.17,
+      "min": 69524.0,
+      "max": 82141.0,
+      "upper_band": 82916.2,
+      "lower_band": 69575.54,
+      "trend": [
+        null,
+        null,
+        74559.5,
+        75064.67,
+        74933.25,
+        75312.2,
+        75432.0,
+        76273.86,
+        76704.57,
+        77254.29,
+        77801.29,
+        78743.14,
+        78572.29,
+        78967.71,
+        79084.29,
+        78507.14,
+        77865.0,
+        77371.43,
+        76697.14,
+        76464.14,
+        75453.0,
+        74461.86,
+        74034.71,
+        74837.43,
+        74706.14,
+        74460.0,
+        75480.29,
+        76047.86,
+        76066.86,
+        75372.14
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "float_vol": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "upper_band": 1.0,
+      "lower_band": 1.0,
+      "trend": [
+        null,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [
+    {
+      "date_key": "2026-02-21",
+      "kpi": "total_volume",
+      "valeur": 2247491.0,
+      "xa_ref": 2305107.6,
+      "variation": "-2.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "total_volume",
+      "valeur": 1839266.0,
+      "xa_ref": 1948012.5,
+      "variation": "-5.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "total_volume",
+      "valeur": 2090758.0,
+      "xa_ref": 2175357.8,
+      "variation": "-3.89%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "total_volume",
+      "valeur": 2095536.0,
+      "xa_ref": 2236986.0,
+      "variation": "-6.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "total_volume",
+      "valeur": 2193328.0,
+      "xa_ref": 2240294.0,
+      "variation": "-2.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "total_volume",
+      "valeur": 2069728.0,
+      "xa_ref": 2187698.0,
+      "variation": "-5.39%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "total_volume",
+      "valeur": 2129124.0,
+      "xa_ref": 2239611.25,
+      "variation": "-4.93%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "total_volume",
+      "valeur": 2387918.0,
+      "xa_ref": 2305107.6,
+      "variation": "+3.59%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "total_volume",
+      "valeur": 1996203.0,
+      "xa_ref": 1948012.5,
+      "variation": "+2.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "total_volume",
+      "valeur": 2278726.0,
+      "xa_ref": 2175357.8,
+      "variation": "+4.75%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "total_volume",
+      "valeur": 2291049.0,
+      "xa_ref": 2236986.0,
+      "variation": "+2.42%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "total_volume",
+      "valeur": 2233497.0,
+      "xa_ref": 2240294.0,
+      "variation": "-0.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "total_volume",
+      "valeur": 2289621.0,
+      "xa_ref": 2187698.0,
+      "variation": "+4.66%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "total_volume",
+      "valeur": 2371293.0,
+      "xa_ref": 2239611.25,
+      "variation": "+5.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "total_volume",
+      "valeur": 2363840.0,
+      "xa_ref": 2305107.6,
+      "variation": "+2.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "total_volume",
+      "valeur": 2008142.0,
+      "xa_ref": 1948012.5,
+      "variation": "+3.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "total_volume",
+      "valeur": 2235542.0,
+      "xa_ref": 2175357.8,
+      "variation": "+2.77%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "total_volume",
+      "valeur": 2316359.0,
+      "xa_ref": 2236986.0,
+      "variation": "+3.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "total_volume",
+      "valeur": 2277073.0,
+      "xa_ref": 2240294.0,
+      "variation": "+1.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "total_volume",
+      "valeur": 2152249.0,
+      "xa_ref": 2187698.0,
+      "variation": "-1.62%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_volume",
+      "valeur": 2216931.0,
+      "xa_ref": 2239611.25,
+      "variation": "-1.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "total_volume",
+      "valeur": 2300923.0,
+      "xa_ref": 2305107.6,
+      "variation": "-0.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "total_volume",
+      "valeur": 2164561.0,
+      "xa_ref": 2175357.8,
+      "variation": "-0.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "total_volume",
+      "valeur": 2245000.0,
+      "xa_ref": 2236986.0,
+      "variation": "+0.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "total_volume",
+      "valeur": 2257278.0,
+      "xa_ref": 2240294.0,
+      "variation": "+0.76%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "total_volume",
+      "valeur": 2239194.0,
+      "xa_ref": 2187698.0,
+      "variation": "+2.35%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "total_volume",
+      "valeur": 2241097.0,
+      "xa_ref": 2239611.25,
+      "variation": "+0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "total_volume",
+      "valeur": 2225366.0,
+      "xa_ref": 2305107.6,
+      "variation": "-3.46%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "total_volume",
+      "valeur": 1948439.0,
+      "xa_ref": 1948012.5,
+      "variation": "+0.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "total_volume",
+      "valeur": 2107202.0,
+      "xa_ref": 2175357.8,
+      "variation": "-3.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "total_value",
+      "valeur": 31637306697.0,
+      "xa_ref": 32785088830.6,
+      "variation": "-3.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "total_value",
+      "valeur": 19754494719.0,
+      "xa_ref": 21553158282.5,
+      "variation": "-8.35%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "total_value",
+      "valeur": 35630163292.0,
+      "xa_ref": 38916524492.2,
+      "variation": "-8.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "total_value",
+      "valeur": 33895524126.0,
+      "xa_ref": 38356816093.75,
+      "variation": "-11.63%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "total_value",
+      "valeur": 35925533817.0,
+      "xa_ref": 37043742720.75,
+      "variation": "-3.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "total_value",
+      "valeur": 35400178876.0,
+      "xa_ref": 38061629691.25,
+      "variation": "-6.99%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "total_value",
+      "valeur": 40572467785.0,
+      "xa_ref": 36995276875.75,
+      "variation": "+9.67%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "total_value",
+      "valeur": 36344146702.0,
+      "xa_ref": 32785088830.6,
+      "variation": "+10.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "total_value",
+      "valeur": 24920995429.0,
+      "xa_ref": 21553158282.5,
+      "variation": "+15.63%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "total_value",
+      "valeur": 43363770983.0,
+      "xa_ref": 38916524492.2,
+      "variation": "+11.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "total_value",
+      "valeur": 40985691871.0,
+      "xa_ref": 38356816093.75,
+      "variation": "+6.85%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "total_value",
+      "valeur": 39098031697.0,
+      "xa_ref": 37043742720.75,
+      "variation": "+5.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "total_value",
+      "valeur": 42345219170.0,
+      "xa_ref": 38061629691.25,
+      "variation": "+11.25%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "total_value",
+      "valeur": 41084713764.0,
+      "xa_ref": 36995276875.75,
+      "variation": "+11.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "total_value",
+      "valeur": 35206183999.0,
+      "xa_ref": 32785088830.6,
+      "variation": "+7.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "total_value",
+      "valeur": 22361512458.0,
+      "xa_ref": 21553158282.5,
+      "variation": "+3.75%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "total_value",
+      "valeur": 40528571387.0,
+      "xa_ref": 38916524492.2,
+      "variation": "+4.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "total_value",
+      "valeur": 42529252132.0,
+      "xa_ref": 38356816093.75,
+      "variation": "+10.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "total_value",
+      "valeur": 37722219040.0,
+      "xa_ref": 37043742720.75,
+      "variation": "+1.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "total_value",
+      "valeur": 35893747480.0,
+      "xa_ref": 38061629691.25,
+      "variation": "-5.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_value",
+      "valeur": 37209853915.0,
+      "xa_ref": 36995276875.75,
+      "variation": "+0.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "total_value",
+      "valeur": 32459289994.0,
+      "xa_ref": 32785088830.6,
+      "variation": "-0.99%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "total_value",
+      "valeur": 37750433418.0,
+      "xa_ref": 38916524492.2,
+      "variation": "-3.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "total_value",
+      "valeur": 36016796246.0,
+      "xa_ref": 38356816093.75,
+      "variation": "-6.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "total_value",
+      "valeur": 35429186329.0,
+      "xa_ref": 37043742720.75,
+      "variation": "-4.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "total_value",
+      "valeur": 38607373239.0,
+      "xa_ref": 38061629691.25,
+      "variation": "+1.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "total_value",
+      "valeur": 29114072039.0,
+      "xa_ref": 36995276875.75,
+      "variation": "-21.30%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "total_value",
+      "valeur": 28278516761.0,
+      "xa_ref": 32785088830.6,
+      "variation": "-13.75%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "total_value",
+      "valeur": 19175630524.0,
+      "xa_ref": 21553158282.5,
+      "variation": "-11.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "total_value",
+      "valeur": 37309683381.0,
+      "xa_ref": 38916524492.2,
+      "variation": "-4.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "total_fees",
+      "valeur": 192106777.0,
+      "xa_ref": 198932889.0,
+      "variation": "-3.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "total_fees",
+      "valeur": 138249474.0,
+      "xa_ref": 148254874.5,
+      "variation": "-6.75%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "total_fees",
+      "valeur": 197738104.0,
+      "xa_ref": 209585333.8,
+      "variation": "-5.65%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "total_fees",
+      "valeur": 189179548.0,
+      "xa_ref": 203979684.25,
+      "variation": "-7.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "total_fees",
+      "valeur": 196531171.0,
+      "xa_ref": 203546088.75,
+      "variation": "-3.45%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "total_fees",
+      "valeur": 195208466.0,
+      "xa_ref": 206944685.0,
+      "variation": "-5.67%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "total_fees",
+      "valeur": 214616561.0,
+      "xa_ref": 205378275.5,
+      "variation": "+4.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "total_fees",
+      "valeur": 210784817.0,
+      "xa_ref": 198932889.0,
+      "variation": "+5.96%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "total_fees",
+      "valeur": 159488462.0,
+      "xa_ref": 148254874.5,
+      "variation": "+7.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "total_fees",
+      "valeur": 223196274.0,
+      "xa_ref": 209585333.8,
+      "variation": "+6.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "total_fees",
+      "valeur": 214213608.0,
+      "xa_ref": 203979684.25,
+      "variation": "+5.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "total_fees",
+      "valeur": 210216224.0,
+      "xa_ref": 203546088.75,
+      "variation": "+3.28%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "total_fees",
+      "valeur": 219022132.0,
+      "xa_ref": 206944685.0,
+      "variation": "+5.84%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "total_fees",
+      "valeur": 220762171.0,
+      "xa_ref": 205378275.5,
+      "variation": "+7.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "total_fees",
+      "valeur": 209753089.0,
+      "xa_ref": 198932889.0,
+      "variation": "+5.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "total_fees",
+      "valeur": 154471797.0,
+      "xa_ref": 148254874.5,
+      "variation": "+4.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "total_fees",
+      "valeur": 215985751.0,
+      "xa_ref": 209585333.8,
+      "variation": "+3.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "total_fees",
+      "valeur": 211154975.0,
+      "xa_ref": 203979684.25,
+      "variation": "+3.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "total_fees",
+      "valeur": 206255751.0,
+      "xa_ref": 203546088.75,
+      "variation": "+1.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "total_fees",
+      "valeur": 198784090.0,
+      "xa_ref": 206944685.0,
+      "variation": "-3.94%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_fees",
+      "valeur": 204170196.0,
+      "xa_ref": 205378275.5,
+      "variation": "-0.59%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "total_fees",
+      "valeur": 197137714.0,
+      "xa_ref": 198932889.0,
+      "variation": "-0.90%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "total_fees",
+      "valeur": 206498295.0,
+      "xa_ref": 209585333.8,
+      "variation": "-1.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "total_fees",
+      "valeur": 201370606.0,
+      "xa_ref": 203979684.25,
+      "variation": "-1.28%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "total_fees",
+      "valeur": 201181209.0,
+      "xa_ref": 203546088.75,
+      "variation": "-1.16%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "total_fees",
+      "valeur": 214764052.0,
+      "xa_ref": 206944685.0,
+      "variation": "+3.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "total_fees",
+      "valeur": 181964174.0,
+      "xa_ref": 205378275.5,
+      "variation": "-11.40%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "total_fees",
+      "valeur": 184882048.0,
+      "xa_ref": 198932889.0,
+      "variation": "-7.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "total_fees",
+      "valeur": 140809765.0,
+      "xa_ref": 148254874.5,
+      "variation": "-5.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "total_fees",
+      "valeur": 204508245.0,
+      "xa_ref": 209585333.8,
+      "variation": "-2.42%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "xa_ref": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "cash_in_vol",
+      "valeur": 540517.0,
+      "xa_ref": 539256.8,
+      "variation": "+0.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "cash_in_vol",
+      "valeur": 413033.0,
+      "xa_ref": 423757.25,
+      "variation": "-2.53%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "cash_in_vol",
+      "valeur": 498091.0,
+      "xa_ref": 510870.2,
+      "variation": "-2.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "cash_in_vol",
+      "valeur": 493395.0,
+      "xa_ref": 524878.5,
+      "variation": "-6.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "cash_in_vol",
+      "valeur": 512610.0,
+      "xa_ref": 521957.25,
+      "variation": "-1.79%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "cash_in_vol",
+      "valeur": 481070.0,
+      "xa_ref": 510136.0,
+      "variation": "-5.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "cash_in_vol",
+      "valeur": 513645.0,
+      "xa_ref": 505917.75,
+      "variation": "+1.53%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "cash_in_vol",
+      "valeur": 560174.0,
+      "xa_ref": 539256.8,
+      "variation": "+3.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cash_in_vol",
+      "valeur": 436580.0,
+      "xa_ref": 423757.25,
+      "variation": "+3.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cash_in_vol",
+      "valeur": 538607.0,
+      "xa_ref": 510870.2,
+      "variation": "+5.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cash_in_vol",
+      "valeur": 532328.0,
+      "xa_ref": 524878.5,
+      "variation": "+1.42%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cash_in_vol",
+      "valeur": 527440.0,
+      "xa_ref": 521957.25,
+      "variation": "+1.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "cash_in_vol",
+      "valeur": 534378.0,
+      "xa_ref": 510136.0,
+      "variation": "+4.75%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "cash_in_vol",
+      "valeur": 541721.0,
+      "xa_ref": 505917.75,
+      "variation": "+7.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "cash_in_vol",
+      "valeur": 547356.0,
+      "xa_ref": 539256.8,
+      "variation": "+1.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cash_in_vol",
+      "valeur": 430437.0,
+      "xa_ref": 423757.25,
+      "variation": "+1.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cash_in_vol",
+      "valeur": 524147.0,
+      "xa_ref": 510870.2,
+      "variation": "+2.60%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cash_in_vol",
+      "valeur": 549920.0,
+      "xa_ref": 524878.5,
+      "variation": "+4.77%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "cash_in_vol",
+      "valeur": 533304.0,
+      "xa_ref": 521957.25,
+      "variation": "+2.17%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cash_in_vol",
+      "valeur": 498185.0,
+      "xa_ref": 510136.0,
+      "variation": "-2.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_in_vol",
+      "valeur": 505259.0,
+      "xa_ref": 505917.75,
+      "variation": "-0.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cash_in_vol",
+      "valeur": 543474.0,
+      "xa_ref": 539256.8,
+      "variation": "+0.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cash_in_vol",
+      "valeur": 508608.0,
+      "xa_ref": 510870.2,
+      "variation": "-0.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "cash_in_vol",
+      "valeur": 523871.0,
+      "xa_ref": 524878.5,
+      "variation": "-0.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cash_in_vol",
+      "valeur": 514475.0,
+      "xa_ref": 521957.25,
+      "variation": "-1.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cash_in_vol",
+      "valeur": 526911.0,
+      "xa_ref": 510136.0,
+      "variation": "+3.29%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "cash_in_vol",
+      "valeur": 463046.0,
+      "xa_ref": 505917.75,
+      "variation": "-8.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "cash_in_vol",
+      "valeur": 504763.0,
+      "xa_ref": 539256.8,
+      "variation": "-6.40%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cash_in_vol",
+      "valeur": 414979.0,
+      "xa_ref": 423757.25,
+      "variation": "-2.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cash_in_vol",
+      "valeur": 484898.0,
+      "xa_ref": 510870.2,
+      "variation": "-5.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "cash_out_vol",
+      "valeur": 501966.0,
+      "xa_ref": 522669.0,
+      "variation": "-3.96%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "cash_out_vol",
+      "valeur": 402633.0,
+      "xa_ref": 433339.0,
+      "variation": "-7.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "cash_out_vol",
+      "valeur": 492356.0,
+      "xa_ref": 517211.6,
+      "variation": "-4.81%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "cash_out_vol",
+      "valeur": 474947.0,
+      "xa_ref": 499820.0,
+      "variation": "-4.98%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "cash_out_vol",
+      "valeur": 495706.0,
+      "xa_ref": 514959.0,
+      "variation": "-3.74%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "cash_out_vol",
+      "valeur": 487418.0,
+      "xa_ref": 519776.75,
+      "variation": "-6.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "cash_out_vol",
+      "valeur": 522113.0,
+      "xa_ref": 517108.75,
+      "variation": "+0.97%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "cash_out_vol",
+      "valeur": 527697.0,
+      "xa_ref": 522669.0,
+      "variation": "+0.96%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cash_out_vol",
+      "valeur": 450673.0,
+      "xa_ref": 433339.0,
+      "variation": "+4.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cash_out_vol",
+      "valeur": 526385.0,
+      "xa_ref": 517211.6,
+      "variation": "+1.77%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cash_out_vol",
+      "valeur": 512175.0,
+      "xa_ref": 499820.0,
+      "variation": "+2.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cash_out_vol",
+      "valeur": 515118.0,
+      "xa_ref": 514959.0,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "cash_out_vol",
+      "valeur": 524554.0,
+      "xa_ref": 519776.75,
+      "variation": "+0.92%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "cash_out_vol",
+      "valeur": 533107.0,
+      "xa_ref": 517108.75,
+      "variation": "+3.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "cash_out_vol",
+      "valeur": 539117.0,
+      "xa_ref": 522669.0,
+      "variation": "+3.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cash_out_vol",
+      "valeur": 451023.0,
+      "xa_ref": 433339.0,
+      "variation": "+4.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cash_out_vol",
+      "valeur": 525053.0,
+      "xa_ref": 517211.6,
+      "variation": "+1.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cash_out_vol",
+      "valeur": 506858.0,
+      "xa_ref": 499820.0,
+      "variation": "+1.41%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "cash_out_vol",
+      "valeur": 521564.0,
+      "xa_ref": 514959.0,
+      "variation": "+1.28%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cash_out_vol",
+      "valeur": 503875.0,
+      "xa_ref": 519776.75,
+      "variation": "-3.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_out_vol",
+      "valeur": 513345.0,
+      "xa_ref": 517108.75,
+      "variation": "-0.73%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cash_out_vol",
+      "valeur": 525098.0,
+      "xa_ref": 522669.0,
+      "variation": "+0.46%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cash_out_vol",
+      "valeur": 520811.0,
+      "xa_ref": 517211.6,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "cash_out_vol",
+      "valeur": 505300.0,
+      "xa_ref": 499820.0,
+      "variation": "+1.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cash_out_vol",
+      "valeur": 527448.0,
+      "xa_ref": 514959.0,
+      "variation": "+2.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cash_out_vol",
+      "valeur": 563260.0,
+      "xa_ref": 519776.75,
+      "variation": "+8.37%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "cash_out_vol",
+      "valeur": 499870.0,
+      "xa_ref": 517108.75,
+      "variation": "-3.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "cash_out_vol",
+      "valeur": 519467.0,
+      "xa_ref": 522669.0,
+      "variation": "-0.61%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cash_out_vol",
+      "valeur": 429027.0,
+      "xa_ref": 433339.0,
+      "variation": "-1.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cash_out_vol",
+      "valeur": 521453.0,
+      "xa_ref": 517211.6,
+      "variation": "+0.82%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "p2p_vol",
+      "valeur": 436379.0,
+      "xa_ref": 455650.2,
+      "variation": "-4.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "p2p_vol",
+      "valeur": 364141.0,
+      "xa_ref": 380840.25,
+      "variation": "-4.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "p2p_vol",
+      "valeur": 408097.0,
+      "xa_ref": 420433.8,
+      "variation": "-2.93%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "p2p_vol",
+      "valeur": 413796.0,
+      "xa_ref": 431442.5,
+      "variation": "-4.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "p2p_vol",
+      "valeur": 440043.0,
+      "xa_ref": 437314.0,
+      "variation": "+0.62%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "p2p_vol",
+      "valeur": 426397.0,
+      "xa_ref": 448613.75,
+      "variation": "-4.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "p2p_vol",
+      "valeur": 478012.0,
+      "xa_ref": 455119.25,
+      "variation": "+5.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "p2p_vol",
+      "valeur": 504934.0,
+      "xa_ref": 455650.2,
+      "variation": "+10.82%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "p2p_vol",
+      "valeur": 393854.0,
+      "xa_ref": 380840.25,
+      "variation": "+3.42%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "p2p_vol",
+      "valeur": 435294.0,
+      "xa_ref": 420433.8,
+      "variation": "+3.53%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "p2p_vol",
+      "valeur": 437043.0,
+      "xa_ref": 431442.5,
+      "variation": "+1.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "p2p_vol",
+      "valeur": 431814.0,
+      "xa_ref": 437314.0,
+      "variation": "-1.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "p2p_vol",
+      "valeur": 463137.0,
+      "xa_ref": 448613.75,
+      "variation": "+3.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "p2p_vol",
+      "valeur": 467693.0,
+      "xa_ref": 455119.25,
+      "variation": "+2.76%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "p2p_vol",
+      "valeur": 459787.0,
+      "xa_ref": 455650.2,
+      "variation": "+0.91%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "p2p_vol",
+      "valeur": 389506.0,
+      "xa_ref": 380840.25,
+      "variation": "+2.28%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "p2p_vol",
+      "valeur": 424011.0,
+      "xa_ref": 420433.8,
+      "variation": "+0.85%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "p2p_vol",
+      "valeur": 448961.0,
+      "xa_ref": 431442.5,
+      "variation": "+4.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "p2p_vol",
+      "valeur": 435376.0,
+      "xa_ref": 437314.0,
+      "variation": "-0.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "p2p_vol",
+      "valeur": 425101.0,
+      "xa_ref": 448613.75,
+      "variation": "-5.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "p2p_vol",
+      "valeur": 436670.0,
+      "xa_ref": 455119.25,
+      "variation": "-4.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "p2p_vol",
+      "valeur": 441100.0,
+      "xa_ref": 455650.2,
+      "variation": "-3.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "p2p_vol",
+      "valeur": 415479.0,
+      "xa_ref": 420433.8,
+      "variation": "-1.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "p2p_vol",
+      "valeur": 425970.0,
+      "xa_ref": 431442.5,
+      "variation": "-1.27%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "p2p_vol",
+      "valeur": 442023.0,
+      "xa_ref": 437314.0,
+      "variation": "+1.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "p2p_vol",
+      "valeur": 479820.0,
+      "xa_ref": 448613.75,
+      "variation": "+6.96%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "p2p_vol",
+      "valeur": 438102.0,
+      "xa_ref": 455119.25,
+      "variation": "-3.74%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "p2p_vol",
+      "valeur": 436051.0,
+      "xa_ref": 455650.2,
+      "variation": "-4.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "p2p_vol",
+      "valeur": 375860.0,
+      "xa_ref": 380840.25,
+      "variation": "-1.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "p2p_vol",
+      "valeur": 419288.0,
+      "xa_ref": 420433.8,
+      "variation": "-0.27%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "cash_in_val",
+      "valeur": 8735111769.0,
+      "xa_ref": 8674073706.8,
+      "variation": "+0.70%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "cash_in_val",
+      "valeur": 5079242305.0,
+      "xa_ref": 5277922073.75,
+      "variation": "-3.76%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "cash_in_val",
+      "valeur": 9943625731.0,
+      "xa_ref": 10673438677.4,
+      "variation": "-6.84%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "cash_in_val",
+      "valeur": 9396939135.0,
+      "xa_ref": 10247530698.25,
+      "variation": "-8.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "cash_in_val",
+      "valeur": 9855681806.0,
+      "xa_ref": 10028265669.0,
+      "variation": "-1.72%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "cash_in_val",
+      "valeur": 9303248002.0,
+      "xa_ref": 10008472008.25,
+      "variation": "-7.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "cash_in_val",
+      "valeur": 10489702112.0,
+      "xa_ref": 9467980726.75,
+      "variation": "+10.79%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "cash_in_val",
+      "valeur": 9506725002.0,
+      "xa_ref": 8674073706.8,
+      "variation": "+9.60%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cash_in_val",
+      "valeur": 5909149662.0,
+      "xa_ref": 5277922073.75,
+      "variation": "+11.96%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cash_in_val",
+      "valeur": 11684530319.0,
+      "xa_ref": 10673438677.4,
+      "variation": "+9.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cash_in_val",
+      "valeur": 10930711988.0,
+      "xa_ref": 10247530698.25,
+      "variation": "+6.67%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cash_in_val",
+      "valeur": 10622478983.0,
+      "xa_ref": 10028265669.0,
+      "variation": "+5.93%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "cash_in_val",
+      "valeur": 11178434467.0,
+      "xa_ref": 10008472008.25,
+      "variation": "+11.69%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "cash_in_val",
+      "valeur": 10817968477.0,
+      "xa_ref": 9467980726.75,
+      "variation": "+14.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "cash_in_val",
+      "valeur": 9217601537.0,
+      "xa_ref": 8674073706.8,
+      "variation": "+6.27%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cash_in_val",
+      "valeur": 5515032160.0,
+      "xa_ref": 5277922073.75,
+      "variation": "+4.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cash_in_val",
+      "valeur": 11098284487.0,
+      "xa_ref": 10673438677.4,
+      "variation": "+3.98%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cash_in_val",
+      "valeur": 11075537399.0,
+      "xa_ref": 10247530698.25,
+      "variation": "+8.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "cash_in_val",
+      "valeur": 10172717561.0,
+      "xa_ref": 10028265669.0,
+      "variation": "+1.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cash_in_val",
+      "valeur": 9630617066.0,
+      "xa_ref": 10008472008.25,
+      "variation": "-3.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_in_val",
+      "valeur": 10001110330.0,
+      "xa_ref": 9467980726.75,
+      "variation": "+5.63%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cash_in_val",
+      "valeur": 8720504378.0,
+      "xa_ref": 8674073706.8,
+      "variation": "+0.54%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cash_in_val",
+      "valeur": 10328070057.0,
+      "xa_ref": 10673438677.4,
+      "variation": "-3.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "cash_in_val",
+      "valeur": 9586934271.0,
+      "xa_ref": 10247530698.25,
+      "variation": "-6.45%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cash_in_val",
+      "valeur": 9462184326.0,
+      "xa_ref": 10028265669.0,
+      "variation": "-5.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cash_in_val",
+      "valeur": 9921588498.0,
+      "xa_ref": 10008472008.25,
+      "variation": "-0.87%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "cash_in_val",
+      "valeur": 6563141988.0,
+      "xa_ref": 9467980726.75,
+      "variation": "-30.68%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "cash_in_val",
+      "valeur": 7190425848.0,
+      "xa_ref": 8674073706.8,
+      "variation": "-17.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cash_in_val",
+      "valeur": 4608264168.0,
+      "xa_ref": 5277922073.75,
+      "variation": "-12.69%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cash_in_val",
+      "valeur": 10312682793.0,
+      "xa_ref": 10673438677.4,
+      "variation": "-3.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "cash_out_val",
+      "valeur": 8657109892.0,
+      "xa_ref": 8792092160.8,
+      "variation": "-1.54%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "cash_out_val",
+      "valeur": 5242610915.0,
+      "xa_ref": 5620890184.5,
+      "variation": "-6.73%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "cash_out_val",
+      "valeur": 9421587521.0,
+      "xa_ref": 10166356959.6,
+      "variation": "-7.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "cash_out_val",
+      "valeur": 8754893627.0,
+      "xa_ref": 9522730976.0,
+      "variation": "-8.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "cash_out_val",
+      "valeur": 9080624388.0,
+      "xa_ref": 9394275445.0,
+      "variation": "-3.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "cash_out_val",
+      "valeur": 9040629440.0,
+      "xa_ref": 9563515301.0,
+      "variation": "-5.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "cash_out_val",
+      "valeur": 10093546074.0,
+      "xa_ref": 9227097565.5,
+      "variation": "+9.39%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "cash_out_val",
+      "valeur": 9375740739.0,
+      "xa_ref": 8792092160.8,
+      "variation": "+6.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cash_out_val",
+      "valeur": 6204806814.0,
+      "xa_ref": 5620890184.5,
+      "variation": "+10.39%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cash_out_val",
+      "valeur": 10937183584.0,
+      "xa_ref": 10166356959.6,
+      "variation": "+7.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cash_out_val",
+      "valeur": 10200633493.0,
+      "xa_ref": 9522730976.0,
+      "variation": "+7.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cash_out_val",
+      "valeur": 9932736513.0,
+      "xa_ref": 9394275445.0,
+      "variation": "+5.73%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "cash_out_val",
+      "valeur": 10250951491.0,
+      "xa_ref": 9563515301.0,
+      "variation": "+7.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "cash_out_val",
+      "valeur": 10360671204.0,
+      "xa_ref": 9227097565.5,
+      "variation": "+12.29%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "cash_out_val",
+      "valeur": 9404996195.0,
+      "xa_ref": 8792092160.8,
+      "variation": "+6.97%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cash_out_val",
+      "valeur": 5899261254.0,
+      "xa_ref": 5620890184.5,
+      "variation": "+4.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cash_out_val",
+      "valeur": 10590914020.0,
+      "xa_ref": 10166356959.6,
+      "variation": "+4.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cash_out_val",
+      "valeur": 9852906718.0,
+      "xa_ref": 9522730976.0,
+      "variation": "+3.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "cash_out_val",
+      "valeur": 9552815856.0,
+      "xa_ref": 9394275445.0,
+      "variation": "+1.69%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cash_out_val",
+      "valeur": 9297693546.0,
+      "xa_ref": 9563515301.0,
+      "variation": "-2.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_out_val",
+      "valeur": 9523866604.0,
+      "xa_ref": 9227097565.5,
+      "variation": "+3.22%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cash_out_val",
+      "valeur": 8766123934.0,
+      "xa_ref": 8792092160.8,
+      "variation": "-0.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cash_out_val",
+      "valeur": 9941701127.0,
+      "xa_ref": 10166356959.6,
+      "variation": "-2.21%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "cash_out_val",
+      "valeur": 9282490066.0,
+      "xa_ref": 9522730976.0,
+      "variation": "-2.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cash_out_val",
+      "valeur": 9010925023.0,
+      "xa_ref": 9394275445.0,
+      "variation": "-4.08%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cash_out_val",
+      "valeur": 9664786727.0,
+      "xa_ref": 9563515301.0,
+      "variation": "+1.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "cash_out_val",
+      "valeur": 6930306380.0,
+      "xa_ref": 9227097565.5,
+      "variation": "-24.89%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "cash_out_val",
+      "valeur": 7756490044.0,
+      "xa_ref": 8792092160.8,
+      "variation": "-11.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cash_out_val",
+      "valeur": 5136881755.0,
+      "xa_ref": 5620890184.5,
+      "variation": "-8.61%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cash_out_val",
+      "valeur": 9940398546.0,
+      "xa_ref": 10166356959.6,
+      "variation": "-2.22%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "p2p_val",
+      "valeur": 8094355953.0,
+      "xa_ref": 8764028162.4,
+      "variation": "-7.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "p2p_val",
+      "valeur": 5395176715.0,
+      "xa_ref": 6044766818.5,
+      "variation": "-10.75%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "p2p_val",
+      "valeur": 8924410965.0,
+      "xa_ref": 10005239771.6,
+      "variation": "-10.80%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "p2p_val",
+      "valeur": 8858457640.0,
+      "xa_ref": 10074312547.25,
+      "variation": "-12.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "p2p_val",
+      "valeur": 9538624893.0,
+      "xa_ref": 9972168341.0,
+      "variation": "-4.35%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "p2p_val",
+      "valeur": 9248399403.0,
+      "xa_ref": 10116556404.75,
+      "variation": "-8.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "p2p_val",
+      "valeur": 10339099390.0,
+      "xa_ref": 9732933907.0,
+      "variation": "+6.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "p2p_val",
+      "valeur": 10007932996.0,
+      "xa_ref": 8764028162.4,
+      "variation": "+14.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "p2p_val",
+      "valeur": 7373872491.0,
+      "xa_ref": 6044766818.5,
+      "variation": "+21.99%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "p2p_val",
+      "valeur": 11641420626.0,
+      "xa_ref": 10005239771.6,
+      "variation": "+16.35%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "p2p_val",
+      "valeur": 10766199680.0,
+      "xa_ref": 10074312547.25,
+      "variation": "+6.87%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "p2p_val",
+      "valeur": 10652786225.0,
+      "xa_ref": 9972168341.0,
+      "variation": "+6.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "p2p_val",
+      "valeur": 11681087193.0,
+      "xa_ref": 10116556404.75,
+      "variation": "+15.47%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "p2p_val",
+      "valeur": 11052059895.0,
+      "xa_ref": 9732933907.0,
+      "variation": "+13.55%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "p2p_val",
+      "valeur": 9428761371.0,
+      "xa_ref": 8764028162.4,
+      "variation": "+7.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "p2p_val",
+      "valeur": 6237558773.0,
+      "xa_ref": 6044766818.5,
+      "variation": "+3.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "p2p_val",
+      "valeur": 10456199605.0,
+      "xa_ref": 10005239771.6,
+      "variation": "+4.51%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "p2p_val",
+      "valeur": 11420917032.0,
+      "xa_ref": 10074312547.25,
+      "variation": "+13.37%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "p2p_val",
+      "valeur": 10390784841.0,
+      "xa_ref": 9972168341.0,
+      "variation": "+4.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "p2p_val",
+      "valeur": 9760829290.0,
+      "xa_ref": 10116556404.75,
+      "variation": "-3.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "p2p_val",
+      "valeur": 9789274684.0,
+      "xa_ref": 9732933907.0,
+      "variation": "+0.58%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "p2p_val",
+      "valeur": 8777053201.0,
+      "xa_ref": 8764028162.4,
+      "variation": "+0.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "p2p_val",
+      "valeur": 9886316941.0,
+      "xa_ref": 10005239771.6,
+      "variation": "-1.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "p2p_val",
+      "valeur": 9251675837.0,
+      "xa_ref": 10074312547.25,
+      "variation": "-8.17%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "p2p_val",
+      "valeur": 9306477405.0,
+      "xa_ref": 9972168341.0,
+      "variation": "-6.68%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "p2p_val",
+      "valeur": 9775909733.0,
+      "xa_ref": 10116556404.75,
+      "variation": "-3.37%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "p2p_val",
+      "valeur": 7751301659.0,
+      "xa_ref": 9732933907.0,
+      "variation": "-20.36%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "p2p_val",
+      "valeur": 7512037291.0,
+      "xa_ref": 8764028162.4,
+      "variation": "-14.29%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "p2p_val",
+      "valeur": 5172459295.0,
+      "xa_ref": 6044766818.5,
+      "variation": "-14.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "p2p_val",
+      "valeur": 9117850721.0,
+      "xa_ref": 10005239771.6,
+      "variation": "-8.87%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "remit_in_vol",
+      "valeur": 28639.0,
+      "xa_ref": 30956.8,
+      "variation": "-7.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "remit_in_vol",
+      "valeur": 18473.0,
+      "xa_ref": 24600.75,
+      "variation": "-24.91%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "remit_in_vol",
+      "valeur": 32270.0,
+      "xa_ref": 31566.6,
+      "variation": "+2.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "remit_in_vol",
+      "valeur": 24597.0,
+      "xa_ref": 27055.25,
+      "variation": "-9.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "remit_in_vol",
+      "valeur": 23068.0,
+      "xa_ref": 26985.75,
+      "variation": "-14.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "remit_in_vol",
+      "valeur": 24771.0,
+      "xa_ref": 27413.0,
+      "variation": "-9.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "remit_in_vol",
+      "valeur": 24241.0,
+      "xa_ref": 26784.5,
+      "variation": "-9.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "remit_in_vol",
+      "valeur": 33021.0,
+      "xa_ref": 30956.8,
+      "variation": "+6.67%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "remit_in_vol",
+      "valeur": 32912.0,
+      "xa_ref": 24600.75,
+      "variation": "+33.78%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "remit_in_vol",
+      "valeur": 30596.0,
+      "xa_ref": 31566.6,
+      "variation": "-3.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "remit_in_vol",
+      "valeur": 28447.0,
+      "xa_ref": 27055.25,
+      "variation": "+5.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "remit_in_vol",
+      "valeur": 28990.0,
+      "xa_ref": 26985.75,
+      "variation": "+7.43%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "remit_in_vol",
+      "valeur": 33129.0,
+      "xa_ref": 27413.0,
+      "variation": "+20.85%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "remit_in_vol",
+      "valeur": 30883.0,
+      "xa_ref": 26784.5,
+      "variation": "+15.30%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "remit_in_vol",
+      "valeur": 35289.0,
+      "xa_ref": 30956.8,
+      "variation": "+13.99%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "remit_in_vol",
+      "valeur": 24121.0,
+      "xa_ref": 24600.75,
+      "variation": "-1.95%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "remit_in_vol",
+      "valeur": 36665.0,
+      "xa_ref": 31566.6,
+      "variation": "+16.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "remit_in_vol",
+      "valeur": 25308.0,
+      "xa_ref": 27055.25,
+      "variation": "-6.46%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "remit_in_vol",
+      "valeur": 26979.0,
+      "xa_ref": 26985.75,
+      "variation": "-0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "remit_in_vol",
+      "valeur": 21990.0,
+      "xa_ref": 27413.0,
+      "variation": "-19.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "remit_in_vol",
+      "valeur": 30010.0,
+      "xa_ref": 26784.5,
+      "variation": "+12.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "remit_in_vol",
+      "valeur": 31185.0,
+      "xa_ref": 30956.8,
+      "variation": "+0.74%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "remit_in_vol",
+      "valeur": 31762.0,
+      "xa_ref": 31566.6,
+      "variation": "+0.62%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "remit_in_vol",
+      "valeur": 29869.0,
+      "xa_ref": 27055.25,
+      "variation": "+10.40%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "remit_in_vol",
+      "valeur": 28906.0,
+      "xa_ref": 26985.75,
+      "variation": "+7.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "remit_in_vol",
+      "valeur": 29762.0,
+      "xa_ref": 27413.0,
+      "variation": "+8.57%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "remit_in_vol",
+      "valeur": 22004.0,
+      "xa_ref": 26784.5,
+      "variation": "-17.85%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "remit_in_vol",
+      "valeur": 26650.0,
+      "xa_ref": 30956.8,
+      "variation": "-13.91%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "remit_in_vol",
+      "valeur": 22897.0,
+      "xa_ref": 24600.75,
+      "variation": "-6.93%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "remit_in_vol",
+      "valeur": 26540.0,
+      "xa_ref": 31566.6,
+      "variation": "-15.92%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "remit_out_vol",
+      "valeur": 4152.0,
+      "xa_ref": 3988.8,
+      "variation": "+4.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "remit_out_vol",
+      "valeur": 3660.0,
+      "xa_ref": 3931.25,
+      "variation": "-6.90%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "remit_out_vol",
+      "valeur": 4276.0,
+      "xa_ref": 4955.8,
+      "variation": "-13.72%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "remit_out_vol",
+      "valeur": 4517.0,
+      "xa_ref": 5005.75,
+      "variation": "-9.76%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "remit_out_vol",
+      "valeur": 3657.0,
+      "xa_ref": 4659.0,
+      "variation": "-21.51%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "remit_out_vol",
+      "valeur": 4748.0,
+      "xa_ref": 5100.5,
+      "variation": "-6.91%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "remit_out_vol",
+      "valeur": 4567.0,
+      "xa_ref": 4801.75,
+      "variation": "-4.89%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "remit_out_vol",
+      "valeur": 4678.0,
+      "xa_ref": 3988.8,
+      "variation": "+17.28%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "remit_out_vol",
+      "valeur": 4226.0,
+      "xa_ref": 3931.25,
+      "variation": "+7.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "remit_out_vol",
+      "valeur": 4922.0,
+      "xa_ref": 4955.8,
+      "variation": "-0.68%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "remit_out_vol",
+      "valeur": 5096.0,
+      "xa_ref": 5005.75,
+      "variation": "+1.80%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "remit_out_vol",
+      "valeur": 5014.0,
+      "xa_ref": 4659.0,
+      "variation": "+7.62%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "remit_out_vol",
+      "valeur": 5164.0,
+      "xa_ref": 5100.5,
+      "variation": "+1.24%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "remit_out_vol",
+      "valeur": 5053.0,
+      "xa_ref": 4801.75,
+      "variation": "+5.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "remit_out_vol",
+      "valeur": 4612.0,
+      "xa_ref": 3988.8,
+      "variation": "+15.62%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "remit_out_vol",
+      "valeur": 3966.0,
+      "xa_ref": 3931.25,
+      "variation": "+0.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "remit_out_vol",
+      "valeur": 4994.0,
+      "xa_ref": 4955.8,
+      "variation": "+0.77%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "remit_out_vol",
+      "valeur": 5095.0,
+      "xa_ref": 5005.75,
+      "variation": "+1.78%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "remit_out_vol",
+      "valeur": 4598.0,
+      "xa_ref": 4659.0,
+      "variation": "-1.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "remit_out_vol",
+      "valeur": 4929.0,
+      "xa_ref": 5100.5,
+      "variation": "-3.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "remit_out_vol",
+      "valeur": 4614.0,
+      "xa_ref": 4801.75,
+      "variation": "-3.91%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "remit_out_vol",
+      "valeur": 3376.0,
+      "xa_ref": 3988.8,
+      "variation": "-15.36%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "remit_out_vol",
+      "valeur": 5232.0,
+      "xa_ref": 4955.8,
+      "variation": "+5.57%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "remit_out_vol",
+      "valeur": 5315.0,
+      "xa_ref": 5005.75,
+      "variation": "+6.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "remit_out_vol",
+      "valeur": 5367.0,
+      "xa_ref": 4659.0,
+      "variation": "+15.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "remit_out_vol",
+      "valeur": 5561.0,
+      "xa_ref": 5100.5,
+      "variation": "+9.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "remit_out_vol",
+      "valeur": 4973.0,
+      "xa_ref": 4801.75,
+      "variation": "+3.57%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "remit_out_vol",
+      "valeur": 3126.0,
+      "xa_ref": 3988.8,
+      "variation": "-21.63%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "remit_out_vol",
+      "valeur": 3873.0,
+      "xa_ref": 3931.25,
+      "variation": "-1.48%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "remit_out_vol",
+      "valeur": 5355.0,
+      "xa_ref": 4955.8,
+      "variation": "+8.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "bill_pay_vol",
+      "valeur": 63455.0,
+      "xa_ref": 66564.4,
+      "variation": "-4.67%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "bill_pay_vol",
+      "valeur": 59749.0,
+      "xa_ref": 60415.25,
+      "variation": "-1.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "bill_pay_vol",
+      "valeur": 69077.0,
+      "xa_ref": 70238.2,
+      "variation": "-1.65%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "bill_pay_vol",
+      "valeur": 67469.0,
+      "xa_ref": 66730.75,
+      "variation": "+1.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "bill_pay_vol",
+      "valeur": 67960.0,
+      "xa_ref": 67039.0,
+      "variation": "+1.37%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "bill_pay_vol",
+      "valeur": 62565.0,
+      "xa_ref": 65889.0,
+      "variation": "-5.04%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "bill_pay_vol",
+      "valeur": 66893.0,
+      "xa_ref": 66877.0,
+      "variation": "+0.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "bill_pay_vol",
+      "valeur": 77833.0,
+      "xa_ref": 66564.4,
+      "variation": "+16.93%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "bill_pay_vol",
+      "valeur": 59088.0,
+      "xa_ref": 60415.25,
+      "variation": "-2.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "bill_pay_vol",
+      "valeur": 70850.0,
+      "xa_ref": 70238.2,
+      "variation": "+0.87%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "bill_pay_vol",
+      "valeur": 67980.0,
+      "xa_ref": 66730.75,
+      "variation": "+1.87%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "bill_pay_vol",
+      "valeur": 69602.0,
+      "xa_ref": 67039.0,
+      "variation": "+3.82%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "bill_pay_vol",
+      "valeur": 69923.0,
+      "xa_ref": 65889.0,
+      "variation": "+6.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "bill_pay_vol",
+      "valeur": 69191.0,
+      "xa_ref": 66877.0,
+      "variation": "+3.46%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "bill_pay_vol",
+      "valeur": 65491.0,
+      "xa_ref": 66564.4,
+      "variation": "-1.61%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "bill_pay_vol",
+      "valeur": 63478.0,
+      "xa_ref": 60415.25,
+      "variation": "+5.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "bill_pay_vol",
+      "valeur": 73033.0,
+      "xa_ref": 70238.2,
+      "variation": "+3.98%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "bill_pay_vol",
+      "valeur": 70719.0,
+      "xa_ref": 66730.75,
+      "variation": "+5.98%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "bill_pay_vol",
+      "valeur": 67934.0,
+      "xa_ref": 67039.0,
+      "variation": "+1.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "bill_pay_vol",
+      "valeur": 63796.0,
+      "xa_ref": 65889.0,
+      "variation": "-3.18%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "bill_pay_vol",
+      "valeur": 64460.0,
+      "xa_ref": 66877.0,
+      "variation": "-3.61%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "bill_pay_vol",
+      "valeur": 62147.0,
+      "xa_ref": 66564.4,
+      "variation": "-6.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "bill_pay_vol",
+      "valeur": 69622.0,
+      "xa_ref": 70238.2,
+      "variation": "-0.88%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "bill_pay_vol",
+      "valeur": 60755.0,
+      "xa_ref": 66730.75,
+      "variation": "-8.96%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "bill_pay_vol",
+      "valeur": 62660.0,
+      "xa_ref": 67039.0,
+      "variation": "-6.53%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "bill_pay_vol",
+      "valeur": 67272.0,
+      "xa_ref": 65889.0,
+      "variation": "+2.10%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "bill_pay_vol",
+      "valeur": 66964.0,
+      "xa_ref": 66877.0,
+      "variation": "+0.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "bill_pay_vol",
+      "valeur": 63896.0,
+      "xa_ref": 66564.4,
+      "variation": "-4.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "bill_pay_vol",
+      "valeur": 59346.0,
+      "xa_ref": 60415.25,
+      "variation": "-1.77%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "bill_pay_vol",
+      "valeur": 68609.0,
+      "xa_ref": 70238.2,
+      "variation": "-2.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "pret_xpress_vol",
+      "valeur": 78948.0,
+      "xa_ref": 77820.6,
+      "variation": "+1.45%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "pret_xpress_vol",
+      "valeur": 70171.0,
+      "xa_ref": 70946.0,
+      "variation": "-1.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76075.0,
+      "xa_ref": 76733.8,
+      "variation": "-0.86%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74539.0,
+      "xa_ref": 76903.25,
+      "variation": "-3.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76828.0,
+      "xa_ref": 75287.5,
+      "variation": "+2.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76031.0,
+      "xa_ref": 76923.5,
+      "variation": "-1.16%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "pret_xpress_vol",
+      "valeur": 81325.0,
+      "xa_ref": 78590.75,
+      "variation": "+3.48%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "pret_xpress_vol",
+      "valeur": 81963.0,
+      "xa_ref": 77820.6,
+      "variation": "+5.32%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74019.0,
+      "xa_ref": 70946.0,
+      "variation": "+4.33%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "pret_xpress_vol",
+      "valeur": 79904.0,
+      "xa_ref": 76733.8,
+      "variation": "+4.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "pret_xpress_vol",
+      "valeur": 81132.0,
+      "xa_ref": 76903.25,
+      "variation": "+5.50%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75632.0,
+      "xa_ref": 75287.5,
+      "variation": "+0.46%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "pret_xpress_vol",
+      "valeur": 78799.0,
+      "xa_ref": 76923.5,
+      "variation": "+2.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "pret_xpress_vol",
+      "valeur": 82141.0,
+      "xa_ref": 78590.75,
+      "variation": "+4.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "pret_xpress_vol",
+      "valeur": 77923.0,
+      "xa_ref": 77820.6,
+      "variation": "+0.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "pret_xpress_vol",
+      "valeur": 69524.0,
+      "xa_ref": 70946.0,
+      "variation": "-2.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76449.0,
+      "xa_ref": 76733.8,
+      "variation": "-0.37%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76412.0,
+      "xa_ref": 76903.25,
+      "variation": "-0.64%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74001.0,
+      "xa_ref": 75287.5,
+      "variation": "-1.71%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "pret_xpress_vol",
+      "valeur": 71721.0,
+      "xa_ref": 76923.5,
+      "variation": "-6.76%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75203.0,
+      "xa_ref": 78590.75,
+      "variation": "-4.31%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74933.0,
+      "xa_ref": 77820.6,
+      "variation": "-3.71%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75143.0,
+      "xa_ref": 76733.8,
+      "variation": "-2.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75530.0,
+      "xa_ref": 76903.25,
+      "variation": "-1.79%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74689.0,
+      "xa_ref": 75287.5,
+      "variation": "-0.79%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "pret_xpress_vol",
+      "valeur": 81143.0,
+      "xa_ref": 76923.5,
+      "variation": "+5.49%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75694.0,
+      "xa_ref": 78590.75,
+      "variation": "-3.69%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75336.0,
+      "xa_ref": 77820.6,
+      "variation": "-3.19%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "pret_xpress_vol",
+      "valeur": 70070.0,
+      "xa_ref": 70946.0,
+      "variation": "-1.23%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76098.0,
+      "xa_ref": 76733.8,
+      "variation": "-0.83%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "xa_ref": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    }
+  ],
+  "trend_detail": [
+    {
+      "date_key": "2026-02-21",
+      "kpi": "total_volume",
+      "valeur": 2247491.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "total_volume",
+      "valeur": 1839266.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "total_volume",
+      "valeur": 2090758.0,
+      "ecart_mm7": "+2.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "total_volume",
+      "valeur": 2095536.0,
+      "ecart_mm7": "+1.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "total_volume",
+      "valeur": 2193328.0,
+      "ecart_mm7": "+6.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "total_volume",
+      "valeur": 2069728.0,
+      "ecart_mm7": "-1.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "total_volume",
+      "valeur": 2129124.0,
+      "ecart_mm7": "+1.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "total_volume",
+      "valeur": 2387918.0,
+      "ecart_mm7": "+14.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "total_volume",
+      "valeur": 1996203.0,
+      "ecart_mm7": "-5.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "total_volume",
+      "valeur": 2278726.0,
+      "ecart_mm7": "+6.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "total_volume",
+      "valeur": 2291049.0,
+      "ecart_mm7": "+5.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "total_volume",
+      "valeur": 2233497.0,
+      "ecart_mm7": "+1.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "total_volume",
+      "valeur": 2289621.0,
+      "ecart_mm7": "+4.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "total_volume",
+      "valeur": 2371293.0,
+      "ecart_mm7": "+6.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "total_volume",
+      "valeur": 2363840.0,
+      "ecart_mm7": "+4.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "total_volume",
+      "valeur": 2008142.0,
+      "ecart_mm7": "-11.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "total_volume",
+      "valeur": 2235542.0,
+      "ecart_mm7": "-1.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "total_volume",
+      "valeur": 2316359.0,
+      "ecart_mm7": "+2.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "total_volume",
+      "valeur": 2277073.0,
+      "ecart_mm7": "+0.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "total_volume",
+      "valeur": 2152249.0,
+      "ecart_mm7": "-5.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_volume",
+      "valeur": 2216931.0,
+      "ecart_mm7": "-1.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "total_volume",
+      "valeur": 2300923.0,
+      "ecart_mm7": "+3.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "total_volume",
+      "valeur": 2164561.0,
+      "ecart_mm7": "-2.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "total_volume",
+      "valeur": 2245000.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "total_volume",
+      "valeur": 2257278.0,
+      "ecart_mm7": "+0.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "total_volume",
+      "valeur": 2239194.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "total_volume",
+      "valeur": 2241097.0,
+      "ecart_mm7": "+0.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "total_volume",
+      "valeur": 2225366.0,
+      "ecart_mm7": "-0.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "total_volume",
+      "valeur": 1948439.0,
+      "ecart_mm7": "-13.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "total_volume",
+      "valeur": 2107202.0,
+      "ecart_mm7": "-3.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "total_value",
+      "valeur": 31637306697.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "total_value",
+      "valeur": 19754494719.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "total_value",
+      "valeur": 35630163292.0,
+      "ecart_mm7": "+38.7%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "total_value",
+      "valeur": 33895524126.0,
+      "ecart_mm7": "+16.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "total_value",
+      "valeur": 35925533817.0,
+      "ecart_mm7": "+18.8%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "total_value",
+      "valeur": 35400178876.0,
+      "ecart_mm7": "+12.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "total_value",
+      "valeur": 40572467785.0,
+      "ecart_mm7": "+26.6%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "total_value",
+      "valeur": 36344146702.0,
+      "ecart_mm7": "+9.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "total_value",
+      "valeur": 24920995429.0,
+      "ecart_mm7": "-26.6%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "total_value",
+      "valeur": 43363770983.0,
+      "ecart_mm7": "+25.1%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "total_value",
+      "valeur": 40985691871.0,
+      "ecart_mm7": "+14.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "total_value",
+      "valeur": 39098031697.0,
+      "ecart_mm7": "+6.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "total_value",
+      "valeur": 42345219170.0,
+      "ecart_mm7": "+13.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "total_value",
+      "valeur": 41084713764.0,
+      "ecart_mm7": "+7.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "total_value",
+      "valeur": 35206183999.0,
+      "ecart_mm7": "-8.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "total_value",
+      "valeur": 22361512458.0,
+      "ecart_mm7": "-41.4%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "total_value",
+      "valeur": 40528571387.0,
+      "ecart_mm7": "+7.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "total_value",
+      "valeur": 42529252132.0,
+      "ecart_mm7": "+13.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "total_value",
+      "valeur": 37722219040.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "total_value",
+      "valeur": 35893747480.0,
+      "ecart_mm7": "-4.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_value",
+      "valeur": 37209853915.0,
+      "ecart_mm7": "+2.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "total_value",
+      "valeur": 32459289994.0,
+      "ecart_mm7": "-9.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "total_value",
+      "valeur": 37750433418.0,
+      "ecart_mm7": "+6.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "total_value",
+      "valeur": 36016796246.0,
+      "ecart_mm7": "-4.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "total_value",
+      "valeur": 35429186329.0,
+      "ecart_mm7": "-4.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "total_value",
+      "valeur": 38607373239.0,
+      "ecart_mm7": "+7.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "total_value",
+      "valeur": 29114072039.0,
+      "ecart_mm7": "-19.6%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "total_value",
+      "valeur": 28278516761.0,
+      "ecart_mm7": "-19.7%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "total_value",
+      "valeur": 19175630524.0,
+      "ecart_mm7": "-43.5%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "total_value",
+      "valeur": 37309683381.0,
+      "ecart_mm7": "+16.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "total_fees",
+      "valeur": 192106777.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "total_fees",
+      "valeur": 138249474.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "total_fees",
+      "valeur": 197738104.0,
+      "ecart_mm7": "+19.7%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "total_fees",
+      "valeur": 189179548.0,
+      "ecart_mm7": "+7.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "total_fees",
+      "valeur": 196531171.0,
+      "ecart_mm7": "+9.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "total_fees",
+      "valeur": 195208466.0,
+      "ecart_mm7": "+6.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "total_fees",
+      "valeur": 214616561.0,
+      "ecart_mm7": "+16.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "total_fees",
+      "valeur": 210784817.0,
+      "ecart_mm7": "+11.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "total_fees",
+      "valeur": 159488462.0,
+      "ecart_mm7": "-16.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "total_fees",
+      "valeur": 223196274.0,
+      "ecart_mm7": "+14.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "total_fees",
+      "valeur": 214213608.0,
+      "ecart_mm7": "+8.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "total_fees",
+      "valeur": 210216224.0,
+      "ecart_mm7": "+4.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "total_fees",
+      "valeur": 219022132.0,
+      "ecart_mm7": "+7.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "total_fees",
+      "valeur": 220762171.0,
+      "ecart_mm7": "+6.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "total_fees",
+      "valeur": 209753089.0,
+      "ecart_mm7": "+0.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "total_fees",
+      "valeur": 154471797.0,
+      "ecart_mm7": "-25.8%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "total_fees",
+      "valeur": 215985751.0,
+      "ecart_mm7": "+4.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "total_fees",
+      "valeur": 211154975.0,
+      "ecart_mm7": "+2.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "total_fees",
+      "valeur": 206255751.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "total_fees",
+      "valeur": 198784090.0,
+      "ecart_mm7": "-3.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_fees",
+      "valeur": 204170196.0,
+      "ecart_mm7": "+0.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "total_fees",
+      "valeur": 197137714.0,
+      "ecart_mm7": "-1.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "total_fees",
+      "valeur": 206498295.0,
+      "ecart_mm7": "+4.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "total_fees",
+      "valeur": 201370606.0,
+      "ecart_mm7": "-2.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "total_fees",
+      "valeur": 201181209.0,
+      "ecart_mm7": "-1.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "total_fees",
+      "valeur": 214764052.0,
+      "ecart_mm7": "+6.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "total_fees",
+      "valeur": 181964174.0,
+      "ecart_mm7": "-10.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "total_fees",
+      "valeur": 184882048.0,
+      "ecart_mm7": "-8.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "total_fees",
+      "valeur": 140809765.0,
+      "ecart_mm7": "-29.0%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "total_fees",
+      "valeur": 204508245.0,
+      "ecart_mm7": "+7.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "cash_in_vol",
+      "valeur": 540517.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "cash_in_vol",
+      "valeur": 413033.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "cash_in_vol",
+      "valeur": 498091.0,
+      "ecart_mm7": "+4.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "cash_in_vol",
+      "valeur": 493395.0,
+      "ecart_mm7": "+2.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "cash_in_vol",
+      "valeur": 512610.0,
+      "ecart_mm7": "+5.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "cash_in_vol",
+      "valeur": 481070.0,
+      "ecart_mm7": "-2.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "cash_in_vol",
+      "valeur": 513645.0,
+      "ecart_mm7": "+4.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "cash_in_vol",
+      "valeur": 560174.0,
+      "ecart_mm7": "+13.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cash_in_vol",
+      "valeur": 436580.0,
+      "ecart_mm7": "-12.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cash_in_vol",
+      "valeur": 538607.0,
+      "ecart_mm7": "+7.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cash_in_vol",
+      "valeur": 532328.0,
+      "ecart_mm7": "+5.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cash_in_vol",
+      "valeur": 527440.0,
+      "ecart_mm7": "+3.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "cash_in_vol",
+      "valeur": 534378.0,
+      "ecart_mm7": "+4.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "cash_in_vol",
+      "valeur": 541721.0,
+      "ecart_mm7": "+4.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "cash_in_vol",
+      "valeur": 547356.0,
+      "ecart_mm7": "+4.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cash_in_vol",
+      "valeur": 430437.0,
+      "ecart_mm7": "-17.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cash_in_vol",
+      "valeur": 524147.0,
+      "ecart_mm7": "+0.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cash_in_vol",
+      "valeur": 549920.0,
+      "ecart_mm7": "+5.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "cash_in_vol",
+      "valeur": 533304.0,
+      "ecart_mm7": "+2.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cash_in_vol",
+      "valeur": 498185.0,
+      "ecart_mm7": "-4.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_in_vol",
+      "valeur": 505259.0,
+      "ecart_mm7": "-2.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cash_in_vol",
+      "valeur": 543474.0,
+      "ecart_mm7": "+6.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cash_in_vol",
+      "valeur": 508608.0,
+      "ecart_mm7": "-0.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "cash_in_vol",
+      "valeur": 523871.0,
+      "ecart_mm7": "+0.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cash_in_vol",
+      "valeur": 514475.0,
+      "ecart_mm7": "-1.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cash_in_vol",
+      "valeur": 526911.0,
+      "ecart_mm7": "+1.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "cash_in_vol",
+      "valeur": 463046.0,
+      "ecart_mm7": "-10.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "cash_in_vol",
+      "valeur": 504763.0,
+      "ecart_mm7": "-1.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cash_in_vol",
+      "valeur": 414979.0,
+      "ecart_mm7": "-19.0%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cash_in_vol",
+      "valeur": 484898.0,
+      "ecart_mm7": "-1.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "cash_out_vol",
+      "valeur": 501966.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "cash_out_vol",
+      "valeur": 402633.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "cash_out_vol",
+      "valeur": 492356.0,
+      "ecart_mm7": "+8.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "cash_out_vol",
+      "valeur": 474947.0,
+      "ecart_mm7": "+2.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "cash_out_vol",
+      "valeur": 495706.0,
+      "ecart_mm7": "+5.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "cash_out_vol",
+      "valeur": 487418.0,
+      "ecart_mm7": "+2.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "cash_out_vol",
+      "valeur": 522113.0,
+      "ecart_mm7": "+9.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "cash_out_vol",
+      "valeur": 527697.0,
+      "ecart_mm7": "+9.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cash_out_vol",
+      "valeur": 450673.0,
+      "ecart_mm7": "-7.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cash_out_vol",
+      "valeur": 526385.0,
+      "ecart_mm7": "+6.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cash_out_vol",
+      "valeur": 512175.0,
+      "ecart_mm7": "+2.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cash_out_vol",
+      "valeur": 515118.0,
+      "ecart_mm7": "+2.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "cash_out_vol",
+      "valeur": 524554.0,
+      "ecart_mm7": "+3.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "cash_out_vol",
+      "valeur": 533107.0,
+      "ecart_mm7": "+4.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "cash_out_vol",
+      "valeur": 539117.0,
+      "ecart_mm7": "+5.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cash_out_vol",
+      "valeur": 451023.0,
+      "ecart_mm7": "-12.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cash_out_vol",
+      "valeur": 525053.0,
+      "ecart_mm7": "+2.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cash_out_vol",
+      "valeur": 506858.0,
+      "ecart_mm7": "-1.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "cash_out_vol",
+      "valeur": 521564.0,
+      "ecart_mm7": "+1.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cash_out_vol",
+      "valeur": 503875.0,
+      "ecart_mm7": "-2.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_out_vol",
+      "valeur": 513345.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cash_out_vol",
+      "valeur": 525098.0,
+      "ecart_mm7": "+3.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cash_out_vol",
+      "valeur": 520811.0,
+      "ecart_mm7": "+2.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "cash_out_vol",
+      "valeur": 505300.0,
+      "ecart_mm7": "-2.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cash_out_vol",
+      "valeur": 527448.0,
+      "ecart_mm7": "+2.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cash_out_vol",
+      "valeur": 563260.0,
+      "ecart_mm7": "+9.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "cash_out_vol",
+      "valeur": 499870.0,
+      "ecart_mm7": "-4.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "cash_out_vol",
+      "valeur": 519467.0,
+      "ecart_mm7": "-0.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cash_out_vol",
+      "valeur": 429027.0,
+      "ecart_mm7": "-18.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cash_out_vol",
+      "valeur": 521453.0,
+      "ecart_mm7": "+2.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "p2p_vol",
+      "valeur": 436379.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "p2p_vol",
+      "valeur": 364141.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "p2p_vol",
+      "valeur": 408097.0,
+      "ecart_mm7": "+2.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "p2p_vol",
+      "valeur": 413796.0,
+      "ecart_mm7": "+2.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "p2p_vol",
+      "valeur": 440043.0,
+      "ecart_mm7": "+8.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "p2p_vol",
+      "valeur": 426397.0,
+      "ecart_mm7": "+3.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "p2p_vol",
+      "valeur": 478012.0,
+      "ecart_mm7": "+15.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "p2p_vol",
+      "valeur": 504934.0,
+      "ecart_mm7": "+19.1%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "p2p_vol",
+      "valeur": 393854.0,
+      "ecart_mm7": "-9.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "p2p_vol",
+      "valeur": 435294.0,
+      "ecart_mm7": "-0.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "p2p_vol",
+      "valeur": 437043.0,
+      "ecart_mm7": "-1.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "p2p_vol",
+      "valeur": 431814.0,
+      "ecart_mm7": "-3.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "p2p_vol",
+      "valeur": 463137.0,
+      "ecart_mm7": "+4.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "p2p_vol",
+      "valeur": 467693.0,
+      "ecart_mm7": "+4.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "p2p_vol",
+      "valeur": 459787.0,
+      "ecart_mm7": "+2.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "p2p_vol",
+      "valeur": 389506.0,
+      "ecart_mm7": "-11.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "p2p_vol",
+      "valeur": 424011.0,
+      "ecart_mm7": "-3.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "p2p_vol",
+      "valeur": 448961.0,
+      "ecart_mm7": "+2.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "p2p_vol",
+      "valeur": 435376.0,
+      "ecart_mm7": "-1.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "p2p_vol",
+      "valeur": 425101.0,
+      "ecart_mm7": "-3.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "p2p_vol",
+      "valeur": 436670.0,
+      "ecart_mm7": "+0.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "p2p_vol",
+      "valeur": 441100.0,
+      "ecart_mm7": "+2.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "p2p_vol",
+      "valeur": 415479.0,
+      "ecart_mm7": "-3.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "p2p_vol",
+      "valeur": 425970.0,
+      "ecart_mm7": "-1.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "p2p_vol",
+      "valeur": 442023.0,
+      "ecart_mm7": "+2.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "p2p_vol",
+      "valeur": 479820.0,
+      "ecart_mm7": "+11.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "p2p_vol",
+      "valeur": 438102.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "p2p_vol",
+      "valeur": 436051.0,
+      "ecart_mm7": "-0.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "p2p_vol",
+      "valeur": 375860.0,
+      "ecart_mm7": "-14.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "p2p_vol",
+      "valeur": 419288.0,
+      "ecart_mm7": "-2.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "cash_in_val",
+      "valeur": 8735111769.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "cash_in_val",
+      "valeur": 5079242305.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "cash_in_val",
+      "valeur": 9943625731.0,
+      "ecart_mm7": "+44.0%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "cash_in_val",
+      "valeur": 9396939135.0,
+      "ecart_mm7": "+18.7%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "cash_in_val",
+      "valeur": 9855681806.0,
+      "ecart_mm7": "+18.9%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "cash_in_val",
+      "valeur": 9303248002.0,
+      "ecart_mm7": "+8.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "cash_in_val",
+      "valeur": 10489702112.0,
+      "ecart_mm7": "+20.3%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "cash_in_val",
+      "valeur": 9506725002.0,
+      "ecart_mm7": "+6.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cash_in_val",
+      "valeur": 5909149662.0,
+      "ecart_mm7": "-34.9%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cash_in_val",
+      "valeur": 11684530319.0,
+      "ecart_mm7": "+27.0%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cash_in_val",
+      "valeur": 10930711988.0,
+      "ecart_mm7": "+15.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cash_in_val",
+      "valeur": 10622478983.0,
+      "ecart_mm7": "+9.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "cash_in_val",
+      "valeur": 11178434467.0,
+      "ecart_mm7": "+14.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "cash_in_val",
+      "valeur": 10817968477.0,
+      "ecart_mm7": "+7.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "cash_in_val",
+      "valeur": 9217601537.0,
+      "ecart_mm7": "-8.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cash_in_val",
+      "valeur": 5515032160.0,
+      "ecart_mm7": "-45.1%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cash_in_val",
+      "valeur": 11098284487.0,
+      "ecart_mm7": "+11.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cash_in_val",
+      "valeur": 11075537399.0,
+      "ecart_mm7": "+11.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "cash_in_val",
+      "valeur": 10172717561.0,
+      "ecart_mm7": "+2.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cash_in_val",
+      "valeur": 9630617066.0,
+      "ecart_mm7": "-2.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_in_val",
+      "valeur": 10001110330.0,
+      "ecart_mm7": "+3.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cash_in_val",
+      "valeur": 8720504378.0,
+      "ecart_mm7": "-8.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cash_in_val",
+      "valeur": 10328070057.0,
+      "ecart_mm7": "+9.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "cash_in_val",
+      "valeur": 9586934271.0,
+      "ecart_mm7": "-5.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cash_in_val",
+      "valeur": 9462184326.0,
+      "ecart_mm7": "-4.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cash_in_val",
+      "valeur": 9921588498.0,
+      "ecart_mm7": "+2.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "cash_in_val",
+      "valeur": 6563141988.0,
+      "ecart_mm7": "-32.1%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "cash_in_val",
+      "valeur": 7190425848.0,
+      "ecart_mm7": "-22.1%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cash_in_val",
+      "valeur": 4608264168.0,
+      "ecart_mm7": "-47.8%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cash_in_val",
+      "valeur": 10312682793.0,
+      "ecart_mm7": "+25.2%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "cash_out_val",
+      "valeur": 8657109892.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "cash_out_val",
+      "valeur": 5242610915.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "cash_out_val",
+      "valeur": 9421587521.0,
+      "ecart_mm7": "+35.6%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "cash_out_val",
+      "valeur": 8754893627.0,
+      "ecart_mm7": "+12.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "cash_out_val",
+      "valeur": 9080624388.0,
+      "ecart_mm7": "+13.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "cash_out_val",
+      "valeur": 9040629440.0,
+      "ecart_mm7": "+9.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "cash_out_val",
+      "valeur": 10093546074.0,
+      "ecart_mm7": "+20.6%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "cash_out_val",
+      "valeur": 9375740739.0,
+      "ecart_mm7": "+8.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "cash_out_val",
+      "valeur": 6204806814.0,
+      "ecart_mm7": "-28.8%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "cash_out_val",
+      "valeur": 10937183584.0,
+      "ecart_mm7": "+23.5%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "cash_out_val",
+      "valeur": 10200633493.0,
+      "ecart_mm7": "+12.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "cash_out_val",
+      "valeur": 9932736513.0,
+      "ecart_mm7": "+7.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "cash_out_val",
+      "valeur": 10250951491.0,
+      "ecart_mm7": "+9.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "cash_out_val",
+      "valeur": 10360671204.0,
+      "ecart_mm7": "+8.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "cash_out_val",
+      "valeur": 9404996195.0,
+      "ecart_mm7": "-2.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "cash_out_val",
+      "valeur": 5899261254.0,
+      "ecart_mm7": "-38.6%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "cash_out_val",
+      "valeur": 10590914020.0,
+      "ecart_mm7": "+10.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "cash_out_val",
+      "valeur": 9852906718.0,
+      "ecart_mm7": "+3.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "cash_out_val",
+      "valeur": 9552815856.0,
+      "ecart_mm7": "+0.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "cash_out_val",
+      "valeur": 9297693546.0,
+      "ecart_mm7": "-1.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_out_val",
+      "valeur": 9523866604.0,
+      "ecart_mm7": "+2.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cash_out_val",
+      "valeur": 8766123934.0,
+      "ecart_mm7": "-4.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cash_out_val",
+      "valeur": 9941701127.0,
+      "ecart_mm7": "+9.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "cash_out_val",
+      "valeur": 9282490066.0,
+      "ecart_mm7": "-3.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "cash_out_val",
+      "valeur": 9010925023.0,
+      "ecart_mm7": "-4.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "cash_out_val",
+      "valeur": 9664786727.0,
+      "ecart_mm7": "+3.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "cash_out_val",
+      "valeur": 6930306380.0,
+      "ecart_mm7": "-25.9%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "cash_out_val",
+      "valeur": 7756490044.0,
+      "ecart_mm7": "-14.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "cash_out_val",
+      "valeur": 5136881755.0,
+      "ecart_mm7": "-41.4%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "cash_out_val",
+      "valeur": 9940398546.0,
+      "ecart_mm7": "+20.5%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "p2p_val",
+      "valeur": 8094355953.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "p2p_val",
+      "valeur": 5395176715.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "p2p_val",
+      "valeur": 8924410965.0,
+      "ecart_mm7": "+32.3%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "p2p_val",
+      "valeur": 8858457640.0,
+      "ecart_mm7": "+18.6%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "p2p_val",
+      "valeur": 9538624893.0,
+      "ecart_mm7": "+22.0%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "p2p_val",
+      "valeur": 9248399403.0,
+      "ecart_mm7": "+13.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "p2p_val",
+      "valeur": 10339099390.0,
+      "ecart_mm7": "+23.9%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "p2p_val",
+      "valeur": 10007932996.0,
+      "ecart_mm7": "+16.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "p2p_val",
+      "valeur": 7373872491.0,
+      "ecart_mm7": "-17.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "p2p_val",
+      "valeur": 11641420626.0,
+      "ecart_mm7": "+26.8%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "p2p_val",
+      "valeur": 10766199680.0,
+      "ecart_mm7": "+12.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "p2p_val",
+      "valeur": 10652786225.0,
+      "ecart_mm7": "+8.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "p2p_val",
+      "valeur": 11681087193.0,
+      "ecart_mm7": "+16.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "p2p_val",
+      "valeur": 11052059895.0,
+      "ecart_mm7": "+6.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "p2p_val",
+      "valeur": 9428761371.0,
+      "ecart_mm7": "-9.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "p2p_val",
+      "valeur": 6237558773.0,
+      "ecart_mm7": "-39.9%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "p2p_val",
+      "valeur": 10456199605.0,
+      "ecart_mm7": "+2.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "p2p_val",
+      "valeur": 11420917032.0,
+      "ecart_mm7": "+13.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "p2p_val",
+      "valeur": 10390784841.0,
+      "ecart_mm7": "+2.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "p2p_val",
+      "valeur": 9760829290.0,
+      "ecart_mm7": "-3.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "p2p_val",
+      "valeur": 9789274684.0,
+      "ecart_mm7": "-0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "p2p_val",
+      "valeur": 8777053201.0,
+      "ecart_mm7": "-9.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "p2p_val",
+      "valeur": 9886316941.0,
+      "ecart_mm7": "+3.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "p2p_val",
+      "valeur": 9251675837.0,
+      "ecart_mm7": "-8.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "p2p_val",
+      "valeur": 9306477405.0,
+      "ecart_mm7": "-6.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "p2p_val",
+      "valeur": 9775909733.0,
+      "ecart_mm7": "+1.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "p2p_val",
+      "valeur": 7751301659.0,
+      "ecart_mm7": "-18.5%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "p2p_val",
+      "valeur": 7512037291.0,
+      "ecart_mm7": "-18.5%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "p2p_val",
+      "valeur": 5172459295.0,
+      "ecart_mm7": "-41.8%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "p2p_val",
+      "valeur": 9117850721.0,
+      "ecart_mm7": "+8.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "remit_in_vol",
+      "valeur": 28639.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "remit_in_vol",
+      "valeur": 18473.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "remit_in_vol",
+      "valeur": 32270.0,
+      "ecart_mm7": "+37.0%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "remit_in_vol",
+      "valeur": 24597.0,
+      "ecart_mm7": "-7.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "remit_in_vol",
+      "valeur": 23068.0,
+      "ecart_mm7": "-11.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "remit_in_vol",
+      "valeur": 24771.0,
+      "ecart_mm7": "-2.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "remit_in_vol",
+      "valeur": 24241.0,
+      "ecart_mm7": "-4.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "remit_in_vol",
+      "valeur": 33021.0,
+      "ecart_mm7": "+31.3%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "remit_in_vol",
+      "valeur": 32912.0,
+      "ecart_mm7": "+27.7%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "remit_in_vol",
+      "valeur": 30596.0,
+      "ecart_mm7": "+9.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "remit_in_vol",
+      "valeur": 28447.0,
+      "ecart_mm7": "+3.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "remit_in_vol",
+      "valeur": 28990.0,
+      "ecart_mm7": "+3.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "remit_in_vol",
+      "valeur": 33129.0,
+      "ecart_mm7": "+14.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "remit_in_vol",
+      "valeur": 30883.0,
+      "ecart_mm7": "+2.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "remit_in_vol",
+      "valeur": 35289.0,
+      "ecart_mm7": "+13.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "remit_in_vol",
+      "valeur": 24121.0,
+      "ecart_mm7": "-23.3%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "remit_in_vol",
+      "valeur": 36665.0,
+      "ecart_mm7": "+21.4%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "remit_in_vol",
+      "valeur": 25308.0,
+      "ecart_mm7": "-18.6%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "remit_in_vol",
+      "valeur": 26979.0,
+      "ecart_mm7": "-11.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "remit_in_vol",
+      "valeur": 21990.0,
+      "ecart_mm7": "-27.5%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "remit_in_vol",
+      "valeur": 30010.0,
+      "ecart_mm7": "+4.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "remit_in_vol",
+      "valeur": 31185.0,
+      "ecart_mm7": "+9.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "remit_in_vol",
+      "valeur": 31762.0,
+      "ecart_mm7": "+13.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "remit_in_vol",
+      "valeur": 29869.0,
+      "ecart_mm7": "+2.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "remit_in_vol",
+      "valeur": 28906.0,
+      "ecart_mm7": "+2.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "remit_in_vol",
+      "valeur": 29762.0,
+      "ecart_mm7": "+3.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "remit_in_vol",
+      "valeur": 22004.0,
+      "ecart_mm7": "-24.3%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "remit_in_vol",
+      "valeur": 26650.0,
+      "ecart_mm7": "-8.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "remit_in_vol",
+      "valeur": 22897.0,
+      "ecart_mm7": "-19.9%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "remit_in_vol",
+      "valeur": 26540.0,
+      "ecart_mm7": "-3.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "remit_out_vol",
+      "valeur": 4152.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "remit_out_vol",
+      "valeur": 3660.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "remit_out_vol",
+      "valeur": 4276.0,
+      "ecart_mm7": "+9.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "remit_out_vol",
+      "valeur": 4517.0,
+      "ecart_mm7": "+12.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "remit_out_vol",
+      "valeur": 3657.0,
+      "ecart_mm7": "-11.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "remit_out_vol",
+      "valeur": 4748.0,
+      "ecart_mm7": "+17.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "remit_out_vol",
+      "valeur": 4567.0,
+      "ecart_mm7": "+9.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "remit_out_vol",
+      "valeur": 4678.0,
+      "ecart_mm7": "+10.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "remit_out_vol",
+      "valeur": 4226.0,
+      "ecart_mm7": "-1.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "remit_out_vol",
+      "valeur": 4922.0,
+      "ecart_mm7": "+12.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "remit_out_vol",
+      "valeur": 5096.0,
+      "ecart_mm7": "+13.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "remit_out_vol",
+      "valeur": 5014.0,
+      "ecart_mm7": "+10.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "remit_out_vol",
+      "valeur": 5164.0,
+      "ecart_mm7": "+8.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "remit_out_vol",
+      "valeur": 5053.0,
+      "ecart_mm7": "+5.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "remit_out_vol",
+      "valeur": 4612.0,
+      "ecart_mm7": "-5.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "remit_out_vol",
+      "valeur": 3966.0,
+      "ecart_mm7": "-18.6%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "remit_out_vol",
+      "valeur": 4994.0,
+      "ecart_mm7": "+3.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "remit_out_vol",
+      "valeur": 5095.0,
+      "ecart_mm7": "+5.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "remit_out_vol",
+      "valeur": 4598.0,
+      "ecart_mm7": "-5.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "remit_out_vol",
+      "valeur": 4929.0,
+      "ecart_mm7": "+3.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "remit_out_vol",
+      "valeur": 4614.0,
+      "ecart_mm7": "-2.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "remit_out_vol",
+      "valeur": 3376.0,
+      "ecart_mm7": "-28.0%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "remit_out_vol",
+      "valeur": 5232.0,
+      "ecart_mm7": "+16.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "remit_out_vol",
+      "valeur": 5315.0,
+      "ecart_mm7": "+13.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "remit_out_vol",
+      "valeur": 5367.0,
+      "ecart_mm7": "+13.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "remit_out_vol",
+      "valeur": 5561.0,
+      "ecart_mm7": "+16.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "remit_out_vol",
+      "valeur": 4973.0,
+      "ecart_mm7": "+1.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "remit_out_vol",
+      "valeur": 3126.0,
+      "ecart_mm7": "-36.5%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "remit_out_vol",
+      "valeur": 3873.0,
+      "ecart_mm7": "-17.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "remit_out_vol",
+      "valeur": 5355.0,
+      "ecart_mm7": "+12.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "bill_pay_vol",
+      "valeur": 63455.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "bill_pay_vol",
+      "valeur": 59749.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "bill_pay_vol",
+      "valeur": 69077.0,
+      "ecart_mm7": "+12.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "bill_pay_vol",
+      "valeur": 67469.0,
+      "ecart_mm7": "+5.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "bill_pay_vol",
+      "valeur": 67960.0,
+      "ecart_mm7": "+4.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "bill_pay_vol",
+      "valeur": 62565.0,
+      "ecart_mm7": "-4.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "bill_pay_vol",
+      "valeur": 66893.0,
+      "ecart_mm7": "+2.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "bill_pay_vol",
+      "valeur": 77833.0,
+      "ecart_mm7": "+19.2%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "bill_pay_vol",
+      "valeur": 59088.0,
+      "ecart_mm7": "-12.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "bill_pay_vol",
+      "valeur": 70850.0,
+      "ecart_mm7": "+5.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "bill_pay_vol",
+      "valeur": 67980.0,
+      "ecart_mm7": "+0.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "bill_pay_vol",
+      "valeur": 69602.0,
+      "ecart_mm7": "+3.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "bill_pay_vol",
+      "valeur": 69923.0,
+      "ecart_mm7": "+3.1%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "bill_pay_vol",
+      "valeur": 69191.0,
+      "ecart_mm7": "+0.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "bill_pay_vol",
+      "valeur": 65491.0,
+      "ecart_mm7": "-5.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "bill_pay_vol",
+      "valeur": 63478.0,
+      "ecart_mm7": "-5.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "bill_pay_vol",
+      "valeur": 73033.0,
+      "ecart_mm7": "+7.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "bill_pay_vol",
+      "valeur": 70719.0,
+      "ecart_mm7": "+3.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "bill_pay_vol",
+      "valeur": 67934.0,
+      "ecart_mm7": "-1.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "bill_pay_vol",
+      "valeur": 63796.0,
+      "ecart_mm7": "-6.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "bill_pay_vol",
+      "valeur": 64460.0,
+      "ecart_mm7": "-4.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "bill_pay_vol",
+      "valeur": 62147.0,
+      "ecart_mm7": "-7.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "bill_pay_vol",
+      "valeur": 69622.0,
+      "ecart_mm7": "+4.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "bill_pay_vol",
+      "valeur": 60755.0,
+      "ecart_mm7": "-9.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "bill_pay_vol",
+      "valeur": 62660.0,
+      "ecart_mm7": "-4.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "bill_pay_vol",
+      "valeur": 67272.0,
+      "ecart_mm7": "+4.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "bill_pay_vol",
+      "valeur": 66964.0,
+      "ecart_mm7": "+4.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "bill_pay_vol",
+      "valeur": 63896.0,
+      "ecart_mm7": "-1.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "bill_pay_vol",
+      "valeur": 59346.0,
+      "ecart_mm7": "-8.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "bill_pay_vol",
+      "valeur": 68609.0,
+      "ecart_mm7": "+6.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "airtime_vol",
+      "valeur": 0.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "pret_xpress_vol",
+      "valeur": 78948.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "pret_xpress_vol",
+      "valeur": 70171.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76075.0,
+      "ecart_mm7": "+2.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74539.0,
+      "ecart_mm7": "-0.7%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76828.0,
+      "ecart_mm7": "+2.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76031.0,
+      "ecart_mm7": "+1.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "pret_xpress_vol",
+      "valeur": 81325.0,
+      "ecart_mm7": "+7.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "pret_xpress_vol",
+      "valeur": 81963.0,
+      "ecart_mm7": "+7.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74019.0,
+      "ecart_mm7": "-3.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "pret_xpress_vol",
+      "valeur": 79904.0,
+      "ecart_mm7": "+3.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "pret_xpress_vol",
+      "valeur": 81132.0,
+      "ecart_mm7": "+4.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75632.0,
+      "ecart_mm7": "-4.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "pret_xpress_vol",
+      "valeur": 78799.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "pret_xpress_vol",
+      "valeur": 82141.0,
+      "ecart_mm7": "+4.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "pret_xpress_vol",
+      "valeur": 77923.0,
+      "ecart_mm7": "-1.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "pret_xpress_vol",
+      "valeur": 69524.0,
+      "ecart_mm7": "-11.4%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76449.0,
+      "ecart_mm7": "-1.8%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76412.0,
+      "ecart_mm7": "-1.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74001.0,
+      "ecart_mm7": "-3.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "pret_xpress_vol",
+      "valeur": 71721.0,
+      "ecart_mm7": "-6.2%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75203.0,
+      "ecart_mm7": "-0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74933.0,
+      "ecart_mm7": "+0.6%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75143.0,
+      "ecart_mm7": "+1.5%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75530.0,
+      "ecart_mm7": "+0.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "pret_xpress_vol",
+      "valeur": 74689.0,
+      "ecart_mm7": "-0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "pret_xpress_vol",
+      "valeur": 81143.0,
+      "ecart_mm7": "+9.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75694.0,
+      "ecart_mm7": "+0.3%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75336.0,
+      "ecart_mm7": "-0.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "pret_xpress_vol",
+      "valeur": 70070.0,
+      "ecart_mm7": "-7.9%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "pret_xpress_vol",
+      "valeur": 76098.0,
+      "ecart_mm7": "+1.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-21",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-22",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-02-23",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-24",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-25",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-26",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-27",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-02-28",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-01",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-02",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-03",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-04",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-05",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-06",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-07",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-08",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-09",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-10",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-11",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-12",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-17",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-20",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-21",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-02",
+      "total_volume": 2278726.0,
+      "total_value": 43363770983.0,
+      "total_fees": 223196274.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 538607.0,
+      "cash_out_vol": 526385.0,
+      "p2p_vol": 435294.0,
+      "cash_in_val": 11684530319.0,
+      "cash_out_val": 10937183584.0,
+      "p2p_val": 11641420626.0,
+      "remit_in_vol": 30596.0,
+      "remit_out_vol": 4922.0,
+      "bill_pay_vol": 70850.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 79904.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-09",
+      "total_volume": 2235542.0,
+      "total_value": 40528571387.0,
+      "total_fees": 215985751.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 524147.0,
+      "cash_out_vol": 525053.0,
+      "p2p_vol": 424011.0,
+      "cash_in_val": 11098284487.0,
+      "cash_out_val": 10590914020.0,
+      "p2p_val": 10456199605.0,
+      "remit_in_vol": 36665.0,
+      "remit_out_vol": 4994.0,
+      "bill_pay_vol": 73033.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 76449.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-16",
+      "total_volume": 2164561.0,
+      "total_value": 37750433418.0,
+      "total_fees": 206498295.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 508608.0,
+      "cash_out_vol": 520811.0,
+      "p2p_vol": 415479.0,
+      "cash_in_val": 10328070057.0,
+      "cash_out_val": 9941701127.0,
+      "p2p_val": 9886316941.0,
+      "remit_in_vol": 31762.0,
+      "remit_out_vol": 5232.0,
+      "bill_pay_vol": 69622.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75143.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-23",
+      "total_volume": 2107202.0,
+      "total_value": 37309683381.0,
+      "total_fees": 204508245.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 484898.0,
+      "cash_out_vol": 521453.0,
+      "p2p_vol": 419288.0,
+      "cash_in_val": 10312682793.0,
+      "cash_out_val": 9940398546.0,
+      "p2p_val": 9117850721.0,
+      "remit_in_vol": 26540.0,
+      "remit_out_vol": 5355.0,
+      "bill_pay_vol": 68609.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 76098.0,
+      "float_vol": 1.0
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "CRITIQUE",
+      "check": "Jours manquants",
+      "message": "1 jour(s) manquant(s)"
+    },
+    {
+      "type": "WARNING",
+      "check": "Volumétrie",
+      "message": "10 variation(s) > 20%"
+    },
+    {
+      "type": "WARNING",
+      "check": "Trend",
+      "message": "17 anomalie(s) de tendance"
+    }
+  ]
+}

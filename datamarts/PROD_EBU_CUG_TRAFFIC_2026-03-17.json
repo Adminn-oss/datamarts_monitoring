@@ -1,0 +1,341 @@
+{
+  "run_date": "2026-03-17 11:30:54",
+  "nom": "PROD_EBU_CUG_TRAFFIC",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 0,
+    "nb_ok": 7
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 1,
+    "derniere_date": "2026-03-13"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "total_calls",
+    "total_duration",
+    "total_volume",
+    "total_usages",
+    "voice_calls",
+    "data_volume",
+    "on_net_calls",
+    "off_net_calls",
+    "intl_calls",
+    "distinct_subs_type",
+    "distinct_rev_type",
+    "avg_calls",
+    "avg_duration",
+    "avg_volume"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-13",
+      "volume": 214580.0,
+      "distinct_msisdn": 88327.0,
+      "total_calls": 7901031.0,
+      "total_duration": 453453.21666666394,
+      "total_volume": 99282630.61036205,
+      "total_usages": 34302872.88444794,
+      "voice_calls": 0.0,
+      "data_volume": 0.0,
+      "on_net_calls": 7644720.0,
+      "off_net_calls": 199893.0,
+      "intl_calls": 1628.0,
+      "distinct_subs_type": 2.0,
+      "distinct_rev_type": 2.0,
+      "avg_calls": 36.82091061608724,
+      "avg_duration": 2.1132128654425575,
+      "avg_volume": 462.6835241418681
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 214580.0,
+      "std": 0.0,
+      "min": 214580.0,
+      "max": 214580.0,
+      "upper_band": 214580.0,
+      "lower_band": 214580.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 88327.0,
+      "std": 0.0,
+      "min": 88327.0,
+      "max": 88327.0,
+      "upper_band": 88327.0,
+      "lower_band": 88327.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_calls": {
+      "mean": 7901031.0,
+      "std": 0.0,
+      "min": 7901031.0,
+      "max": 7901031.0,
+      "upper_band": 7901031.0,
+      "lower_band": 7901031.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_duration": {
+      "mean": 453453.22,
+      "std": 0.0,
+      "min": 453453.22,
+      "max": 453453.22,
+      "upper_band": 453453.22,
+      "lower_band": 453453.22,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_volume": {
+      "mean": 99282630.61,
+      "std": 0.0,
+      "min": 99282630.61,
+      "max": 99282630.61,
+      "upper_band": 99282630.61,
+      "lower_band": 99282630.61,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_usages": {
+      "mean": 34302872.88,
+      "std": 0.0,
+      "min": 34302872.88,
+      "max": 34302872.88,
+      "upper_band": 34302872.88,
+      "lower_band": 34302872.88,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "voice_calls": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "data_volume": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "on_net_calls": {
+      "mean": 7644720.0,
+      "std": 0.0,
+      "min": 7644720.0,
+      "max": 7644720.0,
+      "upper_band": 7644720.0,
+      "lower_band": 7644720.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "off_net_calls": {
+      "mean": 199893.0,
+      "std": 0.0,
+      "min": 199893.0,
+      "max": 199893.0,
+      "upper_band": 199893.0,
+      "lower_band": 199893.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "intl_calls": {
+      "mean": 1628.0,
+      "std": 0.0,
+      "min": 1628.0,
+      "max": 1628.0,
+      "upper_band": 1628.0,
+      "lower_band": 1628.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_subs_type": {
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "max": 2.0,
+      "upper_band": 2.0,
+      "lower_band": 2.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_rev_type": {
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "max": 2.0,
+      "upper_band": 2.0,
+      "lower_band": 2.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_calls": {
+      "mean": 36.82,
+      "std": 0.0,
+      "min": 36.82,
+      "max": 36.82,
+      "upper_band": 36.82,
+      "lower_band": 36.82,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_duration": {
+      "mean": 2.11,
+      "std": 0.0,
+      "min": 2.11,
+      "max": 2.11,
+      "upper_band": 2.11,
+      "lower_band": 2.11,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_volume": {
+      "mean": 462.68,
+      "std": 0.0,
+      "min": 462.68,
+      "max": 462.68,
+      "upper_band": 462.68,
+      "lower_band": 462.68,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-13",
+      "volume": 214580.0,
+      "distinct_msisdn": 88327.0,
+      "total_calls": 7901031.0,
+      "total_duration": 453453.21666666394,
+      "total_volume": 99282630.61036205,
+      "total_usages": 34302872.88444794,
+      "voice_calls": 0.0,
+      "data_volume": 0.0,
+      "on_net_calls": 7644720.0,
+      "off_net_calls": 199893.0,
+      "intl_calls": 1628.0,
+      "distinct_subs_type": 2.0,
+      "distinct_rev_type": 2.0,
+      "avg_calls": 36.82091061608724,
+      "avg_duration": 2.1132128654425575,
+      "avg_volume": 462.6835241418681
+    }
+  ],
+  "anomalies": []
+}

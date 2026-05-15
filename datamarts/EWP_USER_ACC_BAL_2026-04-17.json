@@ -1,0 +1,52 @@
+{
+  "run_date": "2026-04-17 09:52:00",
+  "nom": "EWP_USER_ACC_BAL",
+  "statut": "⚠️ WARNING",
+  "resume": {
+    "critiques": [],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 0,
+    "nb_ok": 7
+  },
+  "snapshot_jour": [],
+  "sante_periode": {
+    "nb_anomalies_total": 0,
+    "nb_warnings_total": 0,
+    "score_stabilite": 100,
+    "niveau": "stable"
+  },
+  "details": {
+    "completude": "-",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "-",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 0,
+    "derniere_date": "-"
+  },
+  "kpis_disponibles": [],
+  "kpi_data": [],
+  "kpi_stats": {},
+  "volumetrie": [],
+  "trend_detail": [],
+  "comparaison_4sem": [],
+  "anomalies": [],
+  "anomalies_detail": []
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-03-18 15:58:33",
+  "nom": "LOCATION_SUBS",
+  "statut": "⚠️ WARNING",
+  "resume": {
+    "critiques": [],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 0,
+    "nb_ok": 7
+  },
+  "details": {
+    "completude": "-",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "-",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 0,
+    "derniere_date": "-"
+  },
+  "kpis_disponibles": [],
+  "kpi_data": [],
+  "kpi_stats": {},
+  "volumetrie": [],
+  "comparaison_4sem": [],
+  "anomalies": []
+}

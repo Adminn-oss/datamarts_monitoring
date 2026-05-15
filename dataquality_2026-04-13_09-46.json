@@ -1,0 +1,5709 @@
+{
+  "run_date": "2026-04-13 09:46:01",
+  "nb_datamarts": 28,
+  "snapshot_jour": {
+    "nb_ok": 15,
+    "nb_warn": 8,
+    "nb_fail": 5,
+    "run_date": "2026-04-13 09:46:01"
+  },
+  "sante_periode": {
+    "nb_anomalies_total": 590,
+    "nb_warnings_total": 897,
+    "top_instables": [
+      {
+        "nom": "PROD_CXO_HOURLY_ANALYSIS",
+        "nb_anomalies": 127,
+        "score_stabilite": 0,
+        "niveau": "critique",
+        "statut": "✅ OK"
+      },
+      {
+        "nom": "IRM_REGISTRATION",
+        "nb_anomalies": 80,
+        "score_stabilite": 0,
+        "niveau": "critique",
+        "statut": "✅ OK"
+      },
+      {
+        "nom": "PROD_MSISDN_RGS_SNAP",
+        "nb_anomalies": 42,
+        "score_stabilite": 0,
+        "niveau": "critique",
+        "statut": "✅ OK"
+      },
+      {
+        "nom": "PROD_CXO_BI",
+        "nb_anomalies": 40,
+        "score_stabilite": 0,
+        "niveau": "critique",
+        "statut": "✅ OK"
+      },
+      {
+        "nom": "FACT_MOMO_PARTNE",
+        "nb_anomalies": 38,
+        "score_stabilite": 0,
+        "niveau": "critique",
+        "statut": "✅ OK"
+      }
+    ]
+  },
+  "global": {
+    "nb_ok": 15,
+    "nb_warn": 8,
+    "nb_fail": 5
+  },
+  "datamarts": [
+    {
+      "nom": "ECW_ACCOUNT_HOLDER",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "-",
+      "derniere_date": "-",
+      "nb_jours": 0,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [],
+      "anomalies_detail": [],
+      "sante_periode": {
+        "nb_anomalies_total": 0,
+        "nb_warnings_total": 0,
+        "score_stabilite": 100,
+        "niveau": "stable"
+      }
+    },
+    {
+      "nom": "AIR_REFILL_MA",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Outliers (LOWS:0 HIGHS:1)",
+        "Trend anomalies (20)"
+      ],
+      "warnings": [
+        "Volumétrie (12 warnings)"
+      ],
+      "freshness": "❌ 11j sans mise à jour — 2026-04-02",
+      "derniere_date": "2026-04-02",
+      "nb_jours": 30,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "GSM",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-02"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-02"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "critique",
+          "detail": "10 jour(s) manquant(s) depuis 2026-04-02"
+        },
+        {
+          "check": "Freshness",
+          "statut": "critique",
+          "detail": "❌ 11j sans mise à jour"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-02"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "critique",
+          "detail": "Valeur aberrante confirmée le 2026-04-02"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "2 KPI(s) hors tendance le 2026-04-02"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 405000.0,
+          "xa": 264333.3333333333,
+          "variation": "+53.2%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 250000.0,
+          "xa": 157460.66666666666,
+          "variation": "+58.8%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 150300.0,
+          "xa": 450000.0,
+          "variation": "-66.6%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-24",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 475000.0,
+          "xa": 275000.0,
+          "variation": "+72.7%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 72382.0,
+          "xa": 200000.0,
+          "variation": "-63.8%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "ratio",
+          "valeur": 5.0,
+          "xa": 3.0,
+          "variation": "+66.7%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 85000.0,
+          "xa": 340000.0,
+          "variation": "-75.0%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-18",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 475000.0,
+          "xa": 300150.0,
+          "variation": "+58.3%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-17",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 100000.0,
+          "xa": 450000.0,
+          "variation": "-77.8%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-16",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 450000.0,
+          "xa": 150000.0,
+          "variation": "+200.0%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-14",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 300000.0,
+          "xa": 175000.0,
+          "variation": "+71.4%",
+          "datamart": "AIR_REFILL_MA"
+        },
+        {
+          "date": "2026-03-13",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_trx_amount",
+          "kpi_type": "volume",
+          "valeur": 480000.0,
+          "xa": 200000.0,
+          "variation": "+140.0%",
+          "datamart": "AIR_REFILL_MA"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 21,
+        "nb_warnings_total": 29,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "BENIN_WHO_SEES_WHO_V2",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 1,
+      "nb_ok": 3,
+      "critiques": [
+        "Jours manquants (5)",
+        "Outliers (LOWS:1 HIGHS:0)",
+        "Trend anomalies (9)"
+      ],
+      "warnings": [
+        "Volumétrie (5 warnings)"
+      ],
+      "freshness": "❌ 5j sans mise à jour — 2026-04-08",
+      "derniere_date": "2026-04-08",
+      "nb_jours": 26,
+      "doublons": 0,
+      "jours_manquants": 5,
+      "projet": "COMP",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-08"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-08"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "critique",
+          "detail": "4 jour(s) manquant(s) depuis 2026-04-08"
+        },
+        {
+          "check": "Freshness",
+          "statut": "critique",
+          "detail": "❌ 5j sans mise à jour"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-08"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-08"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "ok",
+          "detail": "Tendance normale le 2026-04-08"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-03-28",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        },
+        {
+          "date": "2026-03-27",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        },
+        {
+          "date": "2026-03-23",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volume",
+          "valeur": 4666296.0,
+          "xa": 3032724.0,
+          "variation": "+53.9%",
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_incoming_voice",
+          "kpi_type": "volume",
+          "valeur": 59860.0,
+          "xa": 34228.0,
+          "variation": "+74.9%",
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_outgoing_voice",
+          "kpi_type": "volume",
+          "valeur": 4435328.0,
+          "xa": 2806266.0,
+          "variation": "+58.1%",
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_incoming_duration",
+          "kpi_type": "volume",
+          "valeur": 5063392.0,
+          "xa": 2958606.0,
+          "variation": "+71.1%",
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_outgoing_duration",
+          "kpi_type": "volume",
+          "valeur": 438038598.0,
+          "xa": 260549454.0,
+          "variation": "+68.1%",
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        },
+        {
+          "date": "2026-03-16",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "BENIN_WHO_SEES_WHO_V2"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 15,
+        "nb_warnings_total": 26,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "IRM_REGISTRATION",
+      "statut": "✅ OK",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (5)",
+        "Trend anomalies (75)"
+      ],
+      "warnings": [
+        "Volumétrie (133 warnings)"
+      ],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 26,
+      "doublons": 0,
+      "jours_manquants": 5,
+      "projet": "IRM",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "warning",
+          "detail": "9 KPI(s) avec variation suspecte le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "ok",
+          "detail": "Tendance normale le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118729462.0,
+          "xa": 59155087.75,
+          "variation": "+100.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18685103.0,
+          "xa": 9345600.5,
+          "variation": "+99.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29526165.0,
+          "xa": 14626976.0,
+          "variation": "+101.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2815148.0,
+          "xa": 1394938.5,
+          "variation": "+101.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8861625.0,
+          "xa": 4375675.75,
+          "variation": "+102.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32723.0,
+          "xa": 16815.75,
+          "variation": "+94.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 719.75,
+          "variation": "+93.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118729462.0,
+          "xa": 59155087.75,
+          "variation": "+100.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 137.0,
+          "variation": "+81.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118714658.0,
+          "xa": 39507762.333333336,
+          "variation": "+200.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18685049.0,
+          "xa": 6235134.0,
+          "variation": "+199.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29517379.0,
+          "xa": 9796060.333333334,
+          "variation": "+201.3%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2814263.0,
+          "xa": 934586.0,
+          "variation": "+201.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8856792.0,
+          "xa": 2937300.6666666665,
+          "variation": "+201.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pct_success",
+          "kpi_type": "ratio",
+          "valeur": 24.86414019741353,
+          "xa": 55.18122787703541,
+          "variation": "-54.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32722.0,
+          "xa": 12134.333333333334,
+          "variation": "+169.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 516.0,
+          "variation": "+169.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118714658.0,
+          "xa": 39507762.333333336,
+          "variation": "+200.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 106.66666666666667,
+          "variation": "+133.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118677690.0,
+          "xa": 39501993.333333336,
+          "variation": "+200.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18685003.0,
+          "xa": 6235307.666666667,
+          "variation": "+199.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29486679.0,
+          "xa": 9788046.333333334,
+          "variation": "+201.3%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2811232.0,
+          "xa": 933957.6666666666,
+          "variation": "+201.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8854576.0,
+          "xa": 2940074.3333333335,
+          "variation": "+201.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32713.0,
+          "xa": 12230.0,
+          "variation": "+167.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 515.0,
+          "variation": "+169.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118677690.0,
+          "xa": 39501993.333333336,
+          "variation": "+200.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 108.0,
+          "variation": "+130.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118584815.0,
+          "xa": 59205878.0,
+          "variation": "+100.3%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684906.0,
+          "xa": 9348708.5,
+          "variation": "+99.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29417512.0,
+          "xa": 14657156.0,
+          "variation": "+100.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2806781.0,
+          "xa": 1397907.0,
+          "variation": "+100.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8838403.0,
+          "xa": 4392018.5,
+          "variation": "+101.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32691.0,
+          "xa": 17489.0,
+          "variation": "+86.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 738.5,
+          "variation": "+88.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118584815.0,
+          "xa": 59205878.0,
+          "variation": "+100.3%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 141.0,
+          "variation": "+76.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118536546.0,
+          "xa": 39430399.666666664,
+          "variation": "+200.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684874.0,
+          "xa": 6234799.666666667,
+          "variation": "+199.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29388064.0,
+          "xa": 9747163.0,
+          "variation": "+201.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2803885.0,
+          "xa": 930184.3333333334,
+          "variation": "+201.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8824488.0,
+          "xa": 2914699.3333333335,
+          "variation": "+202.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32677.0,
+          "xa": 12278.666666666666,
+          "variation": "+166.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 521.3333333333334,
+          "variation": "+166.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118536546.0,
+          "xa": 39430399.666666664,
+          "variation": "+200.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 104.66666666666667,
+          "variation": "+137.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118486454.0,
+          "xa": 39422412.333333336,
+          "variation": "+200.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684829.0,
+          "xa": 6235912.666666667,
+          "variation": "+199.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29356453.0,
+          "xa": 9741435.0,
+          "variation": "+201.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2801134.0,
+          "xa": 929164.3333333334,
+          "variation": "+201.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8809905.0,
+          "xa": 2913633.3333333335,
+          "variation": "+202.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32667.0,
+          "xa": 12381.666666666666,
+          "variation": "+163.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 524.0,
+          "variation": "+165.3%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118486454.0,
+          "xa": 39422412.333333336,
+          "variation": "+200.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 105.33333333333333,
+          "variation": "+136.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118448015.0,
+          "xa": 39390778.666666664,
+          "variation": "+200.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684797.0,
+          "xa": 6232535.0,
+          "variation": "+199.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29335088.0,
+          "xa": 9724272.0,
+          "variation": "+201.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2799463.0,
+          "xa": 926763.6666666666,
+          "variation": "+202.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8795124.0,
+          "xa": 2902526.3333333335,
+          "variation": "+203.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pct_success",
+          "kpi_type": "ratio",
+          "valeur": 24.76621326241727,
+          "xa": 52.587717492134736,
+          "variation": "-52.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32654.0,
+          "xa": 11536.333333333334,
+          "variation": "+183.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 496.3333333333333,
+          "variation": "+180.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118448015.0,
+          "xa": 39390778.666666664,
+          "variation": "+200.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 99.66666666666667,
+          "variation": "+149.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118448015.0,
+          "xa": 37636.0,
+          "variation": "+314620.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684797.0,
+          "xa": 10302.5,
+          "variation": "+181261.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_trx_status",
+          "kpi_type": "ratio",
+          "valeur": 12.0,
+          "xa": 7.5,
+          "variation": "+60.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29335088.0,
+          "xa": 26546.5,
+          "variation": "+110404.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2799463.0,
+          "xa": 2147.5,
+          "variation": "+130259.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8795124.0,
+          "xa": 8389.0,
+          "variation": "+104741.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pct_success",
+          "kpi_type": "ratio",
+          "valeur": 24.76621326241727,
+          "xa": 70.38873518434448,
+          "variation": "-64.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32654.0,
+          "xa": 1874.5,
+          "variation": "+1642.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 79.0,
+          "variation": "+1659.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118448015.0,
+          "xa": 37636.0,
+          "variation": "+314620.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 35.5,
+          "variation": "+601.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118414697.0,
+          "xa": 45641.5,
+          "variation": "+259345.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684767.0,
+          "xa": 10578.0,
+          "variation": "+176538.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_trx_status",
+          "kpi_type": "ratio",
+          "valeur": 12.0,
+          "xa": 6.5,
+          "variation": "+84.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29310427.0,
+          "xa": 26856.0,
+          "variation": "+109039.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2796378.0,
+          "xa": 2747.5,
+          "variation": "+101679.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8790103.0,
+          "xa": 15060.0,
+          "variation": "+58267.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pct_success",
+          "kpi_type": "ratio",
+          "valeur": 24.752355697874226,
+          "xa": 59.16503861096545,
+          "variation": "-58.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32648.0,
+          "xa": 2021.0,
+          "variation": "+1515.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 77.5,
+          "variation": "+1693.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118414697.0,
+          "xa": 45641.5,
+          "variation": "+259345.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 37.5,
+          "variation": "+564.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118362355.0,
+          "xa": 49401.0,
+          "variation": "+239495.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684741.0,
+          "xa": 12676.0,
+          "variation": "+147302.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29281859.0,
+          "xa": 32453.0,
+          "variation": "+90128.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2792696.0,
+          "xa": 3118.0,
+          "variation": "+89466.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8771050.0,
+          "xa": 12987.0,
+          "variation": "+67437.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pct_success",
+          "kpi_type": "ratio",
+          "valeur": 24.739165590275725,
+          "xa": 65.69300216594806,
+          "variation": "-62.3%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32631.0,
+          "xa": 2347.0,
+          "variation": "+1290.3%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 87.0,
+          "variation": "+1497.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118362355.0,
+          "xa": 49401.0,
+          "variation": "+239495.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 33.0,
+          "variation": "+654.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118211499.0,
+          "xa": 39850.0,
+          "variation": "+296541.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684681.0,
+          "xa": 9859.0,
+          "variation": "+189419.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_trx_status",
+          "kpi_type": "ratio",
+          "valeur": 12.0,
+          "xa": 7.5,
+          "variation": "+60.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29192624.0,
+          "xa": 24432.5,
+          "variation": "+119382.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2782236.0,
+          "xa": 4158.5,
+          "variation": "+66804.8%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8722999.0,
+          "xa": 10549.5,
+          "variation": "+82586.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pct_success",
+          "kpi_type": "ratio",
+          "valeur": 24.695248979120045,
+          "xa": 59.53789454558607,
+          "variation": "-58.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32597.0,
+          "xa": 2119.5,
+          "variation": "+1438.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 87.0,
+          "variation": "+1497.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118211499.0,
+          "xa": 39850.0,
+          "variation": "+296541.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 32.5,
+          "variation": "+666.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118168251.0,
+          "xa": 49493.0,
+          "variation": "+238657.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684634.0,
+          "xa": 11552.0,
+          "variation": "+161643.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_trx_status",
+          "kpi_type": "ratio",
+          "valeur": 12.0,
+          "xa": 7.5,
+          "variation": "+60.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29165371.0,
+          "xa": 29467.0,
+          "variation": "+98876.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2780074.0,
+          "xa": 3709.5,
+          "variation": "+74844.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8710471.0,
+          "xa": 15214.5,
+          "variation": "+57151.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pct_success",
+          "kpi_type": "ratio",
+          "valeur": 24.68122423171009,
+          "xa": 59.56438826082568,
+          "variation": "-58.6%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32579.0,
+          "xa": 2283.0,
+          "variation": "+1327.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 91.0,
+          "variation": "+1427.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118168251.0,
+          "xa": 49493.0,
+          "variation": "+238657.5%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 33.5,
+          "variation": "+643.3%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volatile",
+          "valeur": 118122161.0,
+          "xa": 25087.5,
+          "variation": "+470740.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volatile",
+          "valeur": 18684625.0,
+          "xa": 6490.0,
+          "variation": "+287798.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_trx_status",
+          "kpi_type": "ratio",
+          "valeur": 12.0,
+          "xa": 6.0,
+          "variation": "+100.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 29139422.0,
+          "xa": 16697.0,
+          "variation": "+174418.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 2777273.0,
+          "xa": 1509.0,
+          "variation": "+183947.2%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 8694185.0,
+          "xa": 6697.0,
+          "variation": "+129722.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pct_success",
+          "kpi_type": "ratio",
+          "valeur": 24.668886645241788,
+          "xa": 66.5471329155812,
+          "variation": "-62.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_agent",
+          "kpi_type": "volume",
+          "valeur": 32569.0,
+          "xa": 1020.0,
+          "variation": "+3093.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_channel",
+          "kpi_type": "volume",
+          "valeur": 1390.0,
+          "xa": 49.5,
+          "variation": "+2708.1%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "corporate",
+          "kpi_type": "volatile",
+          "valeur": 118122161.0,
+          "xa": 25087.5,
+          "variation": "+470740.7%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_nationality",
+          "kpi_type": "volume",
+          "valeur": 249.0,
+          "xa": 25.0,
+          "variation": "+896.0%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-28",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-27",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-25",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-24",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "success",
+          "kpi_type": "volatile",
+          "valeur": 16216.0,
+          "xa": 32649.0,
+          "variation": "-50.3%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-24",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "failed",
+          "kpi_type": "volatile",
+          "valeur": 5291.0,
+          "xa": 3026.0,
+          "variation": "+74.9%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "rejected",
+          "kpi_type": "volatile",
+          "valeur": 20540.0,
+          "xa": 9580.0,
+          "variation": "+114.4%",
+          "datamart": "IRM_REGISTRATION"
+        },
+        {
+          "date": "2026-03-18",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "IRM_REGISTRATION"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 80,
+        "nb_warnings_total": 180,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "PROD_MSISDN_RGS_SNAP",
+      "statut": "✅ OK",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (1)",
+        "Volumétrie KO (3)",
+        "Trend anomalies (38)"
+      ],
+      "warnings": [],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 30,
+      "doublons": 0,
+      "jours_manquants": 1,
+      "projet": "RGS",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "4 KPI(s) hors tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn_deletion",
+          "kpi_type": "ratio",
+          "valeur": 14.0,
+          "xa": 6.0,
+          "variation": "+133.3%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn_deletion",
+          "kpi_type": "ratio",
+          "valeur": 13.0,
+          "xa": 3.6666666666666665,
+          "variation": "+254.5%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 6798.0,
+          "xa": 3878.3333333333335,
+          "variation": "+75.3%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 16897.0,
+          "xa": 2758.5,
+          "variation": "+512.5%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn",
+          "kpi_type": "volume",
+          "valeur": 6238.0,
+          "xa": 17126.0,
+          "variation": "-63.6%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn_deletion",
+          "kpi_type": "ratio",
+          "valeur": 15.0,
+          "xa": 6.5,
+          "variation": "+130.8%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 11631.0,
+          "xa": 1803.5,
+          "variation": "+544.9%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn_deletion",
+          "kpi_type": "ratio",
+          "valeur": 11.0,
+          "xa": 5.5,
+          "variation": "+100.0%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": -1918.0,
+          "xa": -210.5,
+          "variation": "-811.2%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-28",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn_deletion",
+          "kpi_type": "ratio",
+          "valeur": 5.0,
+          "xa": 3.0,
+          "variation": "+66.7%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-28",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 5228.0,
+          "xa": 3203.5,
+          "variation": "+63.2%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-27",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 4419.0,
+          "xa": 10497.0,
+          "variation": "-57.9%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 4843.0,
+          "xa": 674.0,
+          "variation": "+618.5%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-25",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn_deletion",
+          "kpi_type": "ratio",
+          "valeur": 10.0,
+          "xa": 3.0,
+          "variation": "+233.3%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-25",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 4746.0,
+          "xa": -1139.0,
+          "variation": "+516.7%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-24",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 887.0,
+          "xa": 11555.0,
+          "variation": "-92.3%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-24",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn",
+          "kpi_type": "volume",
+          "valeur": 14823.0,
+          "xa": 7775.0,
+          "variation": "+90.6%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-23",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn",
+          "kpi_type": "volume",
+          "valeur": 14706.0,
+          "xa": 8931.0,
+          "variation": "+64.7%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-23",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 2412.0,
+          "xa": 7478.0,
+          "variation": "-67.7%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn_deletion",
+          "kpi_type": "ratio",
+          "valeur": 2.0,
+          "xa": 5.0,
+          "variation": "-60.0%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": 955.0,
+          "xa": -1376.0,
+          "variation": "+169.4%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-21",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "churn",
+          "kpi_type": "volume",
+          "valeur": 18750.0,
+          "xa": 8264.0,
+          "variation": "+126.9%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-21",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn_deletion",
+          "kpi_type": "ratio",
+          "valeur": 1.0,
+          "xa": 5.0,
+          "variation": "-80.0%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-21",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "net_add",
+          "kpi_type": "volatile",
+          "valeur": -2331.0,
+          "xa": 8738.0,
+          "variation": "-126.7%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "churn_deletion",
+          "kpi_type": "ratio",
+          "valeur": 5.0,
+          "xa": 15.0,
+          "variation": "-66.7%",
+          "datamart": "PROD_MSISDN_RGS_SNAP"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 42,
+        "nb_warnings_total": 63,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "PROD_CXO_HOURLY_ANALYSIS",
+      "statut": "✅ OK",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Volumétrie KO (20)",
+        "Outliers (LOWS:5 HIGHS:0)",
+        "Trend anomalies (102)"
+      ],
+      "warnings": [],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "CXO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "critique",
+          "detail": "1 KPI(s) avec variation anormale le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "6 KPI(s) hors tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 0.0,
+          "xa": 156149.57627118644,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 152318.64406779662,
+          "xa": 6874.152542372882,
+          "variation": "+2115.8%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "PRET_XPRESS",
+          "kpi_type": "volume",
+          "valeur": 701100.0254237289,
+          "xa": 2186083.8654661016,
+          "variation": "-67.9%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 698305.0847457628,
+          "xa": 3796461.8644067794,
+          "variation": "-81.6%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "PRET_XPRESS",
+          "kpi_type": "volume",
+          "valeur": 980684.4279661018,
+          "xa": 2631645.912076272,
+          "variation": "-62.7%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 1170762.711864407,
+          "xa": 4304427.966101695,
+          "variation": "-72.8%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "PRET_XPRESS",
+          "kpi_type": "volume",
+          "valeur": 1217998.8305084745,
+          "xa": 2868616.24470339,
+          "variation": "-57.5%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 1712203.3898305085,
+          "xa": 7868961.864406779,
+          "variation": "-78.2%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 0.0,
+          "xa": 63559.322033898316,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 47091.52542372882,
+          "xa": 15366.384180790958,
+          "variation": "+206.5%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "AIRTIME",
+          "kpi_type": "volume",
+          "valeur": 9882226.271186441,
+          "xa": 6268792.655367232,
+          "variation": "+57.6%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "BILL_PAYMENT",
+          "kpi_type": "volume",
+          "valeur": 2788247.4576271186,
+          "xa": 1735232.0621468928,
+          "variation": "+60.7%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "REMITTANCE_IN",
+          "kpi_type": "volume",
+          "valeur": 5557094.056610171,
+          "xa": 3447754.12322034,
+          "variation": "+61.2%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "REMITTANCE_OUT",
+          "kpi_type": "volume",
+          "valeur": 2561090.6779661016,
+          "xa": 1643275.423728814,
+          "variation": "+55.9%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "ONLINE_PAYMENT",
+          "kpi_type": "volume",
+          "valeur": 8376467.79661017,
+          "xa": 5118602.259887006,
+          "variation": "+63.6%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 8140169.491525425,
+          "xa": 5184999.999999999,
+          "variation": "+57.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-08",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 32572.033898305082,
+          "xa": 121105.36723163842,
+          "variation": "-73.1%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-08",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 182203.3898305085,
+          "xa": 88872.03389830509,
+          "variation": "+105.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 0.0,
+          "xa": 128155.36723163842,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 110868.64406779662,
+          "xa": 41777.4011299435,
+          "variation": "+165.4%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "PRET_XPRESS",
+          "kpi_type": "volume",
+          "valeur": 1492814.1991525425,
+          "xa": 3100368.197740113,
+          "variation": "-51.9%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 12593.220338983052,
+          "xa": 142442.65536723167,
+          "variation": "-91.2%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 0.0,
+          "xa": 283317.5141242938,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 855847.4576271188,
+          "xa": 4886158.192090397,
+          "variation": "-82.5%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 846186.4406779661,
+          "xa": 4779887.005649717,
+          "variation": "-82.3%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 1514576.2711864407,
+          "xa": 5234378.531073446,
+          "variation": "-71.1%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 2734915.2542372886,
+          "xa": 9580310.734463276,
+          "variation": "-71.5%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 0.0,
+          "xa": 23049.576271186437,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "CASH_OUT",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 124097542.37288138,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "P2P",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 40383294.915254235,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "AIRTIME",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 9403188.983050847,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "BILL_PAYMENT",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 2602848.093220339,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "REMITTANCE_IN",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 5171631.18483051,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "REMITTANCE_OUT",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 2464913.135593221,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "ONLINE_PAYMENT",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 7677903.389830509,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "PRET_XPRESS",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 3318866.406779662,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "FACE_TO_FACE",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 5978738.559322035,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 2269406.779661017,
+          "xa": 6642796.610169491,
+          "variation": "-65.8%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 0.0,
+          "xa": 133308.05084745763,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 41268.64406779661,
+          "xa": 161023.72881355934,
+          "variation": "-74.4%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 0.0,
+          "xa": 192233.05084745763,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 11127457.627118643,
+          "xa": 2479703.3898305083,
+          "variation": "+348.7%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 8757203.389830511,
+          "xa": 2950635.593220339,
+          "variation": "+196.8%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 10097.457627118645,
+          "xa": 5880.508474576271,
+          "variation": "+71.7%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 249162.71186440677,
+          "xa": 105090.6779661017,
+          "variation": "+137.1%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 12918474.576271186,
+          "xa": 710593.220338983,
+          "variation": "+1718.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-28",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "REMITTANCE_OUT",
+          "kpi_type": "volume",
+          "valeur": 2299066.101694915,
+          "xa": 1352449.5762711866,
+          "variation": "+70.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-28",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 267810.1694915254,
+          "xa": 79665.25423728814,
+          "variation": "+236.2%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-28",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 12630338.983050847,
+          "xa": 1536398.3050847459,
+          "variation": "+722.1%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-27",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 23503389.830508474,
+          "xa": 2618771.1864406783,
+          "variation": "+797.5%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-27",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 23613.559322033896,
+          "xa": 58463.983050847455,
+          "variation": "-59.6%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 9647796.61016949,
+          "xa": 3637796.6101694913,
+          "variation": "+165.2%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-23",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 39609.32203389831,
+          "xa": 217113.55932203395,
+          "variation": "-81.8%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 339406.7796610169,
+          "xa": 1081779.6610169492,
+          "variation": "-68.6%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-21",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "MTN_HOME_UNLIMITED",
+          "kpi_type": "volatile",
+          "valeur": 0.0,
+          "xa": 159330.5084745763,
+          "variation": "-100.0%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-21",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 997288.1355932205,
+          "xa": 2075508.4745762714,
+          "variation": "-51.9%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "CASH_IN",
+          "kpi_type": "volatile",
+          "valeur": 10455.932203389832,
+          "xa": 106472.03389830508,
+          "variation": "-90.2%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "MTNPRO",
+          "kpi_type": "volatile",
+          "valeur": 1074830.5084745763,
+          "xa": 4162711.8644067803,
+          "variation": "-74.2%",
+          "datamart": "PROD_CXO_HOURLY_ANALYSIS"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 127,
+        "nb_warnings_total": 125,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "LOCATION_SUBS",
+      "statut": "✅ OK",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Jours manquants (2)",
+        "Outliers (LOWS:1 HIGHS:0)"
+      ],
+      "warnings": [],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 24,
+      "doublons": 0,
+      "jours_manquants": 2,
+      "projet": "GEO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "ok",
+          "detail": "Tendance normale le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-03-21",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "LOCATION_SUBS"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "LOCATION_SUBS"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 3,
+        "nb_warnings_total": 0,
+        "score_stabilite": 85,
+        "niveau": "instable"
+      }
+    },
+    {
+      "nom": "PROD_BANDEVALUE_CELL",
+      "statut": "✅ OK",
+      "nb_critiques": 1,
+      "nb_warnings": 0,
+      "nb_ok": 6,
+      "critiques": [
+        "Jours manquants (5)"
+      ],
+      "warnings": [],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 26,
+      "doublons": 0,
+      "jours_manquants": 5,
+      "projet": "RESEAU",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "ok",
+          "detail": "Tendance normale le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-03-19",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_BANDEVALUE_CELL"
+        },
+        {
+          "date": "2026-03-18",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_BANDEVALUE_CELL"
+        },
+        {
+          "date": "2026-03-17",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_BANDEVALUE_CELL"
+        },
+        {
+          "date": "2026-03-16",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_BANDEVALUE_CELL"
+        },
+        {
+          "date": "2026-03-15",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_BANDEVALUE_CELL"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 5,
+        "nb_warnings_total": 0,
+        "score_stabilite": 75,
+        "niveau": "instable"
+      }
+    },
+    {
+      "nom": "MOMO_TRANSACTION",
+      "statut": "✅ OK",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Jours manquants (2)",
+        "Trend anomalies (23)"
+      ],
+      "warnings": [],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 29,
+      "doublons": 0,
+      "jours_manquants": 2,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "2 KPI(s) hors tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-03-26",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "MOMO_TRANSACTION"
+        },
+        {
+          "date": "2026-03-25",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "MOMO_TRANSACTION"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 25,
+        "nb_warnings_total": 27,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "PROD_RGS_COMPETITORS",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Outliers (LOWS:0 HIGHS:3)",
+        "Trend anomalies (6)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-04-11",
+      "derniere_date": "2026-04-11",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "COMP",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-11"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-11"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "critique",
+          "detail": "1 jour(s) manquant(s) depuis 2026-04-11"
+        },
+        {
+          "check": "Freshness",
+          "statut": "warning",
+          "detail": "2j de retard"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-11"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-11"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "4 KPI(s) hors tendance le 2026-04-11"
+        }
+      ],
+      "anomalies_detail": [],
+      "sante_periode": {
+        "nb_anomalies_total": 9,
+        "nb_warnings_total": 10,
+        "score_stabilite": 35,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "KYC_PRIMARY_SIM_SCORING",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Outliers (LOWS:1 HIGHS:0)",
+        "Trend anomalies (1)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-04-11",
+      "derniere_date": "2026-04-11",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "KYC",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-11"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-11"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "critique",
+          "detail": "1 jour(s) manquant(s) depuis 2026-04-11"
+        },
+        {
+          "check": "Freshness",
+          "statut": "warning",
+          "detail": "2j de retard"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-11"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-11"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "ok",
+          "detail": "Tendance normale le 2026-04-11"
+        }
+      ],
+      "anomalies_detail": [],
+      "sante_periode": {
+        "nb_anomalies_total": 2,
+        "nb_warnings_total": 1,
+        "score_stabilite": 88,
+        "niveau": "instable"
+      }
+    },
+    {
+      "nom": "ECW_EOD_TRANSACTIONS",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "-",
+      "derniere_date": "-",
+      "nb_jours": 0,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [],
+      "anomalies_detail": [],
+      "sante_periode": {
+        "nb_anomalies_total": 0,
+        "nb_warnings_total": 0,
+        "score_stabilite": 100,
+        "niveau": "stable"
+      }
+    },
+    {
+      "nom": "EWP_USER_ACC_BAL",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "-",
+      "derniere_date": "-",
+      "nb_jours": 0,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [],
+      "anomalies_detail": [],
+      "sante_periode": {
+        "nb_anomalies_total": 0,
+        "nb_warnings_total": 0,
+        "score_stabilite": 100,
+        "niveau": "stable"
+      }
+    },
+    {
+      "nom": "PROD_HD_MOMO_REFILL_TRX",
+      "statut": "✅ OK",
+      "nb_critiques": 3,
+      "nb_warnings": 1,
+      "nb_ok": 3,
+      "critiques": [
+        "Jours manquants (1)",
+        "Outliers (LOWS:0 HIGHS:1)",
+        "Trend anomalies (12)"
+      ],
+      "warnings": [
+        "Volumétrie (9 warnings)"
+      ],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 30,
+      "doublons": 0,
+      "jours_manquants": 1,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "1 KPI(s) hors tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_amount",
+          "kpi_type": "volume",
+          "valeur": 460000.0,
+          "xa": 216666.66666666666,
+          "variation": "+112.3%",
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        },
+        {
+          "date": "2026-04-03",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_amount",
+          "kpi_type": "volume",
+          "valeur": 500000.0,
+          "xa": 238333.33333333334,
+          "variation": "+109.8%",
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_amount",
+          "kpi_type": "volume",
+          "valeur": 465000.0,
+          "xa": 300150.0,
+          "variation": "+54.9%",
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_amount",
+          "kpi_type": "volume",
+          "valeur": 500000.0,
+          "xa": 321500.0,
+          "variation": "+55.5%",
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_amount",
+          "kpi_type": "volume",
+          "valeur": 250000.0,
+          "xa": 90000.0,
+          "variation": "+177.8%",
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_amount",
+          "kpi_type": "volume",
+          "valeur": 150300.0,
+          "xa": 450000.0,
+          "variation": "-66.6%",
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        },
+        {
+          "date": "2026-03-24",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_amount",
+          "kpi_type": "volume",
+          "valeur": 475000.0,
+          "xa": 100000.0,
+          "variation": "+375.0%",
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        },
+        {
+          "date": "2026-03-23",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_amount",
+          "kpi_type": "volume",
+          "valeur": 193000.0,
+          "xa": 450000.0,
+          "variation": "-57.1%",
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "max_amount",
+          "kpi_type": "volume",
+          "valeur": 85000.0,
+          "xa": 480000.0,
+          "variation": "-82.3%",
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        },
+        {
+          "date": "2026-03-15",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_HD_MOMO_REFILL_TRX"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 14,
+        "nb_warnings_total": 25,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "KYC_HIGH_CLTV_SCORING",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 1,
+      "nb_warnings": 1,
+      "nb_ok": 5,
+      "critiques": [
+        "Trend anomalies (36)"
+      ],
+      "warnings": [
+        "Volumétrie (6 warnings)"
+      ],
+      "freshness": "2j retard — 2026-04-11",
+      "derniere_date": "2026-04-11",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "KYC",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-11"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-11"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "critique",
+          "detail": "1 jour(s) manquant(s) depuis 2026-04-11"
+        },
+        {
+          "check": "Freshness",
+          "statut": "warning",
+          "detail": "2j de retard"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-11"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-11"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "ok",
+          "detail": "Tendance normale le 2026-04-11"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "volume",
+          "kpi_type": "volume",
+          "valeur": 11118.0,
+          "xa": 5788.5,
+          "variation": "+92.1%",
+          "datamart": "KYC_HIGH_CLTV_SCORING"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_msisdn",
+          "kpi_type": "volume",
+          "valeur": 11118.0,
+          "xa": 5788.5,
+          "variation": "+92.1%",
+          "datamart": "KYC_HIGH_CLTV_SCORING"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "quality_acquisition",
+          "kpi_type": "volume",
+          "valeur": 7994.0,
+          "xa": 4194.5,
+          "variation": "+90.6%",
+          "datamart": "KYC_HIGH_CLTV_SCORING"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "flag_multi_imei",
+          "kpi_type": "volume",
+          "valeur": 73560.0,
+          "xa": 36290.0,
+          "variation": "+102.7%",
+          "datamart": "KYC_HIGH_CLTV_SCORING"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "flag_first_time_new",
+          "kpi_type": "volume",
+          "valeur": 213780.0,
+          "xa": 110550.0,
+          "variation": "+93.4%",
+          "datamart": "KYC_HIGH_CLTV_SCORING"
+        },
+        {
+          "date": "2026-03-21",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "flag_multi_imei",
+          "kpi_type": "volume",
+          "valeur": 75410.0,
+          "xa": 49380.0,
+          "variation": "+52.7%",
+          "datamart": "KYC_HIGH_CLTV_SCORING"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 36,
+        "nb_warnings_total": 57,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "PROD_CUSTOMER_DATA_KPIS",
+      "statut": "✅ OK",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Outliers (LOWS:9 HIGHS:2)",
+        "Trend anomalies (3)"
+      ],
+      "warnings": [
+        "Volumétrie (13 warnings)"
+      ],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "DATA",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "ok",
+          "detail": "Tendance normale le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "voice_user1",
+          "kpi_type": "volume",
+          "valeur": 1650496.0,
+          "xa": 1056961.6666666667,
+          "variation": "+56.2%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "voice_user7",
+          "kpi_type": "volume",
+          "valeur": 3032199.0,
+          "xa": 1995150.6666666667,
+          "variation": "+52.0%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "voice_user90",
+          "kpi_type": "volume",
+          "valeur": 5411022.0,
+          "xa": 3579886.6666666665,
+          "variation": "+51.2%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "data_only_users",
+          "kpi_type": "volume",
+          "valeur": 749633.0,
+          "xa": 1696234.6666666667,
+          "variation": "-55.8%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "voice_user1",
+          "kpi_type": "volume",
+          "valeur": 1588326.0,
+          "xa": 791279.5,
+          "variation": "+100.7%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "voice_user7",
+          "kpi_type": "volume",
+          "valeur": 2983207.0,
+          "xa": 1501122.5,
+          "variation": "+98.7%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "voice_user30",
+          "kpi_type": "volume",
+          "valeur": 4258280.0,
+          "xa": 2143454.0,
+          "variation": "+98.7%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "voice_user90",
+          "kpi_type": "volume",
+          "valeur": 5378750.0,
+          "xa": 2680455.0,
+          "variation": "+100.7%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "voice_avs30",
+          "kpi_type": "volume",
+          "valeur": 4211946.0,
+          "xa": 2120482.0,
+          "variation": "+98.6%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pct_voice_user30",
+          "kpi_type": "ratio",
+          "valeur": 70.19356523269994,
+          "xa": 35.37525059038409,
+          "variation": "+98.4%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "data_only_users",
+          "kpi_type": "volume",
+          "valeur": 733844.0,
+          "xa": 2177430.0,
+          "variation": "-66.3%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "voice_only_users",
+          "kpi_type": "volume",
+          "valeur": 1387677.0,
+          "xa": 687316.0,
+          "variation": "+101.9%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "data_only_users",
+          "kpi_type": "volume",
+          "valeur": 719231.0,
+          "xa": 3635629.0,
+          "variation": "-80.2%",
+          "datamart": "PROD_CUSTOMER_DATA_KPIS"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 14,
+        "nb_warnings_total": 58,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "PROD_IT_CGI_DATA",
+      "statut": "✅ OK",
+      "nb_critiques": 1,
+      "nb_warnings": 1,
+      "nb_ok": 5,
+      "critiques": [
+        "Trend anomalies (11)"
+      ],
+      "warnings": [
+        "Volumétrie (1 warnings)"
+      ],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "CGI_DATA",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "1 KPI(s) hors tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Short-Code",
+          "kpi_type": "volume",
+          "valeur": 3272.0,
+          "xa": 2129.0,
+          "variation": "+53.7%",
+          "datamart": "PROD_IT_CGI_DATA"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 11,
+        "nb_warnings_total": 13,
+        "score_stabilite": 19,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "FIN_LOG",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Doublons (2)",
+        "Volumétrie KO (6)",
+        "Trend anomalies (24)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-04-11",
+      "derniere_date": "2026-04-11",
+      "nb_jours": 16,
+      "doublons": 2,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-11"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-11"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "critique",
+          "detail": "1 jour(s) manquant(s) depuis 2026-04-11"
+        },
+        {
+          "check": "Freshness",
+          "statut": "warning",
+          "detail": "2j de retard"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "critique",
+          "detail": "2 KPI(s) avec variation anormale le 2026-04-11"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-11"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "2 KPI(s) hors tendance le 2026-04-11"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "total_amount",
+          "kpi_type": "volatile",
+          "valeur": 748751671526628.0,
+          "xa": 6.666666666666669e+33,
+          "variation": "-100.0%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "avg_amount",
+          "kpi_type": "volatile",
+          "valeur": 29339456.440776203,
+          "xa": 2.5071264756680066e+26,
+          "variation": "-100.0%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "total_amount",
+          "kpi_type": "volatile",
+          "valeur": 646122908009303.0,
+          "xa": 1.0000000000428649e+29,
+          "variation": "-100.0%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "avg_amount",
+          "kpi_type": "volatile",
+          "valeur": 25225221.422793493,
+          "xa": 3.79652249186297e+21,
+          "variation": "-100.0%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-08",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_amount",
+          "kpi_type": "volatile",
+          "valeur": 4.377585586525624e+18,
+          "xa": 6667402011669218.0,
+          "variation": "+65556.5%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-08",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "avg_amount",
+          "kpi_type": "volatile",
+          "valeur": 177429459804.45584,
+          "xa": 251948430.26997396,
+          "variation": "+70322.9%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_amount",
+          "kpi_type": "volatile",
+          "valeur": 1.3915763682002694e+16,
+          "xa": 3.60234965727384e+16,
+          "variation": "-61.4%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "avg_amount",
+          "kpi_type": "volatile",
+          "valeur": 552961954.371547,
+          "xa": 1399043708.288879,
+          "variation": "-60.5%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_amount",
+          "kpi_type": "volatile",
+          "valeur": 1.000006539728474e+20,
+          "xa": 5.0255127332378886e+17,
+          "variation": "+19798.6%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "avg_amount",
+          "kpi_type": "volatile",
+          "valeur": 4197182423542.522,
+          "xa": 19634731751.048286,
+          "variation": "+21276.3%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_amount",
+          "kpi_type": "volatile",
+          "valeur": 9.645743271898837e+18,
+          "xa": 1279895162525708.0,
+          "variation": "+753535.4%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-05",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "avg_amount",
+          "kpi_type": "volatile",
+          "valeur": 422033226611.6593,
+          "xa": 58166783.76079914,
+          "variation": "+725457.1%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "total_amount",
+          "kpi_type": "volatile",
+          "valeur": 2.0000000000000008e+34,
+          "xa": 152102201333010.0,
+          "variation": "+13149053613111322345472.0%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "avg_amount",
+          "kpi_type": "volatile",
+          "valeur": 7.52137942700402e+26,
+          "xa": 6132746.243253774,
+          "variation": "+12264292583893859565568.0%",
+          "datamart": "FIN_LOG"
+        },
+        {
+          "date": "2026-03-28",
+          "type": "Doublons",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FIN_LOG"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 32,
+        "nb_warnings_total": 33,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "EWP_SYS_ACC_BAL",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "-",
+      "derniere_date": "-",
+      "nb_jours": 0,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [],
+      "anomalies_detail": [],
+      "sante_periode": {
+        "nb_anomalies_total": 0,
+        "nb_warnings_total": 0,
+        "score_stabilite": 100,
+        "niveau": "stable"
+      }
+    },
+    {
+      "nom": "BSL_CUSTOMERSUBJECT",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (2)",
+        "Trend anomalies (14)"
+      ],
+      "warnings": [],
+      "freshness": "❌ 11j sans mise à jour — 2026-04-02",
+      "derniere_date": "2026-04-02",
+      "nb_jours": 30,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "BSL",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-02"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-02"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "critique",
+          "detail": "10 jour(s) manquant(s) depuis 2026-04-02"
+        },
+        {
+          "check": "Freshness",
+          "statut": "critique",
+          "detail": "❌ 11j sans mise à jour"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-02"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-02"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "1 KPI(s) hors tendance le 2026-04-02"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-03-27",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "smartphone_users",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 7968746.333333333,
+          "variation": "-100.0%",
+          "datamart": "BSL_CUSTOMERSUBJECT"
+        },
+        {
+          "date": "2026-03-27",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_rev_in",
+          "kpi_type": "volume",
+          "valeur": 498996.5720959999,
+          "xa": 1152001.9141550001,
+          "variation": "-56.7%",
+          "datamart": "BSL_CUSTOMERSUBJECT"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "smartphone_users",
+          "kpi_type": "volume",
+          "valeur": 0.0,
+          "xa": 7962159.333333333,
+          "variation": "-100.0%",
+          "datamart": "BSL_CUSTOMERSUBJECT"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 16,
+        "nb_warnings_total": 22,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "FACT_MOMO_ALL_POWER_BI",
+      "statut": "✅ OK",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (1)",
+        "Trend anomalies (28)"
+      ],
+      "warnings": [
+        "Volumétrie (5 warnings)"
+      ],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 30,
+      "doublons": 0,
+      "jours_manquants": 1,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "5 KPI(s) hors tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pret_xpress_vol",
+          "kpi_type": "volume",
+          "valeur": 17767.0,
+          "xa": 68987.25,
+          "variation": "-74.2%",
+          "datamart": "FACT_MOMO_ALL_POWER_BI"
+        },
+        {
+          "date": "2026-04-10",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pret_xpress_vol",
+          "kpi_type": "volume",
+          "valeur": 21426.0,
+          "xa": 70991.0,
+          "variation": "-69.8%",
+          "datamart": "FACT_MOMO_ALL_POWER_BI"
+        },
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pret_xpress_vol",
+          "kpi_type": "volume",
+          "valeur": 22064.0,
+          "xa": 69583.66666666667,
+          "variation": "-68.3%",
+          "datamart": "FACT_MOMO_ALL_POWER_BI"
+        },
+        {
+          "date": "2026-04-08",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pret_xpress_vol",
+          "kpi_type": "volume",
+          "valeur": 24100.0,
+          "xa": 66047.66666666667,
+          "variation": "-63.5%",
+          "datamart": "FACT_MOMO_ALL_POWER_BI"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "pret_xpress_vol",
+          "kpi_type": "volume",
+          "valeur": 26656.0,
+          "xa": 78515.66666666667,
+          "variation": "-66.1%",
+          "datamart": "FACT_MOMO_ALL_POWER_BI"
+        },
+        {
+          "date": "2026-03-15",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_ALL_POWER_BI"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 29,
+        "nb_warnings_total": 51,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "FACT_MOMO_NON_FINAN",
+      "statut": "✅ OK",
+      "nb_critiques": 1,
+      "nb_warnings": 1,
+      "nb_ok": 5,
+      "critiques": [
+        "Jours manquants (2)"
+      ],
+      "warnings": [
+        "Trend (4 warnings)"
+      ],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 29,
+      "doublons": 0,
+      "jours_manquants": 2,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "warning",
+          "detail": "1 KPI(s) en vigilance tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-03-16",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_NON_FINAN"
+        },
+        {
+          "date": "2026-03-15",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_NON_FINAN"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 2,
+        "nb_warnings_total": 4,
+        "score_stabilite": 82,
+        "niveau": "instable"
+      }
+    },
+    {
+      "nom": "PROD_CXO_BI",
+      "statut": "✅ OK",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Volumétrie KO (3)",
+        "Trend anomalies (37)"
+      ],
+      "warnings": [
+        "Complétude (10 colonne(s) en warning)"
+      ],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "CXO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "4 KPI(s) hors tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-11",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Daily_Deletion",
+          "kpi_type": "ratio",
+          "valeur": 14.0,
+          "xa": 6.0,
+          "variation": "+133.3%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 6785.0,
+          "xa": 3874.6666666666665,
+          "variation": "+75.1%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Daily_Deletion",
+          "kpi_type": "ratio",
+          "valeur": 13.0,
+          "xa": 3.6666666666666665,
+          "variation": "+254.5%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 16890.0,
+          "xa": 2747.0,
+          "variation": "+514.9%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "DailyChurn",
+          "kpi_type": "volume",
+          "valeur": 6238.0,
+          "xa": 17126.0,
+          "variation": "-63.6%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 11616.0,
+          "xa": 1797.0,
+          "variation": "+546.4%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Daily_Deletion",
+          "kpi_type": "ratio",
+          "valeur": 15.0,
+          "xa": 6.5,
+          "variation": "+130.8%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-31",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Daily_Deletion",
+          "kpi_type": "ratio",
+          "valeur": 11.0,
+          "xa": 5.5,
+          "variation": "+100.0%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": -1920.0,
+          "xa": -214.0,
+          "variation": "-797.2%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-28",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 5223.0,
+          "xa": 3200.5,
+          "variation": "+63.2%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-28",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Daily_Deletion",
+          "kpi_type": "ratio",
+          "valeur": 5.0,
+          "xa": 3.0,
+          "variation": "+66.7%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-27",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 4408.0,
+          "xa": 10487.0,
+          "variation": "-58.0%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-26",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 4830.0,
+          "xa": 664.0,
+          "variation": "+627.4%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-25",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 4736.0,
+          "xa": -1142.0,
+          "variation": "+514.7%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-25",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Daily_Deletion",
+          "kpi_type": "ratio",
+          "valeur": 10.0,
+          "xa": 3.0,
+          "variation": "+233.3%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-24",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 883.0,
+          "xa": 13886.0,
+          "variation": "-93.6%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-24",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "DailyChurn",
+          "kpi_type": "volume",
+          "valeur": 14823.0,
+          "xa": 7775.0,
+          "variation": "+90.6%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-23",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "DailyChurn",
+          "kpi_type": "volume",
+          "valeur": 14706.0,
+          "xa": 8931.0,
+          "variation": "+64.7%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-23",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 2400.0,
+          "xa": 7470.0,
+          "variation": "-67.9%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": 953.0,
+          "xa": -1381.0,
+          "variation": "+169.0%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-22",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Daily_Deletion",
+          "kpi_type": "ratio",
+          "valeur": 2.0,
+          "xa": 5.0,
+          "variation": "-60.0%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-21",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "DailyChurn",
+          "kpi_type": "volume",
+          "valeur": 18750.0,
+          "xa": 8264.0,
+          "variation": "+126.9%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-21",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "NetAdd",
+          "kpi_type": "volatile",
+          "valeur": -2332.0,
+          "xa": 8733.0,
+          "variation": "-126.7%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-21",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Daily_Deletion",
+          "kpi_type": "ratio",
+          "valeur": 1.0,
+          "xa": 5.0,
+          "variation": "-80.0%",
+          "datamart": "PROD_CXO_BI"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "Daily_Deletion",
+          "kpi_type": "ratio",
+          "valeur": 5.0,
+          "xa": 15.0,
+          "variation": "-66.7%",
+          "datamart": "PROD_CXO_BI"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 40,
+        "nb_warnings_total": 63,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "FACT_MOMO_NON_FINAN_VALUE",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 1,
+      "nb_warnings": 1,
+      "nb_ok": 5,
+      "critiques": [
+        "Complétude (28 colonne(s) critique(s))"
+      ],
+      "warnings": [
+        "Trend (4 warnings)"
+      ],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "critique",
+          "detail": "28 valeur(s) nulle(s) sur 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume normal le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "ok",
+          "detail": "Tendance normale le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [],
+      "sante_periode": {
+        "nb_anomalies_total": 0,
+        "nb_warnings_total": 4,
+        "score_stabilite": 92,
+        "niveau": "stable"
+      }
+    },
+    {
+      "nom": "FEEDS_AUDIT",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (1)",
+        "Trend anomalies (14)"
+      ],
+      "warnings": [],
+      "freshness": "❌ 4j sans mise à jour — 2026-04-09",
+      "derniere_date": "2026-04-09",
+      "nb_jours": 13,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-09"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-09"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "critique",
+          "detail": "3 jour(s) manquant(s) depuis 2026-04-09"
+        },
+        {
+          "check": "Freshness",
+          "statut": "critique",
+          "detail": "❌ 4j sans mise à jour"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "critique",
+          "detail": "1 KPI(s) avec variation anormale le 2026-04-09"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-09"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "3 KPI(s) hors tendance le 2026-04-09"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-09",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "update_ops",
+          "kpi_type": "volatile",
+          "valeur": 43482.0,
+          "xa": 5275.0,
+          "variation": "+724.3%",
+          "datamart": "FEEDS_AUDIT"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "update_ops",
+          "kpi_type": "volatile",
+          "valeur": 20389.0,
+          "xa": 5564.0,
+          "variation": "+266.4%",
+          "datamart": "FEEDS_AUDIT"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "update_ops",
+          "kpi_type": "volatile",
+          "valeur": 31734.0,
+          "xa": 5762.0,
+          "variation": "+450.7%",
+          "datamart": "FEEDS_AUDIT"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "distinct_profile",
+          "kpi_type": "ratio",
+          "valeur": 18.0,
+          "xa": 45.0,
+          "variation": "-60.0%",
+          "datamart": "FEEDS_AUDIT"
+        },
+        {
+          "date": "2026-04-04",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "update_ops",
+          "kpi_type": "volatile",
+          "valeur": 29673.0,
+          "xa": 3793.0,
+          "variation": "+682.3%",
+          "datamart": "FEEDS_AUDIT"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 15,
+        "nb_warnings_total": 30,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "PROD_EBU_CUG_TRAFFIC",
+      "statut": "✅ OK",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (5)",
+        "Volumétrie KO (1)",
+        "Trend anomalies (2)"
+      ],
+      "warnings": [],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 26,
+      "doublons": 0,
+      "jours_manquants": 5,
+      "projet": "EBU",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "warning",
+          "detail": "3 KPI(s) en vigilance tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "total_usages",
+          "kpi_type": "volume",
+          "valeur": 71805970.80161043,
+          "xa": 32035563.207755715,
+          "variation": "+124.1%",
+          "datamart": "PROD_EBU_CUG_TRAFFIC"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_usages",
+          "kpi_type": "volume",
+          "valeur": 37882254.67913909,
+          "xa": 24152113.79030324,
+          "variation": "+56.8%",
+          "datamart": "PROD_EBU_CUG_TRAFFIC"
+        },
+        {
+          "date": "2026-03-27",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_usages",
+          "kpi_type": "volume",
+          "valeur": 53007798.331635654,
+          "xa": 31862681.132346433,
+          "variation": "+66.4%",
+          "datamart": "PROD_EBU_CUG_TRAFFIC"
+        },
+        {
+          "date": "2026-03-19",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_EBU_CUG_TRAFFIC"
+        },
+        {
+          "date": "2026-03-18",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_EBU_CUG_TRAFFIC"
+        },
+        {
+          "date": "2026-03-17",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_EBU_CUG_TRAFFIC"
+        },
+        {
+          "date": "2026-03-16",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_EBU_CUG_TRAFFIC"
+        },
+        {
+          "date": "2026-03-15",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "PROD_EBU_CUG_TRAFFIC"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 8,
+        "nb_warnings_total": 25,
+        "score_stabilite": 10,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "FACT_MOMO_PARTNE",
+      "statut": "✅ OK",
+      "nb_critiques": 4,
+      "nb_warnings": 0,
+      "nb_ok": 3,
+      "critiques": [
+        "Doublons (4)",
+        "Jours manquants (5)",
+        "Volumétrie KO (2)",
+        "Trend anomalies (27)"
+      ],
+      "warnings": [],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 28,
+      "doublons": 4,
+      "jours_manquants": 5,
+      "projet": "MOMO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "warning",
+          "detail": "1 KPI(s) avec variation suspecte le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "critique",
+          "detail": "6 KPI(s) hors tendance le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-04-12",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 156920.0,
+          "xa": 7773.333333333333,
+          "variation": "+1918.7%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-04-08",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 32572.0,
+          "xa": 119822.5,
+          "variation": "-72.8%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-04-07",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 111318.0,
+          "xa": 43061.5,
+          "variation": "+158.5%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-04-06",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 12685.0,
+          "xa": 105462.5,
+          "variation": "-88.0%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-04-02",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 131847.0,
+          "xa": 25855.0,
+          "variation": "+409.9%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-04-01",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 41269.0,
+          "xa": 198376.0,
+          "variation": "-79.2%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-30",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 171152.0,
+          "xa": 39773.0,
+          "variation": "+330.3%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-29",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 12356.0,
+          "xa": 5310.0,
+          "variation": "+132.7%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-27",
+          "type": "Volumétrie",
+          "severite": "warning",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 23612.0,
+          "xa": 74500.66666666667,
+          "variation": "-68.3%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Volumétrie",
+          "severite": "critique",
+          "kpi": "total_fees_ci",
+          "kpi_type": "volatile",
+          "valeur": 10456.0,
+          "xa": 106523.0,
+          "variation": "-90.2%",
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-19",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-18",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-17",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-16",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-15",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-14",
+          "type": "Doublons",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_PARTNE"
+        },
+        {
+          "date": "2026-03-13",
+          "type": "Doublons",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "FACT_MOMO_PARTNE"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 38,
+        "nb_warnings_total": 51,
+        "score_stabilite": 0,
+        "niveau": "critique"
+      }
+    },
+    {
+      "nom": "LOCATION_SUBS_HIST",
+      "statut": "✅ OK",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Jours manquants (3)",
+        "Outliers (LOWS:3 HIGHS:0)"
+      ],
+      "warnings": [],
+      "freshness": "À jour — 2026-04-12",
+      "derniere_date": "2026-04-12",
+      "nb_jours": 28,
+      "doublons": 0,
+      "jours_manquants": 3,
+      "projet": "GEO",
+      "description": "",
+      "snapshot_jour": [
+        {
+          "check": "Complétude",
+          "statut": "ok",
+          "detail": "Aucune valeur nulle le 2026-04-12"
+        },
+        {
+          "check": "Doublons",
+          "statut": "ok",
+          "detail": "Aucun doublon le 2026-04-12"
+        },
+        {
+          "check": "Jours manquants",
+          "statut": "ok",
+          "detail": "Série continue jusqu'au 2026-04-12"
+        },
+        {
+          "check": "Freshness",
+          "statut": "ok",
+          "detail": "À jour — 2026-04-12"
+        },
+        {
+          "check": "Volumétrie",
+          "statut": "ok",
+          "detail": "Volume dans les seuils le 2026-04-12"
+        },
+        {
+          "check": "Outliers Z-score",
+          "statut": "ok",
+          "detail": "Aucune valeur aberrante le 2026-04-12"
+        },
+        {
+          "check": "Trend MM7",
+          "statut": "ok",
+          "detail": "Tendance normale le 2026-04-12"
+        }
+      ],
+      "anomalies_detail": [
+        {
+          "date": "2026-03-21",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "LOCATION_SUBS_HIST"
+        },
+        {
+          "date": "2026-03-20",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "LOCATION_SUBS_HIST"
+        },
+        {
+          "date": "2026-03-17",
+          "type": "Jours manquants",
+          "severite": "critique",
+          "kpi": null,
+          "valeur": null,
+          "xa": null,
+          "variation": null,
+          "datamart": "LOCATION_SUBS_HIST"
+        }
+      ],
+      "sante_periode": {
+        "nb_anomalies_total": 6,
+        "nb_warnings_total": 0,
+        "score_stabilite": 70,
+        "niveau": "instable"
+      }
+    }
+  ]
+}

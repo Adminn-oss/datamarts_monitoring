@@ -1,0 +1,334 @@
+{
+  "run_date": "2026-03-17 09:36:33",
+  "nb_datamarts": 18,
+  "global": {
+    "nb_ok": 0,
+    "nb_warn": 2,
+    "nb_fail": 16
+  },
+  "datamarts": [
+    {
+      "nom": "FACT_MOMO_NON_FINAN",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+      "derniere_date": "2026-03-13",
+      "nb_jours": 1,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "FACT_MOMO_NON_FINAN_VALUE",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 1,
+      "nb_warnings": 0,
+      "nb_ok": 6,
+      "critiques": [
+        "Doublons (2)"
+      ],
+      "warnings": [],
+      "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+      "derniere_date": "2026-03-13",
+      "nb_jours": 2,
+      "doublons": 2,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "FACT_MOMO_PARTNE",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+      "derniere_date": "2026-03-13",
+      "nb_jours": 1,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "PROD_CXO_BI",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (6)",
+        "Trend anomalies (6)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-16",
+      "derniere_date": "2026-03-16",
+      "nb_jours": 4,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "CXO",
+      "description": ""
+    },
+    {
+      "nom": "LOCATION_SUBS",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-16",
+      "derniere_date": "2026-03-16",
+      "nb_jours": 1,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "GEO",
+      "description": ""
+    },
+    {
+      "nom": "PROD_MSISDN_RGS_SNAP",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (7)",
+        "Trend anomalies (8)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-16",
+      "derniere_date": "2026-03-16",
+      "nb_jours": 4,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "RGS",
+      "description": ""
+    },
+    {
+      "nom": "PROD_EBU_CUG_TRAFFIC",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+      "derniere_date": "2026-03-13",
+      "nb_jours": 1,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "EBU",
+      "description": ""
+    },
+    {
+      "nom": "PROD_CUSTOMER_DATA_KPIS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (16)",
+        "Trend anomalies (16)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-16",
+      "derniere_date": "2026-03-16",
+      "nb_jours": 4,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "DATA",
+      "description": ""
+    },
+    {
+      "nom": "KYC_PRIMARY_SIM_SCORING",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (8)",
+        "Trend anomalies (8)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-16",
+      "derniere_date": "2026-03-16",
+      "nb_jours": 8,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "KYC",
+      "description": ""
+    },
+    {
+      "nom": "FACT_MOMO_ALL_POWER_BI",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 1,
+      "nb_warnings": 0,
+      "nb_ok": 6,
+      "critiques": [
+        "Doublons (3)"
+      ],
+      "warnings": [],
+      "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+      "derniere_date": "2026-03-13",
+      "nb_jours": 3,
+      "doublons": 3,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "PROD_HD_MOMO_REFILL_TRX",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+      "derniere_date": "2026-03-13",
+      "nb_jours": 1,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "PROD_CXO_HOURLY_ANALYSIS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (20)",
+        "Trend anomalies (20)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-16",
+      "derniere_date": "2026-03-16",
+      "nb_jours": 8,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "CXO",
+      "description": ""
+    },
+    {
+      "nom": "KYC_HIGH_CLTV_SCORING",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (7)",
+        "Trend anomalies (11)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-16",
+      "derniere_date": "2026-03-16",
+      "nb_jours": 8,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "KYC",
+      "description": ""
+    },
+    {
+      "nom": "LOCATION_SUBS_HIST",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-16",
+      "derniere_date": "2026-03-16",
+      "nb_jours": 4,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "GEO",
+      "description": ""
+    },
+    {
+      "nom": "PROD_IT_CGI_DATA",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 4,
+      "nb_warnings": 0,
+      "nb_ok": 3,
+      "critiques": [
+        "Doublons (62)",
+        "Volumétrie KO (27)",
+        "Outliers (LOWS:3 HIGHS:0)",
+        "Trend anomalies (52)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-16",
+      "derniere_date": "2026-03-16",
+      "nb_jours": 95,
+      "doublons": 62,
+      "jours_manquants": 0,
+      "projet": "CGI_DATA",
+      "description": ""
+    },
+    {
+      "nom": "PROD_RGS_COMPETITORS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (1)",
+        "Trend anomalies (3)"
+      ],
+      "warnings": [
+        "Volumétrie (3 warnings)"
+      ],
+      "freshness": "2j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 5,
+      "doublons": 0,
+      "jours_manquants": 1,
+      "projet": "COMP",
+      "description": ""
+    },
+    {
+      "nom": "BENIN_WHO_SEES_WHO_V2",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (1)",
+        "Trend anomalies (8)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-15",
+      "derniere_date": "2026-03-15",
+      "nb_jours": 7,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "COMP",
+      "description": ""
+    },
+    {
+      "nom": "PROD_BANDEVALUE_CELL",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+      "derniere_date": "2026-03-13",
+      "nb_jours": 1,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "RESEAU",
+      "description": ""
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "run_date": "2026-03-13 09:06:29",
+  "nb_datamarts": 6,
+  "global": {
+    "nb_ok": 0,
+    "nb_warn": 3,
+    "nb_fail": 3
+  },
+  "datamarts": [
+    {
+      "nom": "PROD_CXO_HOURLY_ANALYSIS",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-11",
+      "derniere_date": "2026-03-11",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "KYC_PRIMARY_SIM_SCORING",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-11",
+      "derniere_date": "2026-03-11",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "BENIN_WHO_SEES_WHO_V2",
+      "statut": "⚠️ WARNING",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-11",
+      "derniere_date": "2026-03-11",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "KYC_HIGH_CLTV_SCORING",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (1)",
+        "Trend anomalies (1)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-11",
+      "derniere_date": "2026-03-11",
+      "nb_jours": 3,
+      "doublons": 0,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_IT_CGI_DATA",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Doublons (62)",
+        "Volumétrie KO (1)",
+        "Trend anomalies (7)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-11",
+      "derniere_date": "2026-03-11",
+      "nb_jours": 90,
+      "doublons": 62,
+      "jours_manquants": 0
+    },
+    {
+      "nom": "PROD_RGS_COMPETITORS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 0,
+      "nb_warnings": 0,
+      "nb_ok": 7,
+      "critiques": [],
+      "warnings": [],
+      "freshness": "❌ 3j sans mise à jour — 2026-03-10",
+      "derniere_date": "2026-03-10",
+      "nb_jours": 1,
+      "doublons": 0,
+      "jours_manquants": 0
+    }
+  ]
+}

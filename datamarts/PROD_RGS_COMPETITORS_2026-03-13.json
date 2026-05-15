@@ -1,0 +1,339 @@
+{
+  "run_date": "2026-03-13 15:49:26",
+  "nom": "PROD_RGS_COMPETITORS",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 0,
+    "nb_ok": 7
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "jours_manquants": 0,
+    "lows": 0,
+    "highs": 0,
+    "freshness": "❌ 3j sans mise à jour — 2026-03-10",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 1,
+    "derniere_date": "2026-03-10"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "distinct_competitor",
+    "distinct_kpi",
+    "comp_moov",
+    "comp_sbin",
+    "comp_other",
+    "msisdn_moov",
+    "msisdn_sbin",
+    "pct_moov",
+    "pct_sbin",
+    "multi_sim_moov_sbin",
+    "max_recence_days",
+    "min_recence_days",
+    "avg_recence_days",
+    "pct_identified"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-10",
+      "volume": 19815545.0,
+      "distinct_msisdn": 9257758.0,
+      "distinct_competitor": 2.0,
+      "distinct_kpi": 5.0,
+      "comp_moov": 8607676.0,
+      "comp_sbin": 11207869.0,
+      "comp_other": 0.0,
+      "msisdn_moov": 4533554.0,
+      "msisdn_sbin": 5441583.0,
+      "pct_moov": 43.439007102756946,
+      "pct_sbin": 56.56099289724305,
+      "multi_sim_moov_sbin": 717379.0,
+      "max_recence_days": 3.0,
+      "min_recence_days": 3.0,
+      "avg_recence_days": 3.0,
+      "pct_identified": 100.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 19815545.0,
+      "std": 0.0,
+      "min": 19815545.0,
+      "max": 19815545.0,
+      "upper_band": 19815545.0,
+      "lower_band": 19815545.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 9257758.0,
+      "std": 0.0,
+      "min": 9257758.0,
+      "max": 9257758.0,
+      "upper_band": 9257758.0,
+      "lower_band": 9257758.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_competitor": {
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "max": 2.0,
+      "upper_band": 2.0,
+      "lower_band": 2.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_kpi": {
+      "mean": 5.0,
+      "std": 0.0,
+      "min": 5.0,
+      "max": 5.0,
+      "upper_band": 5.0,
+      "lower_band": 5.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "comp_moov": {
+      "mean": 8607676.0,
+      "std": 0.0,
+      "min": 8607676.0,
+      "max": 8607676.0,
+      "upper_band": 8607676.0,
+      "lower_band": 8607676.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "comp_sbin": {
+      "mean": 11207869.0,
+      "std": 0.0,
+      "min": 11207869.0,
+      "max": 11207869.0,
+      "upper_band": 11207869.0,
+      "lower_band": 11207869.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "comp_other": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "msisdn_moov": {
+      "mean": 4533554.0,
+      "std": 0.0,
+      "min": 4533554.0,
+      "max": 4533554.0,
+      "upper_band": 4533554.0,
+      "lower_band": 4533554.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "msisdn_sbin": {
+      "mean": 5441583.0,
+      "std": 0.0,
+      "min": 5441583.0,
+      "max": 5441583.0,
+      "upper_band": 5441583.0,
+      "lower_band": 5441583.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_moov": {
+      "mean": 43.44,
+      "std": 0.0,
+      "min": 43.44,
+      "max": 43.44,
+      "upper_band": 43.44,
+      "lower_band": 43.44,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_sbin": {
+      "mean": 56.56,
+      "std": 0.0,
+      "min": 56.56,
+      "max": 56.56,
+      "upper_band": 56.56,
+      "lower_band": 56.56,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "multi_sim_moov_sbin": {
+      "mean": 717379.0,
+      "std": 0.0,
+      "min": 717379.0,
+      "max": 717379.0,
+      "upper_band": 717379.0,
+      "lower_band": 717379.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "max_recence_days": {
+      "mean": 3.0,
+      "std": 0.0,
+      "min": 3.0,
+      "max": 3.0,
+      "upper_band": 3.0,
+      "lower_band": 3.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "min_recence_days": {
+      "mean": 3.0,
+      "std": 0.0,
+      "min": 3.0,
+      "max": 3.0,
+      "upper_band": 3.0,
+      "lower_band": 3.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_recence_days": {
+      "mean": 3.0,
+      "std": 0.0,
+      "min": 3.0,
+      "max": 3.0,
+      "upper_band": 3.0,
+      "lower_band": 3.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_identified": {
+      "mean": 100.0,
+      "std": 0.0,
+      "min": 100.0,
+      "max": 100.0,
+      "upper_band": 100.0,
+      "lower_band": 100.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-10",
+      "volume": 19815545.0,
+      "distinct_msisdn": 9257758.0,
+      "distinct_competitor": 2.0,
+      "distinct_kpi": 5.0,
+      "comp_moov": 8607676.0,
+      "comp_sbin": 11207869.0,
+      "comp_other": 0.0,
+      "msisdn_moov": 4533554.0,
+      "msisdn_sbin": 5441583.0,
+      "pct_moov": 43.439007102756946,
+      "pct_sbin": 56.56099289724305,
+      "multi_sim_moov_sbin": 717379.0,
+      "max_recence_days": 3.0,
+      "min_recence_days": 3.0,
+      "avg_recence_days": 3.0,
+      "pct_identified": 100.0
+    }
+  ],
+  "anomalies": []
+}

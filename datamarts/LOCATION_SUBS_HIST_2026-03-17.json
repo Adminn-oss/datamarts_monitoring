@@ -1,0 +1,699 @@
+{
+  "run_date": "2026-03-17 11:30:54",
+  "nom": "LOCATION_SUBS_HIST",
+  "statut": "⚠️ WARNING",
+  "resume": {
+    "critiques": [],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 0,
+    "nb_ok": 7
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "1j retard — 2026-03-16",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 4,
+    "derniere_date": "2026-03-16"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "distinct_site",
+    "distinct_cgi",
+    "avg_msisdn_per_site",
+    "avg_msisdn_per_cgi",
+    "pct_msisdn_with_site",
+    "pct_msisdn_with_cgi",
+    "null_site",
+    "null_cgi",
+    "null_msisdn",
+    "doublons_msisdn",
+    "ratio_cgi_per_site",
+    "volume_cumul",
+    "sites_actifs",
+    "cgis_actifs"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-13",
+      "volume": 96307209.0,
+      "distinct_msisdn": 96307209.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51374.0,
+      "avg_msisdn_per_site": 69990.70421511628,
+      "avg_msisdn_per_cgi": 1874.6293650484681,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.33575581395349,
+      "volume_cumul": 96307209.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51374.0
+    },
+    {
+      "date": "2026-03-14",
+      "volume": 96338095.0,
+      "distinct_msisdn": 96338095.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51389.0,
+      "avg_msisdn_per_site": 70013.15043604652,
+      "avg_msisdn_per_cgi": 1874.6832006849716,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.346656976744185,
+      "volume_cumul": 96338095.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51389.0
+    },
+    {
+      "date": "2026-03-15",
+      "volume": 96396179.0,
+      "distinct_msisdn": 96396179.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51464.0,
+      "avg_msisdn_per_site": 70055.36264534884,
+      "avg_msisdn_per_cgi": 1873.0798033576868,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.401162790697676,
+      "volume_cumul": 96396179.0,
+      "sites_actifs": 1376.0,
+      "cgis_actifs": 51464.0
+    },
+    {
+      "date": "2026-03-16",
+      "volume": 96460648.0,
+      "distinct_msisdn": 96460648.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51450.0,
+      "avg_msisdn_per_site": 70153.19854545455,
+      "avg_msisdn_per_cgi": 1874.8425267249756,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.41818181818182,
+      "volume_cumul": 96460648.0,
+      "sites_actifs": 1375.0,
+      "cgis_actifs": 51450.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 96375532.75,
+      "std": 58610.14,
+      "min": 96307209.0,
+      "max": 96460648.0,
+      "upper_band": 96492753.03,
+      "lower_band": 96258312.47,
+      "trend": [
+        null,
+        null,
+        96322652.0,
+        96347161.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 96375532.75,
+      "std": 58610.14,
+      "min": 96307209.0,
+      "max": 96460648.0,
+      "upper_band": 96492753.03,
+      "lower_band": 96258312.47,
+      "trend": [
+        null,
+        null,
+        96322652.0,
+        96347161.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_site": {
+      "mean": 1375.75,
+      "std": 0.43,
+      "min": 1375.0,
+      "max": 1376.0,
+      "upper_band": 1376.62,
+      "lower_band": 1374.88,
+      "trend": [
+        null,
+        null,
+        1376.0,
+        1376.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_cgi": {
+      "mean": 51419.25,
+      "std": 38.44,
+      "min": 51374.0,
+      "max": 51464.0,
+      "upper_band": 51496.13,
+      "lower_band": 51342.37,
+      "trend": [
+        null,
+        null,
+        51381.5,
+        51409.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_msisdn_per_site": {
+      "mean": 70053.1,
+      "std": 62.28,
+      "min": 69990.7,
+      "max": 70153.2,
+      "upper_band": 70177.66,
+      "lower_band": 69928.55,
+      "trend": [
+        null,
+        null,
+        70001.93,
+        70019.74
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_msisdn_per_cgi": {
+      "mean": 1874.31,
+      "std": 0.71,
+      "min": 1873.08,
+      "max": 1874.84,
+      "upper_band": 1875.74,
+      "lower_band": 1872.88,
+      "trend": [
+        null,
+        null,
+        1874.66,
+        1874.13
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_msisdn_with_site": {
+      "mean": 100.0,
+      "std": 0.0,
+      "min": 100.0,
+      "max": 100.0,
+      "upper_band": 100.0,
+      "lower_band": 100.0,
+      "trend": [
+        null,
+        null,
+        100.0,
+        100.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_msisdn_with_cgi": {
+      "mean": 100.0,
+      "std": 0.0,
+      "min": 100.0,
+      "max": 100.0,
+      "upper_band": 100.0,
+      "lower_band": 100.0,
+      "trend": [
+        null,
+        null,
+        100.0,
+        100.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "null_site": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "null_cgi": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "null_msisdn": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "doublons_msisdn": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "ratio_cgi_per_site": {
+      "mean": 37.38,
+      "std": 0.03,
+      "min": 37.34,
+      "max": 37.42,
+      "upper_band": 37.45,
+      "lower_band": 37.31,
+      "trend": [
+        null,
+        null,
+        37.34,
+        37.36
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "volume_cumul": {
+      "mean": 96375532.75,
+      "std": 58610.14,
+      "min": 96307209.0,
+      "max": 96460648.0,
+      "upper_band": 96492753.03,
+      "lower_band": 96258312.47,
+      "trend": [
+        null,
+        null,
+        96322652.0,
+        96347161.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "sites_actifs": {
+      "mean": 1375.75,
+      "std": 0.43,
+      "min": 1375.0,
+      "max": 1376.0,
+      "upper_band": 1376.62,
+      "lower_band": 1374.88,
+      "trend": [
+        null,
+        null,
+        1376.0,
+        1376.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cgis_actifs": {
+      "mean": 51419.25,
+      "std": 38.44,
+      "min": 51374.0,
+      "max": 51464.0,
+      "upper_band": 51496.13,
+      "lower_band": 51342.37,
+      "trend": [
+        null,
+        null,
+        51381.5,
+        51409.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [
+    {
+      "date_key": "2026-03-14",
+      "kpi": "volume",
+      "valeur": 96338095.0,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "volume",
+      "valeur": 96396179.0,
+      "variation": "+0.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "volume",
+      "valeur": 96460648.0,
+      "variation": "+0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_msisdn",
+      "valeur": 96338095.0,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_msisdn",
+      "valeur": 96396179.0,
+      "variation": "+0.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_msisdn",
+      "valeur": 96460648.0,
+      "variation": "+0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "variation": "-0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "distinct_cgi",
+      "valeur": 51389.0,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "distinct_cgi",
+      "valeur": 51464.0,
+      "variation": "+0.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "distinct_cgi",
+      "valeur": 51450.0,
+      "variation": "-0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70013.1504360465,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70055.3626453488,
+      "variation": "+0.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_msisdn_per_site",
+      "valeur": 70153.1985454546,
+      "variation": "+0.14%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.683200685,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1873.0798033577,
+      "variation": "-0.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "avg_msisdn_per_cgi",
+      "valeur": 1874.842526725,
+      "variation": "+0.09%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "pct_msisdn_with_site",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "pct_msisdn_with_cgi",
+      "valeur": 100.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.3466569767,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4011627907,
+      "variation": "+0.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "ratio_cgi_per_site",
+      "valeur": 37.4181818182,
+      "variation": "+0.05%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "volume_cumul",
+      "valeur": 96338095.0,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "volume_cumul",
+      "valeur": 96396179.0,
+      "variation": "+0.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "volume_cumul",
+      "valeur": 96460648.0,
+      "variation": "+0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "sites_actifs",
+      "valeur": 1376.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "sites_actifs",
+      "valeur": 1375.0,
+      "variation": "-0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "cgis_actifs",
+      "valeur": 51389.0,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "cgis_actifs",
+      "valeur": 51464.0,
+      "variation": "+0.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-16",
+      "kpi": "cgis_actifs",
+      "valeur": 51450.0,
+      "variation": "-0.03%",
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-16",
+      "volume": 96460648.0,
+      "distinct_msisdn": 96460648.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51450.0,
+      "avg_msisdn_per_site": 70153.19854545455,
+      "avg_msisdn_per_cgi": 1874.8425267249756,
+      "pct_msisdn_with_site": 100.0,
+      "pct_msisdn_with_cgi": 100.0,
+      "null_site": 0.0,
+      "null_cgi": 0.0,
+      "null_msisdn": 0.0,
+      "doublons_msisdn": 0.0,
+      "ratio_cgi_per_site": 37.41818181818182,
+      "volume_cumul": 96460648.0,
+      "sites_actifs": 1375.0,
+      "cgis_actifs": 51450.0
+    }
+  ],
+  "anomalies": []
+}

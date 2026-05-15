@@ -1,0 +1,653 @@
+{
+  "run_date": "2026-03-16 18:12:03",
+  "nom": "PROD_CXO_BI",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [
+      "Volumétrie KO (3)",
+      "Trend anomalies (5)"
+    ],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Outliers"
+    ],
+    "nb_crit": 2,
+    "nb_warn": 0,
+    "nb_ok": 5
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "1j retard — 2026-03-15",
+    "volumetrie_ko": 3,
+    "volumetrie_warn": 5,
+    "trend_anomalies": 5,
+    "trend_warnings": 1,
+    "nb_jours": 3,
+    "derniere_date": "2026-03-15"
+  },
+  "kpis_disponibles": [
+    "RGS1",
+    "RGS7",
+    "RGS30",
+    "RGS90",
+    "MAU1",
+    "MAU7",
+    "MAU30",
+    "MAU90",
+    "DailyChurn",
+    "DailyGrossAdd",
+    "DailyNewAdd",
+    "DailyReconnetion",
+    "NetAdd",
+    "Daily_Deletion",
+    "MAB30",
+    "C2B30"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-13",
+      "RGS1": 3249478.0,
+      "RGS7": 4523501.0,
+      "RGS30": 5543166.0,
+      "RGS90": 6484115.0,
+      "MAU1": 1102497.0,
+      "MAU7": 2385325.0,
+      "MAU30": 3910773.0,
+      "MAU90": 5893422.0,
+      "DailyChurn": 9026.0,
+      "DailyGrossAdd": 22472.0,
+      "DailyNewAdd": 9929.0,
+      "DailyReconnetion": 12543.0,
+      "NetAdd": 13431.0,
+      "Daily_Deletion": 15.0,
+      "MAB30": 105968.0,
+      "C2B30": 970104.0
+    },
+    {
+      "date": "2026-03-14",
+      "RGS1": 3167704.0,
+      "RGS7": 4520564.0,
+      "RGS30": 5547221.0,
+      "RGS90": 6492848.0,
+      "MAU1": 1117752.0,
+      "MAU7": 2386692.0,
+      "MAU30": 3917164.0,
+      "MAU90": 5900688.0,
+      "DailyChurn": 8264.0,
+      "DailyGrossAdd": 17002.0,
+      "DailyNewAdd": 9605.0,
+      "DailyReconnetion": 7397.0,
+      "NetAdd": 8733.0,
+      "Daily_Deletion": 5.0,
+      "MAB30": 107055.0,
+      "C2B30": 971527.0
+    },
+    {
+      "date": "2026-03-15",
+      "RGS1": 3030249.0,
+      "RGS7": 4499810.0,
+      "RGS30": 5540055.0,
+      "RGS90": 6491467.0,
+      "MAU1": 1049473.0,
+      "MAU7": 2391520.0,
+      "MAU30": 3919776.0,
+      "MAU90": 5901153.0,
+      "DailyChurn": 14648.0,
+      "DailyGrossAdd": 13272.0,
+      "DailyNewAdd": 6135.0,
+      "DailyReconnetion": 7137.0,
+      "NetAdd": -1381.0,
+      "Daily_Deletion": 5.0,
+      "MAB30": 107764.0,
+      "C2B30": 971857.0
+    }
+  ],
+  "kpi_stats": {
+    "RGS1": {
+      "mean": 3149143.67,
+      "std": 90457.0,
+      "min": 3030249.0,
+      "max": 3249478.0,
+      "upper_band": 3330057.67,
+      "lower_band": 2968229.67,
+      "trend": [
+        null,
+        null,
+        3208591.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "RGS7": {
+      "mean": 4514625.0,
+      "std": 10544.18,
+      "min": 4499810.0,
+      "max": 4523501.0,
+      "upper_band": 4535713.36,
+      "lower_band": 4493536.64,
+      "trend": [
+        null,
+        null,
+        4522032.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "RGS30": {
+      "mean": 5543480.67,
+      "std": 2933.96,
+      "min": 5540055.0,
+      "max": 5547221.0,
+      "upper_band": 5549348.58,
+      "lower_band": 5537612.75,
+      "trend": [
+        null,
+        null,
+        5545193.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "RGS90": {
+      "mean": 6489476.67,
+      "std": 3832.96,
+      "min": 6484115.0,
+      "max": 6492848.0,
+      "upper_band": 6497142.59,
+      "lower_band": 6481810.74,
+      "trend": [
+        null,
+        null,
+        6488481.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MAU1": {
+      "mean": 1089907.33,
+      "std": 29261.81,
+      "min": 1049473.0,
+      "max": 1117752.0,
+      "upper_band": 1148430.95,
+      "lower_band": 1031383.71,
+      "trend": [
+        null,
+        null,
+        1110124.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MAU7": {
+      "mean": 2387845.67,
+      "std": 2657.41,
+      "min": 2385325.0,
+      "max": 2391520.0,
+      "upper_band": 2393160.48,
+      "lower_band": 2382530.85,
+      "trend": [
+        null,
+        null,
+        2386008.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MAU30": {
+      "mean": 3915904.33,
+      "std": 3781.85,
+      "min": 3910773.0,
+      "max": 3919776.0,
+      "upper_band": 3923468.03,
+      "lower_band": 3908340.64,
+      "trend": [
+        null,
+        null,
+        3913968.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MAU90": {
+      "mean": 5898421.0,
+      "std": 3539.92,
+      "min": 5893422.0,
+      "max": 5901153.0,
+      "upper_band": 5905500.84,
+      "lower_band": 5891341.16,
+      "trend": [
+        null,
+        null,
+        5897055.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "DailyChurn": {
+      "mean": 10646.0,
+      "std": 2846.89,
+      "min": 8264.0,
+      "max": 14648.0,
+      "upper_band": 16339.78,
+      "lower_band": 4952.22,
+      "trend": [
+        null,
+        null,
+        8645.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "DailyGrossAdd": {
+      "mean": 17582.0,
+      "std": 3778.21,
+      "min": 13272.0,
+      "max": 22472.0,
+      "upper_band": 25138.42,
+      "lower_band": 10025.58,
+      "trend": [
+        null,
+        null,
+        19737.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "DailyNewAdd": {
+      "mean": 8556.33,
+      "std": 1717.24,
+      "min": 6135.0,
+      "max": 9929.0,
+      "upper_band": 11990.82,
+      "lower_band": 5121.85,
+      "trend": [
+        null,
+        null,
+        9767.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "DailyReconnetion": {
+      "mean": 9025.67,
+      "std": 2489.39,
+      "min": 7137.0,
+      "max": 12543.0,
+      "upper_band": 14004.46,
+      "lower_band": 4046.88,
+      "trend": [
+        null,
+        null,
+        9970.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "NetAdd": {
+      "mean": 6927.67,
+      "std": 6180.25,
+      "min": -1381.0,
+      "max": 13431.0,
+      "upper_band": 19288.17,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        11082.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "Daily_Deletion": {
+      "mean": 8.33,
+      "std": 4.71,
+      "min": 5.0,
+      "max": 15.0,
+      "upper_band": 17.76,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        10.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MAB30": {
+      "mean": 106929.0,
+      "std": 738.61,
+      "min": 105968.0,
+      "max": 107764.0,
+      "upper_band": 108406.21,
+      "lower_band": 105451.79,
+      "trend": [
+        null,
+        null,
+        106511.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "C2B30": {
+      "mean": 971162.67,
+      "std": 760.62,
+      "min": 970104.0,
+      "max": 971857.0,
+      "upper_band": 972683.9,
+      "lower_band": 969641.43,
+      "trend": [
+        null,
+        null,
+        970815.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [
+    {
+      "date_key": "2026-03-14",
+      "kpi": "RGS1",
+      "valeur": 3167704.0,
+      "variation": "-2.52%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "RGS1",
+      "valeur": 3030249.0,
+      "variation": "-4.34%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "RGS7",
+      "valeur": 4520564.0,
+      "variation": "-0.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "RGS7",
+      "valeur": 4499810.0,
+      "variation": "-0.46%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "RGS30",
+      "valeur": 5547221.0,
+      "variation": "+0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "RGS30",
+      "valeur": 5540055.0,
+      "variation": "-0.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "RGS90",
+      "valeur": 6492848.0,
+      "variation": "+0.13%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "RGS90",
+      "valeur": 6491467.0,
+      "variation": "-0.02%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "MAU1",
+      "valeur": 1117752.0,
+      "variation": "+1.38%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "MAU1",
+      "valeur": 1049473.0,
+      "variation": "-6.11%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "MAU7",
+      "valeur": 2386692.0,
+      "variation": "+0.06%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "MAU7",
+      "valeur": 2391520.0,
+      "variation": "+0.20%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "MAU30",
+      "valeur": 3917164.0,
+      "variation": "+0.16%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "MAU30",
+      "valeur": 3919776.0,
+      "variation": "+0.07%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "MAU90",
+      "valeur": 5900688.0,
+      "variation": "+0.12%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "MAU90",
+      "valeur": 5901153.0,
+      "variation": "+0.01%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "DailyChurn",
+      "valeur": 8264.0,
+      "variation": "-8.44%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "DailyChurn",
+      "valeur": 14648.0,
+      "variation": "+77.25%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "DailyGrossAdd",
+      "valeur": 17002.0,
+      "variation": "-24.34%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "DailyGrossAdd",
+      "valeur": 13272.0,
+      "variation": "-21.94%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "DailyNewAdd",
+      "valeur": 9605.0,
+      "variation": "-3.26%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "DailyNewAdd",
+      "valeur": 6135.0,
+      "variation": "-36.13%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "DailyReconnetion",
+      "valeur": 7397.0,
+      "variation": "-41.03%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "DailyReconnetion",
+      "valeur": 7137.0,
+      "variation": "-3.51%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "NetAdd",
+      "valeur": 8733.0,
+      "variation": "-34.98%",
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "NetAdd",
+      "valeur": -1381.0,
+      "variation": "-115.81%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "Daily_Deletion",
+      "valeur": 5.0,
+      "variation": "-66.67%",
+      "statut": "❌ ANOMALIE"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "Daily_Deletion",
+      "valeur": 5.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "MAB30",
+      "valeur": 107055.0,
+      "variation": "+1.03%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "MAB30",
+      "valeur": 107764.0,
+      "variation": "+0.66%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-14",
+      "kpi": "C2B30",
+      "valeur": 971527.0,
+      "variation": "+0.15%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-15",
+      "kpi": "C2B30",
+      "valeur": 971857.0,
+      "variation": "+0.03%",
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-15",
+      "RGS1": 3030249.0,
+      "RGS7": 4499810.0,
+      "RGS30": 5540055.0,
+      "RGS90": 6491467.0,
+      "MAU1": 1049473.0,
+      "MAU7": 2391520.0,
+      "MAU30": 3919776.0,
+      "MAU90": 5901153.0,
+      "DailyChurn": 14648.0,
+      "DailyGrossAdd": 13272.0,
+      "DailyNewAdd": 6135.0,
+      "DailyReconnetion": 7137.0,
+      "NetAdd": -1381.0,
+      "Daily_Deletion": 5.0,
+      "MAB30": 107764.0,
+      "C2B30": 971857.0
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "CRITIQUE",
+      "check": "Volumétrie",
+      "message": "3 variation(s) > 50%"
+    },
+    {
+      "type": "WARNING",
+      "check": "Volumétrie",
+      "message": "5 variation(s) > 20%"
+    },
+    {
+      "type": "WARNING",
+      "check": "Trend",
+      "message": "5 anomalie(s) de tendance"
+    }
+  ]
+}

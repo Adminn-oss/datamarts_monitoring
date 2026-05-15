@@ -1,0 +1,669 @@
+{
+  "run_date": "2026-03-17 11:30:54",
+  "nom": "FACT_MOMO_ALL_POWER_BI",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [
+      "Doublons (3)"
+    ],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 1,
+    "nb_warn": 0,
+    "nb_ok": 6
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 3,
+    "dates_doublons": [
+      "2026-03-13"
+    ],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 3,
+    "derniere_date": "2026-03-13"
+  },
+  "kpis_disponibles": [
+    "total_volume",
+    "total_value",
+    "total_fees",
+    "nb_kpis",
+    "cash_in_vol",
+    "cash_out_vol",
+    "p2p_vol",
+    "cash_in_val",
+    "cash_out_val",
+    "p2p_val",
+    "remit_in_vol",
+    "remit_out_vol",
+    "bill_pay_vol",
+    "airtime_vol",
+    "pret_xpress_vol",
+    "float_vol"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-13",
+      "total_volume": 2216931.0,
+      "total_value": 37209853915.0,
+      "total_fees": 204170196.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 505259.0,
+      "cash_out_vol": 513345.0,
+      "p2p_vol": 436670.0,
+      "cash_in_val": 10001110330.0,
+      "cash_out_val": 9523866604.0,
+      "p2p_val": 9789274684.0,
+      "remit_in_vol": 30010.0,
+      "remit_out_vol": 4614.0,
+      "bill_pay_vol": 64460.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75203.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-13",
+      "total_volume": 2216931.0,
+      "total_value": 37209853915.0,
+      "total_fees": 204170196.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 505259.0,
+      "cash_out_vol": 513345.0,
+      "p2p_vol": 436670.0,
+      "cash_in_val": 10001110330.0,
+      "cash_out_val": 9523866604.0,
+      "p2p_val": 9789274684.0,
+      "remit_in_vol": 30010.0,
+      "remit_out_vol": 4614.0,
+      "bill_pay_vol": 64460.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75203.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-13",
+      "total_volume": 2216931.0,
+      "total_value": 37209853915.0,
+      "total_fees": 204170196.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 505259.0,
+      "cash_out_vol": 513345.0,
+      "p2p_vol": 436670.0,
+      "cash_in_val": 10001110330.0,
+      "cash_out_val": 9523866604.0,
+      "p2p_val": 9789274684.0,
+      "remit_in_vol": 30010.0,
+      "remit_out_vol": 4614.0,
+      "bill_pay_vol": 64460.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75203.0,
+      "float_vol": 1.0
+    }
+  ],
+  "kpi_stats": {
+    "total_volume": {
+      "mean": 2216931.0,
+      "std": 0.0,
+      "min": 2216931.0,
+      "max": 2216931.0,
+      "upper_band": 2216931.0,
+      "lower_band": 2216931.0,
+      "trend": [
+        null,
+        null,
+        2216931.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_value": {
+      "mean": 37209853915.0,
+      "std": 0.0,
+      "min": 37209853915.0,
+      "max": 37209853915.0,
+      "upper_band": 37209853915.0,
+      "lower_band": 37209853915.0,
+      "trend": [
+        null,
+        null,
+        37209853915.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_fees": {
+      "mean": 204170196.0,
+      "std": 0.0,
+      "min": 204170196.0,
+      "max": 204170196.0,
+      "upper_band": 204170196.0,
+      "lower_band": 204170196.0,
+      "trend": [
+        null,
+        null,
+        204170196.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "nb_kpis": {
+      "mean": 13.0,
+      "std": 0.0,
+      "min": 13.0,
+      "max": 13.0,
+      "upper_band": 13.0,
+      "lower_band": 13.0,
+      "trend": [
+        null,
+        null,
+        13.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cash_in_vol": {
+      "mean": 505259.0,
+      "std": 0.0,
+      "min": 505259.0,
+      "max": 505259.0,
+      "upper_band": 505259.0,
+      "lower_band": 505259.0,
+      "trend": [
+        null,
+        null,
+        505259.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cash_out_vol": {
+      "mean": 513345.0,
+      "std": 0.0,
+      "min": 513345.0,
+      "max": 513345.0,
+      "upper_band": 513345.0,
+      "lower_band": 513345.0,
+      "trend": [
+        null,
+        null,
+        513345.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "p2p_vol": {
+      "mean": 436670.0,
+      "std": 0.0,
+      "min": 436670.0,
+      "max": 436670.0,
+      "upper_band": 436670.0,
+      "lower_band": 436670.0,
+      "trend": [
+        null,
+        null,
+        436670.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cash_in_val": {
+      "mean": 10001110330.0,
+      "std": 0.0,
+      "min": 10001110330.0,
+      "max": 10001110330.0,
+      "upper_band": 10001110330.0,
+      "lower_band": 10001110330.0,
+      "trend": [
+        null,
+        null,
+        10001110330.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "cash_out_val": {
+      "mean": 9523866604.0,
+      "std": 0.0,
+      "min": 9523866604.0,
+      "max": 9523866604.0,
+      "upper_band": 9523866604.0,
+      "lower_band": 9523866604.0,
+      "trend": [
+        null,
+        null,
+        9523866604.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "p2p_val": {
+      "mean": 9789274684.0,
+      "std": 0.0,
+      "min": 9789274684.0,
+      "max": 9789274684.0,
+      "upper_band": 9789274684.0,
+      "lower_band": 9789274684.0,
+      "trend": [
+        null,
+        null,
+        9789274684.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "remit_in_vol": {
+      "mean": 30010.0,
+      "std": 0.0,
+      "min": 30010.0,
+      "max": 30010.0,
+      "upper_band": 30010.0,
+      "lower_band": 30010.0,
+      "trend": [
+        null,
+        null,
+        30010.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "remit_out_vol": {
+      "mean": 4614.0,
+      "std": 0.0,
+      "min": 4614.0,
+      "max": 4614.0,
+      "upper_band": 4614.0,
+      "lower_band": 4614.0,
+      "trend": [
+        null,
+        null,
+        4614.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "bill_pay_vol": {
+      "mean": 64460.0,
+      "std": 0.0,
+      "min": 64460.0,
+      "max": 64460.0,
+      "upper_band": 64460.0,
+      "lower_band": 64460.0,
+      "trend": [
+        null,
+        null,
+        64460.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "airtime_vol": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pret_xpress_vol": {
+      "mean": 75203.0,
+      "std": 0.0,
+      "min": 75203.0,
+      "max": 75203.0,
+      "upper_band": 75203.0,
+      "lower_band": 75203.0,
+      "trend": [
+        null,
+        null,
+        75203.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "float_vol": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "upper_band": 1.0,
+      "lower_band": 1.0,
+      "trend": [
+        null,
+        null,
+        1.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_volume",
+      "valeur": 2216931.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_volume",
+      "valeur": 2216931.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_value",
+      "valeur": 37209853915.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_value",
+      "valeur": 37209853915.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_fees",
+      "valeur": 204170196.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "total_fees",
+      "valeur": 204170196.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "nb_kpis",
+      "valeur": 13.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_in_vol",
+      "valeur": 505259.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_in_vol",
+      "valeur": 505259.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_out_vol",
+      "valeur": 513345.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_out_vol",
+      "valeur": 513345.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "p2p_vol",
+      "valeur": 436670.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "p2p_vol",
+      "valeur": 436670.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_in_val",
+      "valeur": 10001110330.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_in_val",
+      "valeur": 10001110330.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_out_val",
+      "valeur": 9523866604.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "cash_out_val",
+      "valeur": 9523866604.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "p2p_val",
+      "valeur": 9789274684.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "p2p_val",
+      "valeur": 9789274684.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "remit_in_vol",
+      "valeur": 30010.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "remit_in_vol",
+      "valeur": 30010.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "remit_out_vol",
+      "valeur": 4614.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "remit_out_vol",
+      "valeur": 4614.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "bill_pay_vol",
+      "valeur": 64460.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "bill_pay_vol",
+      "valeur": 64460.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75203.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "pret_xpress_vol",
+      "valeur": 75203.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-13",
+      "kpi": "float_vol",
+      "valeur": 1.0,
+      "variation": "+0.00%",
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-13",
+      "total_volume": 2216931.0,
+      "total_value": 37209853915.0,
+      "total_fees": 204170196.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 505259.0,
+      "cash_out_vol": 513345.0,
+      "p2p_vol": 436670.0,
+      "cash_in_val": 10001110330.0,
+      "cash_out_val": 9523866604.0,
+      "p2p_val": 9789274684.0,
+      "remit_in_vol": 30010.0,
+      "remit_out_vol": 4614.0,
+      "bill_pay_vol": 64460.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75203.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-13",
+      "total_volume": 2216931.0,
+      "total_value": 37209853915.0,
+      "total_fees": 204170196.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 505259.0,
+      "cash_out_vol": 513345.0,
+      "p2p_vol": 436670.0,
+      "cash_in_val": 10001110330.0,
+      "cash_out_val": 9523866604.0,
+      "p2p_val": 9789274684.0,
+      "remit_in_vol": 30010.0,
+      "remit_out_vol": 4614.0,
+      "bill_pay_vol": 64460.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75203.0,
+      "float_vol": 1.0
+    },
+    {
+      "date": "2026-03-13",
+      "total_volume": 2216931.0,
+      "total_value": 37209853915.0,
+      "total_fees": 204170196.0,
+      "nb_kpis": 13.0,
+      "cash_in_vol": 505259.0,
+      "cash_out_vol": 513345.0,
+      "p2p_vol": 436670.0,
+      "cash_in_val": 10001110330.0,
+      "cash_out_val": 9523866604.0,
+      "p2p_val": 9789274684.0,
+      "remit_in_vol": 30010.0,
+      "remit_out_vol": 4614.0,
+      "bill_pay_vol": 64460.0,
+      "airtime_vol": 0.0,
+      "pret_xpress_vol": 75203.0,
+      "float_vol": 1.0
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "CRITIQUE",
+      "check": "Doublons",
+      "message": "3 doublon(s) détecté(s)"
+    }
+  ]
+}

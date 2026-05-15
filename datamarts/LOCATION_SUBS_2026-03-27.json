@@ -1,0 +1,1906 @@
+{
+  "run_date": "2026-03-27 14:00:46",
+  "nom": "LOCATION_SUBS",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [
+      "Jours manquants (2)"
+    ],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 1,
+    "nb_warn": 0,
+    "nb_ok": 6
+  },
+  "snapshot_jour": [
+    {
+      "check": "Complétude",
+      "statut": "ok",
+      "detail": "Aucune valeur nulle le 2026-03-26"
+    },
+    {
+      "check": "Doublons",
+      "statut": "ok",
+      "detail": "Aucun doublon le 2026-03-26"
+    },
+    {
+      "check": "Jours manquants",
+      "statut": "ok",
+      "detail": "Série continue jusqu'au 2026-03-26"
+    },
+    {
+      "check": "Freshness",
+      "statut": "ok",
+      "detail": "À jour — 2026-03-26"
+    },
+    {
+      "check": "Volumétrie",
+      "statut": "ok",
+      "detail": "Volume dans les seuils le 2026-03-26"
+    },
+    {
+      "check": "Outliers Z-score",
+      "statut": "ok",
+      "detail": "Aucune valeur aberrante le 2026-03-26"
+    },
+    {
+      "check": "Trend MM7",
+      "statut": "ok",
+      "detail": "Tendance normale le 2026-03-26"
+    }
+  ],
+  "sante_periode": {
+    "nb_anomalies_total": 2,
+    "nb_warnings_total": 0,
+    "score_stabilite": 90,
+    "niveau": "stable"
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 2,
+    "dates_manquantes": [
+      "2026-03-20",
+      "2026-03-21"
+    ],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "À jour — 2026-03-26",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 7,
+    "derniere_date": "2026-03-26"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "distinct_site",
+    "distinct_cgi",
+    "distinct_commune",
+    "distinct_departement",
+    "distinct_region",
+    "distinct_dealer",
+    "tech_2g",
+    "tech_3g",
+    "tech_4g",
+    "tech_5g",
+    "pct_4g",
+    "pct_5g",
+    "distinct_locality",
+    "distinct_cellname"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-18",
+      "volume": 96575332.0,
+      "distinct_msisdn": 96575332.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51507.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40563828.0,
+      "tech_3g": 53610909.0,
+      "tech_4g": 2400595.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.485722751644281,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34864.0
+    },
+    {
+      "date": "2026-03-19",
+      "volume": 96634142.0,
+      "distinct_msisdn": 96634142.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51538.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40625257.0,
+      "tech_3g": 53601188.0,
+      "tech_4g": 2407697.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.491559349696508,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 35011.0
+    },
+    {
+      "date": "2026-03-22",
+      "volume": 96731317.0,
+      "distinct_msisdn": 96731317.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51478.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40684435.0,
+      "tech_3g": 53620849.0,
+      "tech_4g": 2426033.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.5080119605938993,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34984.0
+    },
+    {
+      "date": "2026-03-23",
+      "volume": 96750415.0,
+      "distinct_msisdn": 96750415.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51439.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40692611.0,
+      "tech_3g": 53626340.0,
+      "tech_4g": 2431464.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.513130305435899,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34892.0
+    },
+    {
+      "date": "2026-03-24",
+      "volume": 96771866.0,
+      "distinct_msisdn": 96771866.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51447.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40704339.0,
+      "tech_3g": 53629985.0,
+      "tech_4g": 2437542.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.518853981796734,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34877.0
+    },
+    {
+      "date": "2026-03-25",
+      "volume": 96792956.0,
+      "distinct_msisdn": 96792956.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51439.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40722023.0,
+      "tech_3g": 53624658.0,
+      "tech_4g": 2446275.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.527327505113079,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34820.0,
+      "xa_volume": 96575332.0,
+      "xa_distinct_msisdn": 96575332.0,
+      "xa_distinct_site": 1375.0,
+      "xa_distinct_cgi": 51507.0,
+      "xa_distinct_commune": 79.0,
+      "xa_distinct_departement": 14.0,
+      "xa_distinct_region": 7.0,
+      "xa_distinct_dealer": 8.0,
+      "xa_tech_2g": 40563828.0,
+      "xa_tech_3g": 53610909.0,
+      "xa_tech_4g": 2400595.0,
+      "xa_pct_4g": 2.485722751644281,
+      "xa_distinct_locality": 1152.0,
+      "xa_distinct_cellname": 34864.0
+    },
+    {
+      "date": "2026-03-26",
+      "volume": 96844359.0,
+      "distinct_msisdn": 96844359.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51459.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40771284.0,
+      "tech_3g": 53618109.0,
+      "tech_4g": 2454966.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.5349602448192154,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34960.0,
+      "xa_volume": 96634142.0,
+      "xa_distinct_msisdn": 96634142.0,
+      "xa_distinct_site": 1376.0,
+      "xa_distinct_cgi": 51538.0,
+      "xa_distinct_commune": 79.0,
+      "xa_distinct_departement": 14.0,
+      "xa_distinct_region": 7.0,
+      "xa_distinct_dealer": 8.0,
+      "xa_tech_2g": 40625257.0,
+      "xa_tech_3g": 53601188.0,
+      "xa_tech_4g": 2407697.0,
+      "xa_pct_4g": 2.491559349696508,
+      "xa_distinct_locality": 1152.0,
+      "xa_distinct_cellname": 35011.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 96728626.71,
+      "std": 86446.06,
+      "min": 96575332.0,
+      "max": 96844359.0,
+      "upper_band": 96901518.84,
+      "lower_band": 96555734.59,
+      "trend": [
+        null,
+        null,
+        96604737.0,
+        96646930.33,
+        96672801.5,
+        96692614.4,
+        96709338.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 96728626.71,
+      "std": 86446.06,
+      "min": 96575332.0,
+      "max": 96844359.0,
+      "upper_band": 96901518.84,
+      "lower_band": 96555734.59,
+      "trend": [
+        null,
+        null,
+        96604737.0,
+        96646930.33,
+        96672801.5,
+        96692614.4,
+        96709338.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_site": {
+      "mean": 1375.57,
+      "std": 0.49,
+      "min": 1375.0,
+      "max": 1376.0,
+      "upper_band": 1376.56,
+      "lower_band": 1374.58,
+      "trend": [
+        null,
+        null,
+        1375.5,
+        1375.67,
+        1375.5,
+        1375.6,
+        1375.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_cgi": {
+      "mean": 51472.43,
+      "std": 35.03,
+      "min": 51439.0,
+      "max": 51538.0,
+      "upper_band": 51542.48,
+      "lower_band": 51402.38,
+      "trend": [
+        null,
+        null,
+        51522.5,
+        51507.67,
+        51490.5,
+        51481.8,
+        51474.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_commune": {
+      "mean": 79.0,
+      "std": 0.0,
+      "min": 79.0,
+      "max": 79.0,
+      "upper_band": 79.0,
+      "lower_band": 79.0,
+      "trend": [
+        null,
+        null,
+        79.0,
+        79.0,
+        79.0,
+        79.0,
+        79.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_departement": {
+      "mean": 14.0,
+      "std": 0.0,
+      "min": 14.0,
+      "max": 14.0,
+      "upper_band": 14.0,
+      "lower_band": 14.0,
+      "trend": [
+        null,
+        null,
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        14.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_region": {
+      "mean": 7.0,
+      "std": 0.0,
+      "min": 7.0,
+      "max": 7.0,
+      "upper_band": 7.0,
+      "lower_band": 7.0,
+      "trend": [
+        null,
+        null,
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_dealer": {
+      "mean": 8.0,
+      "std": 0.0,
+      "min": 8.0,
+      "max": 8.0,
+      "upper_band": 8.0,
+      "lower_band": 8.0,
+      "trend": [
+        null,
+        null,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "tech_2g": {
+      "mean": 40680539.57,
+      "std": 62519.12,
+      "min": 40563828.0,
+      "max": 40771284.0,
+      "upper_band": 40805577.82,
+      "lower_band": 40555501.32,
+      "trend": [
+        null,
+        null,
+        40594542.5,
+        40624506.67,
+        40641532.75,
+        40654094.0,
+        40665415.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "tech_3g": {
+      "mean": 53618862.57,
+      "std": 9206.91,
+      "min": 53601188.0,
+      "max": 53629985.0,
+      "upper_band": 53637276.4,
+      "lower_band": 53600448.74,
+      "trend": [
+        null,
+        null,
+        53606048.5,
+        53610982.0,
+        53614821.5,
+        53617854.2,
+        53618988.17
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "tech_4g": {
+      "mean": 2429224.57,
+      "std": 18208.35,
+      "min": 2400595.0,
+      "max": 2454966.0,
+      "upper_band": 2465641.27,
+      "lower_band": 2392807.87,
+      "trend": [
+        null,
+        null,
+        2404146.0,
+        2411441.67,
+        2416447.25,
+        2420666.2,
+        2424934.33
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "tech_5g": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_4g": {
+      "mean": 2.51,
+      "std": 0.02,
+      "min": 2.49,
+      "max": 2.53,
+      "upper_band": 2.54,
+      "lower_band": 2.48,
+      "trend": [
+        null,
+        null,
+        2.49,
+        2.5,
+        2.5,
+        2.5,
+        2.51
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_5g": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_locality": {
+      "mean": 1152.0,
+      "std": 0.0,
+      "min": 1152.0,
+      "max": 1152.0,
+      "upper_band": 1152.0,
+      "lower_band": 1152.0,
+      "trend": [
+        null,
+        null,
+        1152.0,
+        1152.0,
+        1152.0,
+        1152.0,
+        1152.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_cellname": {
+      "mean": 34915.43,
+      "std": 65.03,
+      "min": 34820.0,
+      "max": 35011.0,
+      "upper_band": 35045.48,
+      "lower_band": 34785.37,
+      "trend": [
+        null,
+        null,
+        34937.5,
+        34953.0,
+        34937.75,
+        34925.6,
+        34908.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [
+    {
+      "date_key": "2026-03-25",
+      "kpi": "volume",
+      "kpi_type": "volume",
+      "valeur": 96792956.0,
+      "xa": 96575332.0,
+      "variation": "+0.23%",
+      "z_score": 0.74,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "volume",
+      "kpi_type": "volume",
+      "valeur": 96844359.0,
+      "xa": 96634142.0,
+      "variation": "+0.22%",
+      "z_score": 1.34,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_msisdn",
+      "kpi_type": "volume",
+      "valeur": 96792956.0,
+      "xa": 96575332.0,
+      "variation": "+0.23%",
+      "z_score": 0.74,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_msisdn",
+      "kpi_type": "volume",
+      "valeur": 96844359.0,
+      "xa": 96634142.0,
+      "variation": "+0.22%",
+      "z_score": 1.34,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_site",
+      "kpi_type": "volume",
+      "valeur": 1376.0,
+      "xa": 1375.0,
+      "variation": "+0.07%",
+      "z_score": 0.87,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_site",
+      "kpi_type": "volume",
+      "valeur": 1375.0,
+      "xa": 1376.0,
+      "variation": "-0.07%",
+      "z_score": 1.15,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_cgi",
+      "kpi_type": "volume",
+      "valeur": 51439.0,
+      "xa": 51507.0,
+      "variation": "-0.13%",
+      "z_score": 0.95,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_cgi",
+      "kpi_type": "volume",
+      "valeur": 51459.0,
+      "xa": 51538.0,
+      "variation": "-0.15%",
+      "z_score": 0.38,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_commune",
+      "kpi_type": "volume",
+      "valeur": 79.0,
+      "xa": 79.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_commune",
+      "kpi_type": "volume",
+      "valeur": 79.0,
+      "xa": 79.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_departement",
+      "kpi_type": "volume",
+      "valeur": 14.0,
+      "xa": 14.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_departement",
+      "kpi_type": "volume",
+      "valeur": 14.0,
+      "xa": 14.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_region",
+      "kpi_type": "volume",
+      "valeur": 7.0,
+      "xa": 7.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_region",
+      "kpi_type": "volume",
+      "valeur": 7.0,
+      "xa": 7.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_dealer",
+      "kpi_type": "volume",
+      "valeur": 8.0,
+      "xa": 8.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_dealer",
+      "kpi_type": "volume",
+      "valeur": 8.0,
+      "xa": 8.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "tech_2g",
+      "kpi_type": "volume",
+      "valeur": 40722023.0,
+      "xa": 40563828.0,
+      "variation": "+0.39%",
+      "z_score": 0.66,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "tech_2g",
+      "kpi_type": "volume",
+      "valeur": 40771284.0,
+      "xa": 40625257.0,
+      "variation": "+0.36%",
+      "z_score": 1.45,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "tech_3g",
+      "kpi_type": "volume",
+      "valeur": 53624658.0,
+      "xa": 53610909.0,
+      "variation": "+0.03%",
+      "z_score": 0.63,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "tech_3g",
+      "kpi_type": "volume",
+      "valeur": 53618109.0,
+      "xa": 53601188.0,
+      "variation": "+0.03%",
+      "z_score": 0.08,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "tech_4g",
+      "kpi_type": "volume",
+      "valeur": 2446275.0,
+      "xa": 2400595.0,
+      "variation": "+1.90%",
+      "z_score": 0.94,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "tech_4g",
+      "kpi_type": "volume",
+      "valeur": 2454966.0,
+      "xa": 2407697.0,
+      "variation": "+1.96%",
+      "z_score": 1.41,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "pct_4g",
+      "kpi_type": "volume",
+      "valeur": 2.5273275051,
+      "xa": 2.4857227516,
+      "variation": "+1.67%",
+      "z_score": 0.96,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "pct_4g",
+      "kpi_type": "volume",
+      "valeur": 2.5349602448,
+      "xa": 2.4915593497,
+      "variation": "+1.74%",
+      "z_score": 1.42,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_locality",
+      "kpi_type": "volume",
+      "valeur": 1152.0,
+      "xa": 1152.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_locality",
+      "kpi_type": "volume",
+      "valeur": 1152.0,
+      "xa": 1152.0,
+      "variation": "+0.00%",
+      "z_score": 0.0,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_cellname",
+      "kpi_type": "volume",
+      "valeur": 34820.0,
+      "xa": 34864.0,
+      "variation": "-0.13%",
+      "z_score": 1.47,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_cellname",
+      "kpi_type": "volume",
+      "valeur": 34960.0,
+      "xa": 35011.0,
+      "variation": "-0.15%",
+      "z_score": 0.69,
+      "statut": "✅ OK"
+    }
+  ],
+  "trend_detail": [
+    {
+      "date_key": "2026-03-18",
+      "kpi": "volume",
+      "valeur": 96575332.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "volume",
+      "valeur": 96634142.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "volume",
+      "valeur": 96731317.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "volume",
+      "valeur": 96750415.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "volume",
+      "valeur": 96771866.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "volume",
+      "valeur": 96792956.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "volume",
+      "valeur": 96844359.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_msisdn",
+      "valeur": 96575332.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_msisdn",
+      "valeur": 96634142.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_msisdn",
+      "valeur": 96731317.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_msisdn",
+      "valeur": 96750415.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_msisdn",
+      "valeur": 96771866.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_msisdn",
+      "valeur": 96792956.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_msisdn",
+      "valeur": 96844359.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_site",
+      "valeur": 1376.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_site",
+      "valeur": 1375.0,
+      "ecart_mm7": "-0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_cgi",
+      "valeur": 51507.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_cgi",
+      "valeur": 51538.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_cgi",
+      "valeur": 51478.0,
+      "ecart_mm7": "-0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_cgi",
+      "valeur": 51439.0,
+      "ecart_mm7": "-0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_cgi",
+      "valeur": 51447.0,
+      "ecart_mm7": "-0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_cgi",
+      "valeur": 51439.0,
+      "ecart_mm7": "-0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_cgi",
+      "valeur": 51459.0,
+      "ecart_mm7": "-0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_commune",
+      "valeur": 79.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_commune",
+      "valeur": 79.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_commune",
+      "valeur": 79.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_commune",
+      "valeur": 79.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_commune",
+      "valeur": 79.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_commune",
+      "valeur": 79.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_commune",
+      "valeur": 79.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_departement",
+      "valeur": 14.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_departement",
+      "valeur": 14.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_departement",
+      "valeur": 14.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_departement",
+      "valeur": 14.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_departement",
+      "valeur": 14.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_departement",
+      "valeur": 14.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_departement",
+      "valeur": 14.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_region",
+      "valeur": 7.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_region",
+      "valeur": 7.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_region",
+      "valeur": 7.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_region",
+      "valeur": 7.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_region",
+      "valeur": 7.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_region",
+      "valeur": 7.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_region",
+      "valeur": 7.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_dealer",
+      "valeur": 8.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_dealer",
+      "valeur": 8.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_dealer",
+      "valeur": 8.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_dealer",
+      "valeur": 8.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_dealer",
+      "valeur": 8.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_dealer",
+      "valeur": 8.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_dealer",
+      "valeur": 8.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "tech_2g",
+      "valeur": 40563828.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "tech_2g",
+      "valeur": 40625257.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "tech_2g",
+      "valeur": 40684435.0,
+      "ecart_mm7": "+0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "tech_2g",
+      "valeur": 40692611.0,
+      "ecart_mm7": "+0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "tech_2g",
+      "valeur": 40704339.0,
+      "ecart_mm7": "+0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "tech_2g",
+      "valeur": 40722023.0,
+      "ecart_mm7": "+0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "tech_2g",
+      "valeur": 40771284.0,
+      "ecart_mm7": "+0.3%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "tech_3g",
+      "valeur": 53610909.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "tech_3g",
+      "valeur": 53601188.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "tech_3g",
+      "valeur": 53620849.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "tech_3g",
+      "valeur": 53626340.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "tech_3g",
+      "valeur": 53629985.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "tech_3g",
+      "valeur": 53624658.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "tech_3g",
+      "valeur": 53618109.0,
+      "ecart_mm7": "-0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "tech_4g",
+      "valeur": 2400595.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "tech_4g",
+      "valeur": 2407697.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "tech_4g",
+      "valeur": 2426033.0,
+      "ecart_mm7": "+0.9%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "tech_4g",
+      "valeur": 2431464.0,
+      "ecart_mm7": "+0.8%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "tech_4g",
+      "valeur": 2437542.0,
+      "ecart_mm7": "+0.9%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "tech_4g",
+      "valeur": 2446275.0,
+      "ecart_mm7": "+1.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "tech_4g",
+      "valeur": 2454966.0,
+      "ecart_mm7": "+1.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "pct_4g",
+      "valeur": 2.4857227516,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "pct_4g",
+      "valeur": 2.4915593497,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "pct_4g",
+      "valeur": 2.5080119606,
+      "ecart_mm7": "+0.8%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "pct_4g",
+      "valeur": 2.5131303054,
+      "ecart_mm7": "+0.7%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "pct_4g",
+      "valeur": 2.5188539818,
+      "ecart_mm7": "+0.8%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "pct_4g",
+      "valeur": 2.5273275051,
+      "ecart_mm7": "+1.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "pct_4g",
+      "valeur": 2.5349602448,
+      "ecart_mm7": "+1.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_locality",
+      "valeur": 1152.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_locality",
+      "valeur": 1152.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_locality",
+      "valeur": 1152.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_locality",
+      "valeur": 1152.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_locality",
+      "valeur": 1152.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_locality",
+      "valeur": 1152.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_locality",
+      "valeur": 1152.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-18",
+      "kpi": "distinct_cellname",
+      "valeur": 34864.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-19",
+      "kpi": "distinct_cellname",
+      "valeur": 35011.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-22",
+      "kpi": "distinct_cellname",
+      "valeur": 34984.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-23",
+      "kpi": "distinct_cellname",
+      "valeur": 34892.0,
+      "ecart_mm7": "-0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-24",
+      "kpi": "distinct_cellname",
+      "valeur": 34877.0,
+      "ecart_mm7": "-0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-25",
+      "kpi": "distinct_cellname",
+      "valeur": 34820.0,
+      "ecart_mm7": "-0.3%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-26",
+      "kpi": "distinct_cellname",
+      "valeur": 34960.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-18",
+      "semaine": "S-2",
+      "volume": 96575332.0,
+      "xa_volume": 96792956.0,
+      "distinct_msisdn": 96575332.0,
+      "xa_distinct_msisdn": 96792956.0,
+      "distinct_site": 1375.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51507.0,
+      "xa_distinct_cgi": 51439.0,
+      "distinct_commune": 79.0,
+      "xa_distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "xa_distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "xa_distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "xa_distinct_dealer": 8.0,
+      "tech_2g": 40563828.0,
+      "xa_tech_2g": 40722023.0,
+      "tech_3g": 53610909.0,
+      "xa_tech_3g": 53624658.0,
+      "tech_4g": 2400595.0,
+      "xa_tech_4g": 2446275.0,
+      "tech_5g": 0.0,
+      "xa_tech_5g": 0.0,
+      "pct_4g": 2.485722751644281,
+      "xa_pct_4g": 2.527327505113079,
+      "pct_5g": 0.0,
+      "xa_pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "xa_distinct_locality": 1152.0,
+      "distinct_cellname": 34864.0,
+      "xa_distinct_cellname": 34820.0
+    },
+    {
+      "date": "2026-03-19",
+      "semaine": "S-2",
+      "volume": 96634142.0,
+      "xa_volume": 96844359.0,
+      "distinct_msisdn": 96634142.0,
+      "xa_distinct_msisdn": 96844359.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1375.0,
+      "distinct_cgi": 51538.0,
+      "xa_distinct_cgi": 51459.0,
+      "distinct_commune": 79.0,
+      "xa_distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "xa_distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "xa_distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "xa_distinct_dealer": 8.0,
+      "tech_2g": 40625257.0,
+      "xa_tech_2g": 40771284.0,
+      "tech_3g": 53601188.0,
+      "xa_tech_3g": 53618109.0,
+      "tech_4g": 2407697.0,
+      "xa_tech_4g": 2454966.0,
+      "tech_5g": 0.0,
+      "xa_tech_5g": 0.0,
+      "pct_4g": 2.491559349696508,
+      "xa_pct_4g": 2.5349602448192154,
+      "pct_5g": 0.0,
+      "xa_pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "xa_distinct_locality": 1152.0,
+      "distinct_cellname": 35011.0,
+      "xa_distinct_cellname": 34960.0
+    },
+    {
+      "date": "2026-03-22",
+      "semaine": "S-1",
+      "volume": 96731317.0,
+      "distinct_msisdn": 96731317.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51478.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40684435.0,
+      "tech_3g": 53620849.0,
+      "tech_4g": 2426033.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.5080119605938993,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34984.0
+    },
+    {
+      "date": "2026-03-23",
+      "semaine": "S-1",
+      "volume": 96750415.0,
+      "distinct_msisdn": 96750415.0,
+      "distinct_site": 1375.0,
+      "distinct_cgi": 51439.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40692611.0,
+      "tech_3g": 53626340.0,
+      "tech_4g": 2431464.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.513130305435899,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34892.0
+    },
+    {
+      "date": "2026-03-24",
+      "semaine": "S-1",
+      "volume": 96771866.0,
+      "distinct_msisdn": 96771866.0,
+      "distinct_site": 1376.0,
+      "distinct_cgi": 51447.0,
+      "distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "tech_2g": 40704339.0,
+      "tech_3g": 53629985.0,
+      "tech_4g": 2437542.0,
+      "tech_5g": 0.0,
+      "pct_4g": 2.518853981796734,
+      "pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "distinct_cellname": 34877.0
+    },
+    {
+      "date": "2026-03-25",
+      "semaine": "S-1",
+      "volume": 96792956.0,
+      "xa_volume": 96575332.0,
+      "distinct_msisdn": 96792956.0,
+      "xa_distinct_msisdn": 96575332.0,
+      "distinct_site": 1376.0,
+      "xa_distinct_site": 1375.0,
+      "distinct_cgi": 51439.0,
+      "xa_distinct_cgi": 51507.0,
+      "distinct_commune": 79.0,
+      "xa_distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "xa_distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "xa_distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "xa_distinct_dealer": 8.0,
+      "tech_2g": 40722023.0,
+      "xa_tech_2g": 40563828.0,
+      "tech_3g": 53624658.0,
+      "xa_tech_3g": 53610909.0,
+      "tech_4g": 2446275.0,
+      "xa_tech_4g": 2400595.0,
+      "tech_5g": 0.0,
+      "xa_tech_5g": 0.0,
+      "pct_4g": 2.527327505113079,
+      "xa_pct_4g": 2.485722751644281,
+      "pct_5g": 0.0,
+      "xa_pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "xa_distinct_locality": 1152.0,
+      "distinct_cellname": 34820.0,
+      "xa_distinct_cellname": 34864.0
+    },
+    {
+      "date": "2026-03-26",
+      "semaine": "S-1",
+      "volume": 96844359.0,
+      "xa_volume": 96634142.0,
+      "distinct_msisdn": 96844359.0,
+      "xa_distinct_msisdn": 96634142.0,
+      "distinct_site": 1375.0,
+      "xa_distinct_site": 1376.0,
+      "distinct_cgi": 51459.0,
+      "xa_distinct_cgi": 51538.0,
+      "distinct_commune": 79.0,
+      "xa_distinct_commune": 79.0,
+      "distinct_departement": 14.0,
+      "xa_distinct_departement": 14.0,
+      "distinct_region": 7.0,
+      "xa_distinct_region": 7.0,
+      "distinct_dealer": 8.0,
+      "xa_distinct_dealer": 8.0,
+      "tech_2g": 40771284.0,
+      "xa_tech_2g": 40625257.0,
+      "tech_3g": 53618109.0,
+      "xa_tech_3g": 53601188.0,
+      "tech_4g": 2454966.0,
+      "xa_tech_4g": 2407697.0,
+      "tech_5g": 0.0,
+      "xa_tech_5g": 0.0,
+      "pct_4g": 2.5349602448192154,
+      "xa_pct_4g": 2.491559349696508,
+      "pct_5g": 0.0,
+      "xa_pct_5g": 0.0,
+      "distinct_locality": 1152.0,
+      "xa_distinct_locality": 1152.0,
+      "distinct_cellname": 34960.0,
+      "xa_distinct_cellname": 35011.0
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "CRITIQUE",
+      "check": "Jours manquants",
+      "message": "2 jour(s) manquant(s)"
+    }
+  ],
+  "anomalies_detail": [
+    {
+      "date": "2026-03-21",
+      "type": "Jours manquants",
+      "severite": "critique",
+      "kpi": null,
+      "valeur": null,
+      "xa": null,
+      "variation": null,
+      "msg": "Jour manquant : 2026-03-21"
+    },
+    {
+      "date": "2026-03-20",
+      "type": "Jours manquants",
+      "severite": "critique",
+      "kpi": null,
+      "valeur": null,
+      "xa": null,
+      "variation": null,
+      "msg": "Jour manquant : 2026-03-20"
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "run_date": "2026-03-25 08:54:27",
+  "nb_datamarts": 18,
+  "global": {
+    "nb_ok": 0,
+    "nb_warn": 0,
+    "nb_fail": 18
+  },
+  "datamarts": [
+    {
+      "nom": "PROD_MSISDN_RGS_SNAP",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Volumétrie KO (42)",
+        "Outliers (LOWS:0 HIGHS:1)",
+        "Trend anomalies (70)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "RGS",
+      "description": ""
+    },
+    {
+      "nom": "FACT_MOMO_NON_FINAN_VALUE",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Complétude (28 colonne(s) critique(s))",
+        "Volumétrie KO (2)",
+        "Trend anomalies (6)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "PROD_RGS_COMPETITORS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Volumétrie KO (51)",
+        "Outliers (LOWS:3 HIGHS:0)",
+        "Trend anomalies (34)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-23",
+      "derniere_date": "2026-03-23",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "COMP",
+      "description": ""
+    },
+    {
+      "nom": "FACT_MOMO_NON_FINAN",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 1,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (2)",
+        "Outliers (LOWS:1 HIGHS:0)"
+      ],
+      "warnings": [
+        "Trend (3 warnings)"
+      ],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 29,
+      "doublons": 0,
+      "jours_manquants": 2,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "FACT_MOMO_PARTNE",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 4,
+      "nb_warnings": 0,
+      "nb_ok": 3,
+      "critiques": [
+        "Doublons (42)",
+        "Jours manquants (5)",
+        "Volumétrie KO (9)",
+        "Trend anomalies (61)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 47,
+      "doublons": 42,
+      "jours_manquants": 5,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "PROD_BANDEVALUE_CELL",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 4,
+      "nb_warnings": 0,
+      "nb_ok": 3,
+      "critiques": [
+        "Jours manquants (5)",
+        "Volumétrie KO (3)",
+        "Outliers (LOWS:5 HIGHS:0)",
+        "Trend anomalies (4)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 26,
+      "doublons": 0,
+      "jours_manquants": 5,
+      "projet": "RESEAU",
+      "description": ""
+    },
+    {
+      "nom": "PROD_CXO_HOURLY_ANALYSIS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Volumétrie KO (33)",
+        "Outliers (LOWS:0 HIGHS:2)",
+        "Trend anomalies (83)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "CXO",
+      "description": ""
+    },
+    {
+      "nom": "PROD_EBU_CUG_TRAFFIC",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 4,
+      "nb_warnings": 0,
+      "nb_ok": 3,
+      "critiques": [
+        "Jours manquants (5)",
+        "Volumétrie KO (9)",
+        "Outliers (LOWS:3 HIGHS:0)",
+        "Trend anomalies (15)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 26,
+      "doublons": 0,
+      "jours_manquants": 5,
+      "projet": "EBU",
+      "description": ""
+    },
+    {
+      "nom": "KYC_PRIMARY_SIM_SCORING",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Volumétrie KO (17)",
+        "Outliers (LOWS:1 HIGHS:0)",
+        "Trend anomalies (4)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-23",
+      "derniere_date": "2026-03-23",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "KYC",
+      "description": ""
+    },
+    {
+      "nom": "PROD_IT_CGI_DATA",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Volumétrie KO (13)",
+        "Outliers (LOWS:9 HIGHS:0)",
+        "Trend anomalies (20)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "CGI_DATA",
+      "description": ""
+    },
+    {
+      "nom": "BENIN_WHO_SEES_WHO_V2",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 4,
+      "nb_warnings": 0,
+      "nb_ok": 3,
+      "critiques": [
+        "Jours manquants (4)",
+        "Volumétrie KO (6)",
+        "Outliers (LOWS:1 HIGHS:0)",
+        "Trend anomalies (14)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 27,
+      "doublons": 0,
+      "jours_manquants": 4,
+      "projet": "COMP",
+      "description": ""
+    },
+    {
+      "nom": "PROD_CUSTOMER_DATA_KPIS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Volumétrie KO (9)",
+        "Outliers (LOWS:9 HIGHS:2)",
+        "Trend anomalies (15)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "DATA",
+      "description": ""
+    },
+    {
+      "nom": "KYC_HIGH_CLTV_SCORING",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 2,
+      "nb_warnings": 0,
+      "nb_ok": 5,
+      "critiques": [
+        "Volumétrie KO (19)",
+        "Trend anomalies (65)"
+      ],
+      "warnings": [],
+      "freshness": "2j retard — 2026-03-23",
+      "derniere_date": "2026-03-23",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "KYC",
+      "description": ""
+    },
+    {
+      "nom": "PROD_CXO_BI",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Volumétrie KO (39)",
+        "Outliers (LOWS:0 HIGHS:1)",
+        "Trend anomalies (62)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 31,
+      "doublons": 0,
+      "jours_manquants": 0,
+      "projet": "CXO",
+      "description": ""
+    },
+    {
+      "nom": "PROD_HD_MOMO_REFILL_TRX",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (1)",
+        "Volumétrie KO (5)",
+        "Trend anomalies (19)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 30,
+      "doublons": 0,
+      "jours_manquants": 1,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "LOCATION_SUBS",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 1,
+      "nb_warnings": 0,
+      "nb_ok": 6,
+      "critiques": [
+        "Jours manquants (2)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 5,
+      "doublons": 0,
+      "jours_manquants": 2,
+      "projet": "GEO",
+      "description": ""
+    },
+    {
+      "nom": "FACT_MOMO_ALL_POWER_BI",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Jours manquants (1)",
+        "Volumétrie KO (1)",
+        "Trend anomalies (13)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 30,
+      "doublons": 0,
+      "jours_manquants": 1,
+      "projet": "MOMO",
+      "description": ""
+    },
+    {
+      "nom": "LOCATION_SUBS_HIST",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 1,
+      "nb_warnings": 0,
+      "nb_ok": 6,
+      "critiques": [
+        "Jours manquants (7)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-24",
+      "derniere_date": "2026-03-24",
+      "nb_jours": 24,
+      "doublons": 0,
+      "jours_manquants": 7,
+      "projet": "GEO",
+      "description": ""
+    }
+  ]
+}

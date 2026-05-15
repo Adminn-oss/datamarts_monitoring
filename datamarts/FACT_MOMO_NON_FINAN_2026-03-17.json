@@ -1,0 +1,341 @@
+{
+  "run_date": "2026-03-17 11:30:54",
+  "nom": "FACT_MOMO_NON_FINAN",
+  "statut": "❌ ANOMALIE",
+  "resume": {
+    "critiques": [],
+    "warnings": [],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers",
+      "Trend"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 0,
+    "nb_ok": 7
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "❌ 4j sans mise à jour — 2026-03-13",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 0,
+    "nb_jours": 1,
+    "derniere_date": "2026-03-13"
+  },
+  "kpis_disponibles": [
+    "MAU1",
+    "MAU7",
+    "MAU30",
+    "MAU90",
+    "RGA1",
+    "RGA7",
+    "RGA30",
+    "RGA90",
+    "APP_USER1",
+    "APP_USER7",
+    "APP_USER30",
+    "APP_USER90",
+    "C2B1",
+    "C2B7",
+    "C2B30",
+    "MAB30"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-13",
+      "MAU1": 158302.0,
+      "MAU7": 313769.0,
+      "MAU30": 529260.0,
+      "MAU90": 833966.0,
+      "RGA1": 7749.0,
+      "RGA7": 15614.0,
+      "RGA30": 19769.0,
+      "RGA90": 22948.0,
+      "APP_USER1": 32736.0,
+      "APP_USER7": 87434.0,
+      "APP_USER30": 138512.0,
+      "APP_USER90": 187311.0,
+      "C2B1": 16771.0,
+      "C2B7": 74559.0,
+      "C2B30": 165030.0,
+      "MAB30": 15321.0
+    }
+  ],
+  "kpi_stats": {
+    "MAU1": {
+      "mean": 158302.0,
+      "std": 0.0,
+      "min": 158302.0,
+      "max": 158302.0,
+      "upper_band": 158302.0,
+      "lower_band": 158302.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MAU7": {
+      "mean": 313769.0,
+      "std": 0.0,
+      "min": 313769.0,
+      "max": 313769.0,
+      "upper_band": 313769.0,
+      "lower_band": 313769.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MAU30": {
+      "mean": 529260.0,
+      "std": 0.0,
+      "min": 529260.0,
+      "max": 529260.0,
+      "upper_band": 529260.0,
+      "lower_band": 529260.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MAU90": {
+      "mean": 833966.0,
+      "std": 0.0,
+      "min": 833966.0,
+      "max": 833966.0,
+      "upper_band": 833966.0,
+      "lower_band": 833966.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "RGA1": {
+      "mean": 7749.0,
+      "std": 0.0,
+      "min": 7749.0,
+      "max": 7749.0,
+      "upper_band": 7749.0,
+      "lower_band": 7749.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "RGA7": {
+      "mean": 15614.0,
+      "std": 0.0,
+      "min": 15614.0,
+      "max": 15614.0,
+      "upper_band": 15614.0,
+      "lower_band": 15614.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "RGA30": {
+      "mean": 19769.0,
+      "std": 0.0,
+      "min": 19769.0,
+      "max": 19769.0,
+      "upper_band": 19769.0,
+      "lower_band": 19769.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "RGA90": {
+      "mean": 22948.0,
+      "std": 0.0,
+      "min": 22948.0,
+      "max": 22948.0,
+      "upper_band": 22948.0,
+      "lower_band": 22948.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "APP_USER1": {
+      "mean": 32736.0,
+      "std": 0.0,
+      "min": 32736.0,
+      "max": 32736.0,
+      "upper_band": 32736.0,
+      "lower_band": 32736.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "APP_USER7": {
+      "mean": 87434.0,
+      "std": 0.0,
+      "min": 87434.0,
+      "max": 87434.0,
+      "upper_band": 87434.0,
+      "lower_band": 87434.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "APP_USER30": {
+      "mean": 138512.0,
+      "std": 0.0,
+      "min": 138512.0,
+      "max": 138512.0,
+      "upper_band": 138512.0,
+      "lower_band": 138512.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "APP_USER90": {
+      "mean": 187311.0,
+      "std": 0.0,
+      "min": 187311.0,
+      "max": 187311.0,
+      "upper_band": 187311.0,
+      "lower_band": 187311.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "C2B1": {
+      "mean": 16771.0,
+      "std": 0.0,
+      "min": 16771.0,
+      "max": 16771.0,
+      "upper_band": 16771.0,
+      "lower_band": 16771.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "C2B7": {
+      "mean": 74559.0,
+      "std": 0.0,
+      "min": 74559.0,
+      "max": 74559.0,
+      "upper_band": 74559.0,
+      "lower_band": 74559.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "C2B30": {
+      "mean": 165030.0,
+      "std": 0.0,
+      "min": 165030.0,
+      "max": 165030.0,
+      "upper_band": 165030.0,
+      "lower_band": 165030.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "MAB30": {
+      "mean": 15321.0,
+      "std": 0.0,
+      "min": 15321.0,
+      "max": 15321.0,
+      "upper_band": 15321.0,
+      "lower_band": 15321.0,
+      "trend": [
+        null
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-13",
+      "MAU1": 158302.0,
+      "MAU7": 313769.0,
+      "MAU30": 529260.0,
+      "MAU90": 833966.0,
+      "RGA1": 7749.0,
+      "RGA7": 15614.0,
+      "RGA30": 19769.0,
+      "RGA90": 22948.0,
+      "APP_USER1": 32736.0,
+      "APP_USER7": 87434.0,
+      "APP_USER30": 138512.0,
+      "APP_USER90": 187311.0,
+      "C2B1": 16771.0,
+      "C2B7": 74559.0,
+      "C2B30": 165030.0,
+      "MAB30": 15321.0
+    }
+  ],
+  "anomalies": []
+}

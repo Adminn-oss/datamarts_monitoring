@@ -1,0 +1,879 @@
+{
+  "run_date": "2026-05-07 17:29:09",
+  "nom": "AIR_REFILL_MA",
+  "statut": "✅ OK",
+  "resume": {
+    "critiques": [],
+    "warnings": [
+      "Trend (2 warnings)"
+    ],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 1,
+    "nb_ok": 6
+  },
+  "snapshot_jour": [
+    {
+      "check": "Complétude",
+      "statut": "ok",
+      "detail": "Aucune valeur nulle le 2026-05-06"
+    },
+    {
+      "check": "Doublons",
+      "statut": "ok",
+      "detail": "Aucun doublon le 2026-05-06"
+    },
+    {
+      "check": "Jours manquants",
+      "statut": "ok",
+      "detail": "Série continue jusqu'au 2026-05-06"
+    },
+    {
+      "check": "Freshness",
+      "statut": "ok",
+      "detail": "À jour — 2026-05-06"
+    },
+    {
+      "check": "Volumétrie",
+      "statut": "ok",
+      "detail": "Volume normal le 2026-05-06"
+    },
+    {
+      "check": "Outliers Z-score",
+      "statut": "ok",
+      "detail": "Aucune valeur aberrante le 2026-05-06"
+    },
+    {
+      "check": "Trend MM7",
+      "statut": "warning",
+      "detail": "1 KPI(s) en vigilance tendance le 2026-05-06"
+    }
+  ],
+  "sante_periode": {
+    "nb_anomalies_total": 0,
+    "nb_warnings_total": 2,
+    "score_stabilite": 96,
+    "niveau": "stable"
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "À jour — 2026-05-06",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 2,
+    "nb_jours": 4,
+    "derniere_date": "2026-05-06"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "total_trx_amount",
+    "avg_trx_amount",
+    "voucher_refill",
+    "non_voucher_refill",
+    "distinct_refill_type",
+    "distinct_trx_type",
+    "distinct_account",
+    "pct_voucher",
+    "prepaid_refill",
+    "distinct_channel",
+    "max_trx_amount",
+    "distinct_agent",
+    "distinct_subscriber"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-05-03",
+      "volume": 2793709.0,
+      "distinct_msisdn": 1778432.0,
+      "total_trx_amount": 351737404.0,
+      "avg_trx_amount": 125.90337934265881,
+      "voucher_refill": 0.0,
+      "non_voucher_refill": 0.0,
+      "distinct_refill_type": 2.0,
+      "distinct_trx_type": 71.0,
+      "distinct_account": 1778432.0,
+      "pct_voucher": 0.0,
+      "prepaid_refill": 0.0,
+      "distinct_channel": 3.0,
+      "max_trx_amount": 396000.0,
+      "distinct_agent": 1.0,
+      "distinct_subscriber": 1778432.0
+    },
+    {
+      "date": "2026-05-04",
+      "volume": 2878123.0,
+      "distinct_msisdn": 1828449.0,
+      "total_trx_amount": 396002328.5,
+      "avg_trx_amount": 137.59048119208248,
+      "voucher_refill": 0.0,
+      "non_voucher_refill": 0.0,
+      "distinct_refill_type": 2.0,
+      "distinct_trx_type": 87.0,
+      "distinct_account": 1828449.0,
+      "pct_voucher": 0.0,
+      "prepaid_refill": 0.0,
+      "distinct_channel": 4.0,
+      "max_trx_amount": 300000.0,
+      "distinct_agent": 1.0,
+      "distinct_subscriber": 1828449.0
+    },
+    {
+      "date": "2026-05-05",
+      "volume": 2834817.0,
+      "distinct_msisdn": 1804655.0,
+      "total_trx_amount": 379980691.0,
+      "avg_trx_amount": 134.04064212963306,
+      "voucher_refill": 0.0,
+      "non_voucher_refill": 0.0,
+      "distinct_refill_type": 2.0,
+      "distinct_trx_type": 90.0,
+      "distinct_account": 1804655.0,
+      "pct_voucher": 0.0,
+      "prepaid_refill": 0.0,
+      "distinct_channel": 4.0,
+      "max_trx_amount": 200000.0,
+      "distinct_agent": 1.0,
+      "distinct_subscriber": 1804655.0
+    },
+    {
+      "date": "2026-05-06",
+      "volume": 2855789.0,
+      "distinct_msisdn": 1799944.0,
+      "total_trx_amount": 386339607.0,
+      "avg_trx_amount": 135.28296628357347,
+      "voucher_refill": 0.0,
+      "non_voucher_refill": 0.0,
+      "distinct_refill_type": 2.0,
+      "distinct_trx_type": 77.0,
+      "distinct_account": 1799944.0,
+      "pct_voucher": 0.0,
+      "prepaid_refill": 0.0,
+      "distinct_channel": 4.0,
+      "max_trx_amount": 372203.0,
+      "distinct_agent": 1.0,
+      "distinct_subscriber": 1799944.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 2840609.5,
+      "std": 31108.24,
+      "min": 2793709.0,
+      "max": 2878123.0,
+      "upper_band": 2902825.98,
+      "lower_band": 2778393.02,
+      "trend": [
+        null,
+        null,
+        2835916.0,
+        2835549.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 1802870.0,
+      "std": 17771.11,
+      "min": 1778432.0,
+      "max": 1828449.0,
+      "upper_band": 1838412.21,
+      "lower_band": 1767327.79,
+      "trend": [
+        null,
+        null,
+        1803440.5,
+        1803845.33
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "total_trx_amount": {
+      "mean": 378515007.62,
+      "std": 16478918.58,
+      "min": 351737404.0,
+      "max": 396002328.5,
+      "upper_band": 411472844.79,
+      "lower_band": 345557170.46,
+      "trend": [
+        null,
+        null,
+        373869866.25,
+        375906807.83
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "avg_trx_amount": {
+      "mean": 133.2,
+      "std": 4.4,
+      "min": 125.9,
+      "max": 137.59,
+      "upper_band": 142.01,
+      "lower_band": 124.4,
+      "trend": [
+        null,
+        null,
+        131.75,
+        132.51
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "voucher_refill": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "non_voucher_refill": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_refill_type": {
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "max": 2.0,
+      "upper_band": 2.0,
+      "lower_band": 2.0,
+      "trend": [
+        null,
+        null,
+        2.0,
+        2.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_trx_type": {
+      "mean": 81.25,
+      "std": 7.63,
+      "min": 71.0,
+      "max": 90.0,
+      "upper_band": 96.51,
+      "lower_band": 65.99,
+      "trend": [
+        null,
+        null,
+        79.0,
+        82.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_account": {
+      "mean": 1802870.0,
+      "std": 17771.11,
+      "min": 1778432.0,
+      "max": 1828449.0,
+      "upper_band": 1838412.21,
+      "lower_band": 1767327.79,
+      "trend": [
+        null,
+        null,
+        1803440.5,
+        1803845.33
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_voucher": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "prepaid_refill": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_channel": {
+      "mean": 3.75,
+      "std": 0.43,
+      "min": 3.0,
+      "max": 4.0,
+      "upper_band": 4.62,
+      "lower_band": 2.88,
+      "trend": [
+        null,
+        null,
+        3.5,
+        3.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "max_trx_amount": {
+      "mean": 317050.75,
+      "std": 76266.57,
+      "min": 200000.0,
+      "max": 396000.0,
+      "upper_band": 469583.9,
+      "lower_band": 164517.6,
+      "trend": [
+        null,
+        null,
+        348000.0,
+        298666.67
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_agent": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "upper_band": 1.0,
+      "lower_band": 1.0,
+      "trend": [
+        null,
+        null,
+        1.0,
+        1.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_subscriber": {
+      "mean": 1802870.0,
+      "std": 17771.11,
+      "min": 1778432.0,
+      "max": 1828449.0,
+      "upper_band": 1838412.21,
+      "lower_band": 1767327.79,
+      "trend": [
+        null,
+        null,
+        1803440.5,
+        1803845.33
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [],
+  "trend_detail": [
+    {
+      "date_key": "2026-05-03",
+      "kpi": "volume",
+      "valeur": 2793709.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "volume",
+      "valeur": 2878123.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "volume",
+      "valeur": 2834817.0,
+      "ecart_mm7": "-0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "volume",
+      "valeur": 2855789.0,
+      "ecart_mm7": "+0.7%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "distinct_msisdn",
+      "valeur": 1778432.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "distinct_msisdn",
+      "valeur": 1828449.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "distinct_msisdn",
+      "valeur": 1804655.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "distinct_msisdn",
+      "valeur": 1799944.0,
+      "ecart_mm7": "-0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "total_trx_amount",
+      "valeur": 351737404.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "total_trx_amount",
+      "valeur": 396002328.5,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "total_trx_amount",
+      "valeur": 379980691.0,
+      "ecart_mm7": "+1.6%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "total_trx_amount",
+      "valeur": 386339607.0,
+      "ecart_mm7": "+2.8%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "avg_trx_amount",
+      "valeur": 125.9033793427,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "avg_trx_amount",
+      "valeur": 137.5904811921,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "avg_trx_amount",
+      "valeur": 134.0406421296,
+      "ecart_mm7": "+1.7%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "avg_trx_amount",
+      "valeur": 135.2829662836,
+      "ecart_mm7": "+2.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "distinct_refill_type",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "distinct_refill_type",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "distinct_refill_type",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "distinct_refill_type",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "distinct_trx_type",
+      "valeur": 71.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "distinct_trx_type",
+      "valeur": 87.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "distinct_trx_type",
+      "valeur": 90.0,
+      "ecart_mm7": "+13.9%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "distinct_trx_type",
+      "valeur": 77.0,
+      "ecart_mm7": "-6.9%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "distinct_account",
+      "valeur": 1778432.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "distinct_account",
+      "valeur": 1828449.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "distinct_account",
+      "valeur": 1804655.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "distinct_account",
+      "valeur": 1799944.0,
+      "ecart_mm7": "-0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "distinct_channel",
+      "valeur": 3.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "distinct_channel",
+      "valeur": 4.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "distinct_channel",
+      "valeur": 4.0,
+      "ecart_mm7": "+14.3%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "distinct_channel",
+      "valeur": 4.0,
+      "ecart_mm7": "+9.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "max_trx_amount",
+      "valeur": 396000.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "max_trx_amount",
+      "valeur": 300000.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "max_trx_amount",
+      "valeur": 200000.0,
+      "ecart_mm7": "-42.5%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "max_trx_amount",
+      "valeur": 372203.0,
+      "ecart_mm7": "+24.6%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "distinct_agent",
+      "valeur": 1.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "distinct_agent",
+      "valeur": 1.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "distinct_agent",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "distinct_agent",
+      "valeur": 1.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-03",
+      "kpi": "distinct_subscriber",
+      "valeur": 1778432.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-04",
+      "kpi": "distinct_subscriber",
+      "valeur": 1828449.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-05-05",
+      "kpi": "distinct_subscriber",
+      "valeur": 1804655.0,
+      "ecart_mm7": "+0.1%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-05-06",
+      "kpi": "distinct_subscriber",
+      "valeur": 1799944.0,
+      "ecart_mm7": "-0.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-05-03",
+      "semaine": "S-1",
+      "volume": 2793709.0,
+      "distinct_msisdn": 1778432.0,
+      "total_trx_amount": 351737404.0,
+      "avg_trx_amount": 125.90337934265881,
+      "voucher_refill": 0.0,
+      "non_voucher_refill": 0.0,
+      "distinct_refill_type": 2.0,
+      "distinct_trx_type": 71.0,
+      "distinct_account": 1778432.0,
+      "pct_voucher": 0.0,
+      "prepaid_refill": 0.0,
+      "distinct_channel": 3.0,
+      "max_trx_amount": 396000.0,
+      "distinct_agent": 1.0,
+      "distinct_subscriber": 1778432.0
+    },
+    {
+      "date": "2026-05-04",
+      "semaine": "S-1",
+      "volume": 2878123.0,
+      "distinct_msisdn": 1828449.0,
+      "total_trx_amount": 396002328.5,
+      "avg_trx_amount": 137.59048119208248,
+      "voucher_refill": 0.0,
+      "non_voucher_refill": 0.0,
+      "distinct_refill_type": 2.0,
+      "distinct_trx_type": 87.0,
+      "distinct_account": 1828449.0,
+      "pct_voucher": 0.0,
+      "prepaid_refill": 0.0,
+      "distinct_channel": 4.0,
+      "max_trx_amount": 300000.0,
+      "distinct_agent": 1.0,
+      "distinct_subscriber": 1828449.0
+    },
+    {
+      "date": "2026-05-05",
+      "semaine": "S-1",
+      "volume": 2834817.0,
+      "distinct_msisdn": 1804655.0,
+      "total_trx_amount": 379980691.0,
+      "avg_trx_amount": 134.04064212963306,
+      "voucher_refill": 0.0,
+      "non_voucher_refill": 0.0,
+      "distinct_refill_type": 2.0,
+      "distinct_trx_type": 90.0,
+      "distinct_account": 1804655.0,
+      "pct_voucher": 0.0,
+      "prepaid_refill": 0.0,
+      "distinct_channel": 4.0,
+      "max_trx_amount": 200000.0,
+      "distinct_agent": 1.0,
+      "distinct_subscriber": 1804655.0
+    },
+    {
+      "date": "2026-05-06",
+      "semaine": "S-1",
+      "volume": 2855789.0,
+      "distinct_msisdn": 1799944.0,
+      "total_trx_amount": 386339607.0,
+      "avg_trx_amount": 135.28296628357347,
+      "voucher_refill": 0.0,
+      "non_voucher_refill": 0.0,
+      "distinct_refill_type": 2.0,
+      "distinct_trx_type": 77.0,
+      "distinct_account": 1799944.0,
+      "pct_voucher": 0.0,
+      "prepaid_refill": 0.0,
+      "distinct_channel": 4.0,
+      "max_trx_amount": 372203.0,
+      "distinct_agent": 1.0,
+      "distinct_subscriber": 1799944.0
+    }
+  ],
+  "anomalies": [],
+  "anomalies_detail": []
+}

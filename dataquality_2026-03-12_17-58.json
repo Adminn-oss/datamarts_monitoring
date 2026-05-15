@@ -1,0 +1,29 @@
+{
+  "run_date": "2026-03-12 17:58:58",
+  "nb_datamarts": 1,
+  "global": {
+    "nb_ok": 0,
+    "nb_warn": 0,
+    "nb_fail": 1
+  },
+  "datamarts": [
+    {
+      "nom": "PROD_IT_CGI_DATA",
+      "statut": "❌ ANOMALIE",
+      "nb_critiques": 3,
+      "nb_warnings": 0,
+      "nb_ok": 4,
+      "critiques": [
+        "Doublons (62)",
+        "Volumétrie KO (1)",
+        "Trend anomalies (7)"
+      ],
+      "warnings": [],
+      "freshness": "1j retard — 2026-03-11",
+      "derniere_date": "2026-03-11",
+      "nb_jours": 90,
+      "doublons": 62,
+      "jours_manquants": 0
+    }
+  ]
+}

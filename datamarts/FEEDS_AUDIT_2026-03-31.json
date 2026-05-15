@@ -1,0 +1,811 @@
+{
+  "run_date": "2026-03-31 16:17:15",
+  "nom": "FEEDS_AUDIT",
+  "statut": "✅ OK",
+  "resume": {
+    "critiques": [],
+    "warnings": [
+      "Trend (5 warnings)"
+    ],
+    "ok": [
+      "Complétude",
+      "Doublons",
+      "Jours manquants",
+      "Freshness",
+      "Volumétrie",
+      "Outliers"
+    ],
+    "nb_crit": 0,
+    "nb_warn": 1,
+    "nb_ok": 6
+  },
+  "snapshot_jour": [
+    {
+      "check": "Complétude",
+      "statut": "ok",
+      "detail": "Aucune valeur nulle le 2026-03-30"
+    },
+    {
+      "check": "Doublons",
+      "statut": "ok",
+      "detail": "Aucun doublon le 2026-03-30"
+    },
+    {
+      "check": "Jours manquants",
+      "statut": "ok",
+      "detail": "Série continue jusqu'au 2026-03-30"
+    },
+    {
+      "check": "Freshness",
+      "statut": "ok",
+      "detail": "À jour — 2026-03-30"
+    },
+    {
+      "check": "Volumétrie",
+      "statut": "ok",
+      "detail": "Volume normal le 2026-03-30"
+    },
+    {
+      "check": "Outliers Z-score",
+      "statut": "ok",
+      "detail": "Aucune valeur aberrante le 2026-03-30"
+    },
+    {
+      "check": "Trend MM7",
+      "statut": "warning",
+      "detail": "5 KPI(s) en vigilance tendance le 2026-03-30"
+    }
+  ],
+  "sante_periode": {
+    "nb_anomalies_total": 0,
+    "nb_warnings_total": 5,
+    "score_stabilite": 90,
+    "niveau": "stable"
+  },
+  "details": {
+    "completude": "0 critique(s), 0 warning(s)",
+    "doublons": 0,
+    "dates_doublons": [],
+    "jours_manquants": 0,
+    "dates_manquantes": [],
+    "lows": 0,
+    "highs": 0,
+    "freshness": "À jour — 2026-03-30",
+    "volumetrie_ko": 0,
+    "volumetrie_warn": 0,
+    "trend_anomalies": 0,
+    "trend_warnings": 5,
+    "nb_jours": 3,
+    "derniere_date": "2026-03-30"
+  },
+  "kpis_disponibles": [
+    "volume",
+    "distinct_msisdn",
+    "distinct_trx_type",
+    "distinct_status",
+    "success",
+    "failed",
+    "rejected",
+    "pct_success",
+    "distinct_init_user",
+    "distinct_real_user",
+    "distinct_session",
+    "distinct_bank_dom",
+    "kyc_operations",
+    "register_ops",
+    "update_ops",
+    "distinct_profile"
+  ],
+  "kpi_data": [
+    {
+      "date": "2026-03-28",
+      "volume": 36162475.0,
+      "distinct_msisdn": 7556.0,
+      "distinct_trx_type": 224.0,
+      "distinct_status": 2.0,
+      "success": 35443555.0,
+      "failed": 0.0,
+      "rejected": 0.0,
+      "pct_success": 98.01197235532136,
+      "distinct_init_user": 1333467.0,
+      "distinct_real_user": 1307946.0,
+      "distinct_session": 17790966.0,
+      "distinct_bank_dom": 3.0,
+      "kyc_operations": 0.0,
+      "register_ops": 12852.0,
+      "update_ops": 3793.0,
+      "distinct_profile": 24.0
+    },
+    {
+      "date": "2026-03-29",
+      "volume": 32013086.0,
+      "distinct_msisdn": 4141.0,
+      "distinct_trx_type": 193.0,
+      "distinct_status": 2.0,
+      "success": 31344365.0,
+      "failed": 0.0,
+      "rejected": 0.0,
+      "pct_success": 97.91110110409224,
+      "distinct_init_user": 1251930.0,
+      "distinct_real_user": 1226124.0,
+      "distinct_session": 16322105.0,
+      "distinct_bank_dom": 2.0,
+      "kyc_operations": 0.0,
+      "register_ops": 7262.0,
+      "update_ops": 2021.0,
+      "distinct_profile": 11.0
+    },
+    {
+      "date": "2026-03-30",
+      "volume": 37321399.0,
+      "distinct_msisdn": 9590.0,
+      "distinct_trx_type": 245.0,
+      "distinct_status": 2.0,
+      "success": 36464233.0,
+      "failed": 0.0,
+      "rejected": 0.0,
+      "pct_success": 97.70328545293813,
+      "distinct_init_user": 1362287.0,
+      "distinct_real_user": 1336280.0,
+      "distinct_session": 17988081.0,
+      "distinct_bank_dom": 4.0,
+      "kyc_operations": 0.0,
+      "register_ops": 15224.0,
+      "update_ops": 5762.0,
+      "distinct_profile": 45.0
+    }
+  ],
+  "kpi_stats": {
+    "volume": {
+      "mean": 35165653.33,
+      "std": 2278857.43,
+      "min": 32013086.0,
+      "max": 37321399.0,
+      "upper_band": 39723368.2,
+      "lower_band": 30607938.47,
+      "trend": [
+        null,
+        null,
+        34087780.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_msisdn": {
+      "mean": 7095.67,
+      "std": 2248.23,
+      "min": 4141.0,
+      "max": 9590.0,
+      "upper_band": 11592.13,
+      "lower_band": 2599.2,
+      "trend": [
+        null,
+        null,
+        5848.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_trx_type": {
+      "mean": 220.67,
+      "std": 21.36,
+      "min": 193.0,
+      "max": 245.0,
+      "upper_band": 263.39,
+      "lower_band": 177.95,
+      "trend": [
+        null,
+        null,
+        208.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_status": {
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "max": 2.0,
+      "upper_band": 2.0,
+      "lower_band": 2.0,
+      "trend": [
+        null,
+        null,
+        2.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "success": {
+      "mean": 34417384.33,
+      "std": 2212544.8,
+      "min": 31344365.0,
+      "max": 36464233.0,
+      "upper_band": 38842473.94,
+      "lower_band": 29992294.73,
+      "trend": [
+        null,
+        null,
+        33393960.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "failed": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "rejected": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "pct_success": {
+      "mean": 97.88,
+      "std": 0.13,
+      "min": 97.7,
+      "max": 98.01,
+      "upper_band": 98.13,
+      "lower_band": 97.62,
+      "trend": [
+        null,
+        null,
+        97.96
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_init_user": {
+      "mean": 1315894.67,
+      "std": 46735.12,
+      "min": 1251930.0,
+      "max": 1362287.0,
+      "upper_band": 1409364.9,
+      "lower_band": 1222424.43,
+      "trend": [
+        null,
+        null,
+        1292698.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_real_user": {
+      "mean": 1290116.67,
+      "std": 46704.75,
+      "min": 1226124.0,
+      "max": 1336280.0,
+      "upper_band": 1383526.16,
+      "lower_band": 1196707.17,
+      "trend": [
+        null,
+        null,
+        1267035.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_session": {
+      "mean": 17367050.67,
+      "std": 743257.32,
+      "min": 16322105.0,
+      "max": 17988081.0,
+      "upper_band": 18853565.31,
+      "lower_band": 15880536.03,
+      "trend": [
+        null,
+        null,
+        17056535.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_bank_dom": {
+      "mean": 3.0,
+      "std": 0.82,
+      "min": 2.0,
+      "max": 4.0,
+      "upper_band": 4.63,
+      "lower_band": 1.37,
+      "trend": [
+        null,
+        null,
+        2.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "kyc_operations": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "upper_band": 0.0,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        0.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "register_ops": {
+      "mean": 11779.33,
+      "std": 3337.8,
+      "min": 7262.0,
+      "max": 15224.0,
+      "upper_band": 18454.92,
+      "lower_band": 5103.74,
+      "trend": [
+        null,
+        null,
+        10057.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "update_ops": {
+      "mean": 3858.67,
+      "std": 1527.96,
+      "min": 2021.0,
+      "max": 5762.0,
+      "upper_band": 6914.59,
+      "lower_band": 802.74,
+      "trend": [
+        null,
+        null,
+        2907.0
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    },
+    "distinct_profile": {
+      "mean": 26.67,
+      "std": 14.01,
+      "min": 11.0,
+      "max": 45.0,
+      "upper_band": 54.68,
+      "lower_band": 0.0,
+      "trend": [
+        null,
+        null,
+        17.5
+      ],
+      "anomalies": {
+        "lows": [],
+        "highs": []
+      }
+    }
+  },
+  "volumetrie": [],
+  "trend_detail": [
+    {
+      "date_key": "2026-03-28",
+      "kpi": "volume",
+      "valeur": 36162475.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "volume",
+      "valeur": 32013086.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "volume",
+      "valeur": 37321399.0,
+      "ecart_mm7": "+9.5%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "distinct_msisdn",
+      "valeur": 7556.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "distinct_msisdn",
+      "valeur": 4141.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "distinct_msisdn",
+      "valeur": 9590.0,
+      "ecart_mm7": "+64.0%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "distinct_trx_type",
+      "valeur": 224.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "distinct_trx_type",
+      "valeur": 193.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "distinct_trx_type",
+      "valeur": 245.0,
+      "ecart_mm7": "+17.5%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "distinct_status",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "distinct_status",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "distinct_status",
+      "valeur": 2.0,
+      "ecart_mm7": "+0.0%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "success",
+      "valeur": 35443555.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "success",
+      "valeur": 31344365.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "success",
+      "valeur": 36464233.0,
+      "ecart_mm7": "+9.2%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "pct_success",
+      "valeur": 98.0119723553,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "pct_success",
+      "valeur": 97.9111011041,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "pct_success",
+      "valeur": 97.7032854529,
+      "ecart_mm7": "-0.3%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "distinct_init_user",
+      "valeur": 1333467.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "distinct_init_user",
+      "valeur": 1251930.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "distinct_init_user",
+      "valeur": 1362287.0,
+      "ecart_mm7": "+5.4%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "distinct_real_user",
+      "valeur": 1307946.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "distinct_real_user",
+      "valeur": 1226124.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "distinct_real_user",
+      "valeur": 1336280.0,
+      "ecart_mm7": "+5.5%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "distinct_session",
+      "valeur": 17790966.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "distinct_session",
+      "valeur": 16322105.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "distinct_session",
+      "valeur": 17988081.0,
+      "ecart_mm7": "+5.5%",
+      "ecart_mm30": null,
+      "statut": "✅ OK"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "distinct_bank_dom",
+      "valeur": 3.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "distinct_bank_dom",
+      "valeur": 2.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "distinct_bank_dom",
+      "valeur": 4.0,
+      "ecart_mm7": "+60.0%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "register_ops",
+      "valeur": 12852.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "register_ops",
+      "valeur": 7262.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "register_ops",
+      "valeur": 15224.0,
+      "ecart_mm7": "+51.4%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "update_ops",
+      "valeur": 3793.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "update_ops",
+      "valeur": 2021.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "update_ops",
+      "valeur": 5762.0,
+      "ecart_mm7": "+98.2%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    },
+    {
+      "date_key": "2026-03-28",
+      "kpi": "distinct_profile",
+      "valeur": 24.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-29",
+      "kpi": "distinct_profile",
+      "valeur": 11.0,
+      "ecart_mm7": null,
+      "ecart_mm30": null,
+      "statut": "—"
+    },
+    {
+      "date_key": "2026-03-30",
+      "kpi": "distinct_profile",
+      "valeur": 45.0,
+      "ecart_mm7": "+157.1%",
+      "ecart_mm30": null,
+      "statut": "⚠️ WARNING"
+    }
+  ],
+  "comparaison_4sem": [
+    {
+      "date": "2026-03-28",
+      "semaine": "S-1",
+      "volume": 36162475.0,
+      "distinct_msisdn": 7556.0,
+      "distinct_trx_type": 224.0,
+      "distinct_status": 2.0,
+      "success": 35443555.0,
+      "failed": 0.0,
+      "rejected": 0.0,
+      "pct_success": 98.01197235532136,
+      "distinct_init_user": 1333467.0,
+      "distinct_real_user": 1307946.0,
+      "distinct_session": 17790966.0,
+      "distinct_bank_dom": 3.0,
+      "kyc_operations": 0.0,
+      "register_ops": 12852.0,
+      "update_ops": 3793.0,
+      "distinct_profile": 24.0
+    },
+    {
+      "date": "2026-03-29",
+      "semaine": "S-1",
+      "volume": 32013086.0,
+      "distinct_msisdn": 4141.0,
+      "distinct_trx_type": 193.0,
+      "distinct_status": 2.0,
+      "success": 31344365.0,
+      "failed": 0.0,
+      "rejected": 0.0,
+      "pct_success": 97.91110110409224,
+      "distinct_init_user": 1251930.0,
+      "distinct_real_user": 1226124.0,
+      "distinct_session": 16322105.0,
+      "distinct_bank_dom": 2.0,
+      "kyc_operations": 0.0,
+      "register_ops": 7262.0,
+      "update_ops": 2021.0,
+      "distinct_profile": 11.0
+    },
+    {
+      "date": "2026-03-30",
+      "semaine": "S-1",
+      "volume": 37321399.0,
+      "distinct_msisdn": 9590.0,
+      "distinct_trx_type": 245.0,
+      "distinct_status": 2.0,
+      "success": 36464233.0,
+      "failed": 0.0,
+      "rejected": 0.0,
+      "pct_success": 97.70328545293813,
+      "distinct_init_user": 1362287.0,
+      "distinct_real_user": 1336280.0,
+      "distinct_session": 17988081.0,
+      "distinct_bank_dom": 4.0,
+      "kyc_operations": 0.0,
+      "register_ops": 15224.0,
+      "update_ops": 5762.0,
+      "distinct_profile": 45.0
+    }
+  ],
+  "anomalies": [],
+  "anomalies_detail": []
+}
