@@ -19,24 +19,9 @@ from checks  import run_datamart, get_datamarts
 from output  import generer_json
 from rapport import generer_excel as _generer_excel
  
-from connexion import sql as _sql
-from sqlalchemy import create_engine
-from sqlalchemy.pool import QueuePool
-from connexion import CONNECTION_URL
- 
-def get_engine():
-    return create_engine(
-        CONNECTION_URL,
-        connect_args={"requests_kwargs": {"verify": False}},
-        poolclass=QueuePool,
-        pool_size=10,
-        max_overflow=5,
-    )
- 
+from connexion import sql, get_engine
+
 _engine = get_engine()
- 
-def sql(query):
-    return _sql(query, _engine)
  
 app = FastAPI(title="DataQuality Platform API")
  
@@ -114,7 +99,7 @@ def get_timeline():
             FROM dataquality.task_log_check
             ORDER BY sys_date DESC
             LIMIT 1000
-        """)
+        """) 
         if df is None or df.empty:
             return []
  
